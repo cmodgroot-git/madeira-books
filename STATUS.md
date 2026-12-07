@@ -16,7 +16,8 @@ Krea: ~340 units left this month (plan resets monthly).
    - Done Nov 22: 12 s Flow clip (books/22-jogo/video/b22p4_flow_12s.mp4) made by Claude in the user's Chrome
      (52 Flow credits incl. 2 failed takes; 76 left until Nov 30), rotoscoped (tools/video/b22p4_v2), in the prototype.
    - Next: user tests the prototype on a phone; then decide whether a whole book gets video and add "Ver" to the reader.
-4. Blender previz pilot (Nov 23), stopped by the user ("total mess"):
+4. Rigged Rita for previz (Dec 6): tools/previz/characters/ (rita.py builds rita.blend; face sliders, IK, fingers; sheet in renders/).
+5. Blender previz pilot (Nov 23), stopped by the user ("total mess"):
    - tools/previz/: pitch set, mannequins, user-edited b22p4.blend (keys at frames 0, 50, 150, 230).
    - What failed:
      - Omni video restyle copied the stiff mannequin motion.

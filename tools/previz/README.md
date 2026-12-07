@@ -70,3 +70,22 @@ The user asked for a cleaner setup: a background like the painting, all old pose
   - 0: just before the jump; 36: header; 96: goal; 165: runs with arms up; 230: kiss to Rita.
   - Rita walks out to meet Tiago at about (-4, -2), as in the user's edit.
 - **Rendered keys:** `storyboard_b22p4/` holds the grey stills plus flat-colour masks.
+
+## Rita, a full character rig (Dec 6, 2026)
+`characters/` holds a proper rigged Rita to replace the stand-in mannequin. Everything is built by script, so she can be rebuilt or restyled for another book's outfit.
+- **Build:** `python3 characters/rita.py out.blend` (about 25 s). `rita_geo.py` makes the geometry in numpy; `rita.py` assembles the meshes, materials, armature, weights and face drivers in Blender.
+- **Test renders:** `python3 characters/rita_shots.py rita.blend outdir front,three,side,back,face,face_smile,face_blink,face_open,clap,wave,sit,run` (Cycles, about 1 min a shot on 2 cores; `--engine WORKBENCH` for quick looks).
+- **Geometry:**
+  - The body, hands (separate fingers) and sneakers are signed-distance shapes turned into meshes with marching cubes, then paired into quads and smoothed. This bpy build has no OpenVDB, so Blender's voxel remesh does nothing.
+  - The head is a sculpted sphere with eye sockets, a small straight nose, cheeks, lips and a soft chin. It has a real mouth opening with a dark mouth inside and upper teeth, and per-vertex colour for lips and rosy cheeks.
+  - Eyeballs have an iris and pupil and follow a gaze target. Upper and lower lids are shells; the upper lid has a lash line. Brows are tubes. There are ears.
+  - Hair is shells with a solidify modifier: a main fall that drapes over the shoulders (it is pushed out of the body along the surface normal and smoothed), plus full blunt bangs cut straight at the eyebrows.
+- **Outfit (book 22):** blue polka-dot blouse with a soft V neck (the dots come from a rest-position attribute, so they stay on the cloth when she moves), jeans with rolled cuffs, white sneakers. The clothing edges are real edge loops cut into the body mesh.
+- **Rig (`rita_rig`):**
+  - Same control names as the stand-ins, so storyboard scripts pose her the same way: `root, hips, spine, chest, neck, head, foot_ik.L/R, hand_ik.L/R, knee_pole.L/R, elbow_pole.L/R`.
+  - Extra controls: `clavicle.L/R`, `jaw`, `eye_target`, fingers (`thumb/index/middle/ring/pinky.01-.03.L/R`; curl = rotate X), `toe.L/R`.
+  - The **`face` bone** has sliders: `blink`, `smile` (default 0.35, her gentle closed-mouth smile), `mouth_open`, `brows` (-1 to 1).
+  - IK constraints are named `ik` (set influence to 0 for FK).
+  - Bone collections: Controls, Fingers, Face (driven, hidden), Deform (hidden).
+  - Body, hands, shoes and cuffs use automatic (heat) weights. Hand weights are limited to the arm, hand and finger bones. The head uses head and jaw weights; eyes, lids, brows, hair, ears and teeth are parented to bones.
+  - Every mesh has `group = 'rita'` for the mask render.
