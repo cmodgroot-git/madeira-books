@@ -1,6 +1,6 @@
 # Where we are (Nov 22, 2026)
 
-Library (artifact 87e1712e-5e90-4175-b828-2581544915d4, version 1796934418-8da7): books 1–22 and retellings
+Library (artifact 87e1712e-5e90-4175-b828-2581544915d4, version 1796941792-9ac0): books 1–22 and retellings
 1b–10b, 20b, 21b, 22b on the «Outra Vez» shelf. 328 of 511 published files (page pictures packed per book).
 Krea: ~340 units left this month (plan resets monthly).
 
@@ -11,6 +11,9 @@ Krea: ~340 units left this month (plan resets monthly).
   sky, sunset, light on the sea) made soft-edged so they glow without a hard outline; 119 already traced their object and stay.
 - Retellings 11b–19b drafted (tools/b11b…b19b, all pass the ledger rules), waiting for the user's approval (checkpoint 1).
 - Krea: 20,000 units (Individual Pro, renewed).
+- Book 22 page 4 repainted with the new picture process: free Blender layout (tools/previz/page_layout_b22p4.py, camera chosen by
+  the user) -> free Nano Banana paint-over in Flow -> one krea-3 pass (~130 units). Stand beside the pitch, Tiago facing the goal,
+  ball at his forehead. Regions re-cut with MobileSAM (tools/b22/repaint_p4.py). Next: page 7 the same way (women in the side stand).
 
 ## Next, in order
 1. Retellings 11b–19b: not started (user said "not yet"). Plan agreed in principle: draft all nine texts (free),
