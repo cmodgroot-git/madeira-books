@@ -1,8 +1,15 @@
 # Where we are (Nov 22, 2026)
 
-Library (artifact 87e1712e-5e90-4175-b828-2581544915d4, version 1794902890-24cc): books 1–22 and retellings
+Library (artifact 87e1712e-5e90-4175-b828-2581544915d4, version 1796933193-c7b0): books 1–22 and retellings
 1b–10b, 20b, 21b, 22b on the «Outra Vez» shelf. 328 of 511 published files (page pictures packed per book).
 Krea: ~340 units left this month (plan resets monthly).
+
+## Dec 10, 2026
+- Highlights switched to the rotoscope system: the reader draws the approved look (rest 20% darker, thing x1.6, 1.5 px grey outline);
+  MobileSAM is the default cutter (tools/hl/sam_backend.py). Library audit: 241 hand-drawn regions found, 84 re-cut and published
+  (tools/hl/audit.py, apply_recut.py); the rest kept on purpose (blushes, kisses, sky/road areas) or because the old shape was better.
+- Retellings 11b–19b drafted (tools/b11b…b19b, all pass the ledger rules), waiting for the user's approval (checkpoint 1).
+- Krea: 20,000 units (Individual Pro, renewed).
 
 ## Next, in order
 1. Retellings 11b–19b: not started (user said "not yet"). Plan agreed in principle: draft all nine texts (free),

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Cut book 22 tap regions with Segment Anything and build the page SVG entries.
-  hlmask.py cut <page>     # one page per process (vit_h needs ~6 GB); caches masks
+  hlmask.py cut <page>     # MobileSAM by default (~2 s a page); HL_MODEL=vit_h for the old cutter (~6 GB, one page per process)
   hlmask.py sheet          # per-word review sheet
 Paths: WORK (scratch) holds masters/ and hlcache/."""
 import sys,os,io,base64,pickle,numpy as np,cv2
@@ -15,12 +15,9 @@ _P=None
 def predictor(img):
     global _P
     if _P is None:
-        import torch
-        from segment_anything import sam_model_registry,SamPredictor
-        torch.set_grad_enabled(False)
-        with torch.device('meta'): m=sam_model_registry['vit_h'](checkpoint=None)
-        m.load_state_dict(torch.load(SAMCK,mmap=True,weights_only=True,map_location='cpu'),assign=True); m.eval()   # mmap: ~half the peak memory of a plain load
-        _P=SamPredictor(m)
+        sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','hl'))
+        from sam_backend import predictor as _pred   # MobileSAM by default (rotoscope cutter); HL_MODEL=vit_h for the old one
+        _P=_pred(SAMCK)
     _P.set_image(img); return _P
 def sam_mask(P,box,pos=(),neg=(),pick='best'):
     pts=list(pos)+list(neg); lab=[1]*len(pos)+[0]*len(neg)
@@ -56,8 +53,8 @@ def cut(i):
     img=master(i); _IMG=img; P=predictor(img); out=[]
     for keys,shapes in SPEC[i]:
         out.append((keys,region(P,shapes))); print(i,keys,int(out[-1][1].sum()),flush=True)
-    os.makedirs(f'{WORK}/hlcache',exist_ok=True)
-    pickle.dump(out,open(f'{WORK}/hlcache/jogo_{i}.pkl','wb'))
+    os.makedirs(f'{WORK}/hlcache',exist_ok=True); os.makedirs(f'{WORK}/hlcache_mobile',exist_ok=True)
+    pickle.dump(out,open(f'{WORK}/hlcache/jogo_{i}.pkl' if os.environ.get('HL_MODEL','mobile')=='vit_h' or not os.environ.get('HLCMP') else f'{WORK}/hlcache_mobile/jogo_{i}.pkl','wb'))
 def load(i): return pickle.load(open(f'{WORK}/hlcache/jogo_{i}.pkl','rb'))
 def sheet():
     f=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',22); tiles=[]

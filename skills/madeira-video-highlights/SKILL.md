@@ -5,7 +5,7 @@ description: "Rotoscope tappable things through a Histórias da Madeira page vid
 
 # Histórias da Madeira — highlights that move with the picture
 
-Use this when a page becomes a short video (Google Flow / Veo, Krea video) and its tappable words must light up on the moving picture, or when a still page needs cut-outs fast and `hlmask.py`'s SAM vit_h is too slow. For still-page tap regions in the reader itself, `madeira-book-highlights` is still the main skill; this one adds the video pipeline and the approved look.
+Use this when a page becomes a short video (Google Flow / Veo, Krea video) and its tappable words must light up on the moving picture, or when a still page needs cut-outs fast and `hlmask.py`'s SAM vit_h is too slow. Since Dec 10, 2026 the reader's still pages use this system too (the look and MobileSAM, see `madeira-book-highlights`, "The rotoscope system for still pages"); for still-page tap regions in the reader itself, `madeira-book-highlights` is still the main skill; this one adds the video pipeline and the approved look.
 
 Worked example (everything here was built and approved on it): book 22 `jogo` page 4 (`jogo:3`, words bola, cabeça, golo, Rita), the user's 4 s Flow clip `books/22-jogo/video/b22p4_flow_4s.mp4`, scripts in `tools/video/b22p4/`.
 

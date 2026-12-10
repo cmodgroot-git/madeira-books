@@ -1,8 +1,8 @@
 {
-"books": 29,
+"books": 35,
 "forms": {
 "a": {
-"met": 509,
+"met": 600,
 "books": [
 1,
 2,
@@ -32,7 +32,13 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 2
@@ -57,6 +63,22 @@
 "first": 5,
 "rank": null
 },
+"abanava": {
+"met": 1,
+"books": [
+30
+],
+"first": 30,
+"rank": null
+},
+"abanou": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": null
+},
 "abertos": {
 "met": 1,
 "books": [
@@ -64,6 +86,14 @@
 ],
 "first": 18,
 "rank": 3290
+},
+"aborrecido": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
+"rank": null
 },
 "abraça-a": {
 "met": 2,
@@ -80,6 +110,14 @@
 23
 ],
 "first": 23,
+"rank": null
+},
+"abraçou-me": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
 "rank": null
 },
 "abre": {
@@ -107,9 +145,10 @@
 "rank": null
 },
 "abriu": {
-"met": 1,
+"met": 2,
 "books": [
-28
+28,
+33
 ],
 "first": 28,
 "rank": 2276
@@ -172,6 +211,14 @@
 "first": 28,
 "rank": null
 },
+"acenei": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": null
+},
 "acenou": {
 "met": 1,
 "books": [
@@ -189,23 +236,26 @@
 "rank": 510
 },
 "acho": {
-"met": 7,
+"met": 9,
 "books": [
 6,
 14,
 21,
 24,
 25,
-28
+28,
+31,
+33
 ],
 "first": 6,
 "rank": 138
 },
 "acima": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-18
+18,
+33
 ],
 "first": 8,
 "rank": 651
@@ -220,9 +270,10 @@
 "rank": 4429
 },
 "acordei": {
-"met": 1,
+"met": 2,
 "books": [
-21
+21,
+30
 ],
 "first": 21,
 "rank": null
@@ -242,6 +293,14 @@
 ],
 "first": 26,
 "rank": null
+},
+"adora": {
+"met": 1,
+"books": [
+30
+],
+"first": 30,
+"rank": 3436
 },
 "adorar": {
 "met": 1,
@@ -320,17 +379,35 @@
 "first": 11,
 "rank": 2173
 },
+"agradeceu": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
+"rank": null
+},
+"agradeço": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": 2621
+},
 "agência": {
-"met": 2,
+"met": 4,
 "books": [
 8,
-9
+9,
+33,
+34
 ],
 "first": 8,
 "rank": 1231
 },
 "ainda": {
-"met": 25,
+"met": 31,
 "books": [
 1,
 5,
@@ -345,16 +422,20 @@
 25,
 26,
 27,
-29
+29,
+30,
+32,
+35
 ],
 "first": 1,
 "rank": 58
 },
 "ajuda": {
-"met": 2,
+"met": 3,
 "books": [
 14,
-18
+18,
+35
 ],
 "first": 14,
 "rank": 332
@@ -384,9 +465,10 @@
 "rank": null
 },
 "alegres": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "first": 8,
 "rank": null
@@ -428,11 +510,20 @@
 "first": 8,
 "rank": 554
 },
+"alma": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": 1136
+},
 "almoço": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-28
+28,
+33
 ],
 "first": 8,
 "rank": 1736
@@ -457,7 +548,7 @@
 "rank": 2906
 },
 "alto": {
-"met": 8,
+"met": 9,
 "books": [
 6,
 14,
@@ -465,7 +556,8 @@
 23,
 24,
 25,
-27
+27,
+31
 ],
 "first": 6,
 "rank": 482
@@ -488,9 +580,10 @@
 "rank": 4601
 },
 "amarelas": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
@@ -514,13 +607,17 @@
 "rank": null
 },
 "amiga": {
-"met": 7,
+"met": 11,
 "books": [
 7,
 13,
 16,
 26,
-29
+29,
+30,
+32,
+33,
+35
 ],
 "first": 7,
 "rank": 1045
@@ -566,7 +663,7 @@
 "rank": 252
 },
 "ana": {
-"met": 92,
+"met": 118,
 "books": [
 2,
 3,
@@ -591,7 +688,12 @@
 25,
 27,
 28,
-29
+29,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 2,
 "rank": null
@@ -605,11 +707,13 @@
 "rank": null
 },
 "andar": {
-"met": 3,
+"met": 5,
 "books": [
 5,
 8,
-20
+20,
+30,
+33
 ],
 "first": 5,
 "rank": 1091
@@ -631,8 +735,24 @@
 "first": 22,
 "rank": 923
 },
+"animar": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": null
+},
+"ano": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": 93
+},
 "anos": {
-"met": 8,
+"met": 9,
 "books": [
 10,
 14,
@@ -640,19 +760,22 @@
 19,
 22,
 23,
-27
+27,
+35
 ],
 "first": 10,
 "rank": 62
 },
 "antes": {
-"met": 5,
+"met": 8,
 "books": [
 18,
 21,
 22,
 25,
-29
+29,
+33,
+34
 ],
 "first": 18,
 "rank": 141
@@ -674,7 +797,7 @@
 "rank": null
 },
 "ao": {
-"met": 78,
+"met": 96,
 "books": [
 1,
 3,
@@ -703,13 +826,19 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 25
 },
 "aos": {
-"met": 9,
+"met": 10,
 "books": [
 7,
 8,
@@ -717,10 +846,19 @@
 18,
 22,
 23,
-24
+24,
+32
 ],
 "first": 7,
 "rank": 97
+},
+"apaguei-a": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": null
 },
 "apanha": {
 "met": 1,
@@ -759,30 +897,33 @@
 "rank": 3028
 },
 "apareceram": {
-"met": 1,
+"met": 2,
 "books": [
-21
+21,
+31
 ],
 "first": 21,
 "rank": null
 },
 "apareceu": {
-"met": 2,
+"met": 3,
 "books": [
 21,
-28
+28,
+30
 ],
 "first": 21,
 "rank": 1469
 },
 "apartamento": {
-"met": 6,
+"met": 7,
 "books": [
 7,
 8,
 9,
 22,
-24
+24,
+33
 ],
 "first": 7,
 "rank": 1807
@@ -897,6 +1038,14 @@
 "first": 9,
 "rank": null
 },
+"aproximei": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
+"rank": null
+},
 "aquele": {
 "met": 1,
 "books": [
@@ -941,29 +1090,32 @@
 "rank": 4112
 },
 "arco-íris": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "first": 5,
 "rank": null
 },
 "areia": {
-"met": 9,
+"met": 11,
 "books": [
 2,
 7,
 9,
 14,
-26
+26,
+32
 ],
 "first": 2,
 "rank": 2842
 },
 "arieiro": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
@@ -1010,8 +1162,16 @@
 "first": 18,
 "rank": null
 },
+"arrumava": {
+"met": 2,
+"books": [
+35
+],
+"first": 35,
+"rank": null
+},
 "as": {
-"met": 75,
+"met": 92,
 "books": [
 1,
 2,
@@ -1040,7 +1200,12 @@
 26,
 27,
 28,
-29
+29,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 20
@@ -1071,7 +1236,7 @@
 "rank": null
 },
 "assim": {
-"met": 10,
+"met": 17,
 "books": [
 12,
 13,
@@ -1081,7 +1246,13 @@
 23,
 25,
 26,
-27
+27,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 12,
 "rank": 71
@@ -1110,6 +1281,14 @@
 "first": 22,
 "rank": null
 },
+"atenção": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": 360
+},
 "aterram": {
 "met": 1,
 "books": [
@@ -1134,6 +1313,14 @@
 "first": 6,
 "rank": null
 },
+"atravessámos": {
+"met": 1,
+"books": [
+31
+],
+"first": 31,
+"rank": null
+},
 "atrás": {
 "met": 6,
 "books": [
@@ -1146,41 +1333,46 @@
 "rank": 409
 },
 "até": {
-"met": 6,
+"met": 8,
 "books": [
 5,
 8,
 18,
 20,
 26,
-28
+28,
+30,
+33
 ],
 "first": 5,
 "rank": 51
 },
 "autocarro": {
-"met": 5,
+"met": 6,
 "books": [
 1,
 5,
 12,
-25
+25,
+30
 ],
 "first": 1,
 "rank": null
 },
 "avenida": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "first": 8,
 "rank": 1772
 },
 "aviso": {
-"met": 2,
+"met": 4,
 "books": [
-5
+5,
+30
 ],
 "first": 5,
 "rank": 2227
@@ -1194,9 +1386,10 @@
 "rank": 2136
 },
 "azar": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "first": 10,
 "rank": null
@@ -1210,16 +1403,17 @@
 "rank": null
 },
 "azuis": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-16
+16,
+33
 ],
 "first": 8,
 "rank": null
 },
 "azul": {
-"met": 15,
+"met": 16,
 "books": [
 2,
 9,
@@ -1231,15 +1425,17 @@
 18,
 19,
 23,
-24
+24,
+34
 ],
 "first": 2,
 "rank": 1072
 },
 "azulejos": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "first": 8,
 "rank": null
@@ -1261,18 +1457,19 @@
 "rank": 1277
 },
 "baixinho": {
-"met": 4,
+"met": 5,
 "books": [
 12,
 16,
 18,
-23
+23,
+34
 ],
 "first": 12,
 "rank": null
 },
 "baixo": {
-"met": 13,
+"met": 14,
 "books": [
 1,
 3,
@@ -1284,17 +1481,19 @@
 18,
 20,
 25,
-28
+28,
+35
 ],
 "first": 1,
 "rank": 585
 },
 "balcão": {
-"met": 3,
+"met": 4,
 "books": [
 7,
 11,
-19
+19,
+32
 ],
 "first": 7,
 "rank": null
@@ -1354,10 +1553,11 @@
 "rank": null
 },
 "banco": {
-"met": 2,
+"met": 3,
 "books": [
 6,
-11
+11,
+31
 ],
 "first": 6,
 "rank": 773
@@ -1372,17 +1572,19 @@
 "rank": 2012
 },
 "bar": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": 1968
 },
 "barbatanas": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "first": 9,
 "rank": null
@@ -1396,20 +1598,22 @@
 "rank": 3581
 },
 "barcos": {
-"met": 3,
+"met": 4,
 "books": [
 8,
 22,
-24
+24,
+33
 ],
 "first": 8,
 "rank": 4982
 },
 "barulho": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-11
+11,
+33
 ],
 "first": 8,
 "rank": 2478
@@ -1469,12 +1673,30 @@
 "rank": 1708
 },
 "bateu": {
-"met": 1,
+"met": 3,
 "books": [
-7
+7,
+34,
+35
 ],
 "first": 7,
 "rank": 2971
+},
+"bati": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": null
+},
+"batia": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": null
 },
 "batiam": {
 "met": 1,
@@ -1509,6 +1731,16 @@
 9
 ],
 "first": 4,
+"rank": null
+},
+"bebemos": {
+"met": 3,
+"books": [
+31,
+32,
+34
+],
+"first": 31,
 "rank": null
 },
 "beber": {
@@ -1587,11 +1819,13 @@
 "rank": null
 },
 "beijinhos": {
-"met": 3,
+"met": 5,
 "books": [
 9,
 16,
-24
+24,
+31,
+34
 ],
 "first": 9,
 "rank": null
@@ -1613,7 +1847,7 @@
 "rank": 2571
 },
 "bem": {
-"met": 13,
+"met": 17,
 "books": [
 4,
 5,
@@ -1626,7 +1860,10 @@
 24,
 25,
 28,
-29
+29,
+30,
+31,
+34
 ],
 "first": 4,
 "rank": 50
@@ -1675,9 +1912,10 @@
 "rank": null
 },
 "binóculos": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
@@ -1711,11 +1949,12 @@
 "rank": null
 },
 "bola": {
-"met": 9,
+"met": 10,
 "books": [
 16,
 23,
-27
+27,
+31
 ],
 "first": 16,
 "rank": 1165
@@ -1729,9 +1968,10 @@
 "rank": null
 },
 "bolhas": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "first": 9,
 "rank": null
@@ -1749,13 +1989,23 @@
 "first": 4,
 "rank": 2426
 },
+"bolso": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
+"rank": 3504
+},
 "bom": {
-"met": 6,
+"met": 8,
 "books": [
 1,
 10,
 12,
-27
+27,
+32,
+35
 ],
 "first": 1,
 "rank": 90
@@ -1795,19 +2045,21 @@
 "rank": 1374
 },
 "bonito": {
-"met": 2,
+"met": 3,
 "books": [
 6,
-29
+29,
+35
 ],
 "first": 6,
 "rank": 1254
 },
 "boné": {
-"met": 2,
+"met": 3,
 "books": [
 10,
-16
+16,
+35
 ],
 "first": 10,
 "rank": null
@@ -1830,10 +2082,11 @@
 "rank": null
 },
 "branca": {
-"met": 2,
+"met": 3,
 "books": [
 6,
-10
+10,
+31
 ],
 "first": 6,
 "rank": 1473
@@ -1847,7 +2100,7 @@
 "rank": null
 },
 "branco": {
-"met": 7,
+"met": 8,
 "books": [
 4,
 6,
@@ -1855,16 +2108,18 @@
 16,
 20,
 21,
-25
+25,
+31
 ],
 "first": 4,
 "rank": 811
 },
 "braço": {
-"met": 2,
+"met": 3,
 "books": [
 7,
-17
+17,
+32
 ],
 "first": 7,
 "rank": 2014
@@ -1915,6 +2170,22 @@
 "first": 12,
 "rank": null
 },
+"brilharam": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": null
+},
+"brilhavam": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
+"rank": null
+},
 "brindam": {
 "met": 2,
 "books": [
@@ -1922,6 +2193,14 @@
 15
 ],
 "first": 10,
+"rank": null
+},
+"brindámos": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
 "rank": null
 },
 "brisa": {
@@ -1977,11 +2256,13 @@
 "rank": 2722
 },
 "cabelo": {
-"met": 3,
+"met": 5,
 "books": [
 7,
 8,
-21
+21,
+30,
+32
 ],
 "first": 7,
 "rank": 877
@@ -2001,19 +2282,21 @@
 "rank": 333
 },
 "cabine": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "first": 9,
 "rank": null
 },
 "cachecol": {
-"met": 4,
+"met": 5,
 "books": [
 6,
 23,
-27
+27,
+31
 ],
 "first": 6,
 "rank": null
@@ -2054,7 +2337,7 @@
 "rank": null
 },
 "café": {
-"met": 11,
+"met": 12,
 "books": [
 1,
 5,
@@ -2064,7 +2347,8 @@
 22,
 24,
 25,
-29
+29,
+30
 ],
 "first": 1,
 "rank": 878
@@ -2099,9 +2383,10 @@
 "rank": 2680
 },
 "cair": {
-"met": 1,
+"met": 2,
 "books": [
-29
+29,
+35
 ],
 "first": 29,
 "rank": 1435
@@ -2123,38 +2408,59 @@
 "rank": null
 },
 "caiu": {
-"met": 3,
+"met": 4,
 "books": [
 7,
-21
+21,
+32
 ],
 "first": 7,
 "rank": 1509
 },
 "caixa": {
-"met": 1,
+"met": 2,
 "books": [
-15
+15,
+35
 ],
 "first": 15,
 "rank": 1139
 },
 "caixas": {
-"met": 4,
+"met": 5,
 "books": [
 8,
-10
+10,
+35
 ],
 "first": 8,
 "rank": 4698
 },
 "calada": {
-"met": 2,
+"met": 4,
 "books": [
 24,
-28
+28,
+33,
+34
 ],
 "first": 24,
+"rank": null
+},
+"caladas": {
+"met": 1,
+"books": [
+31
+],
+"first": 31,
+"rank": null
+},
+"calado": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
 "rank": null
 },
 "calados": {
@@ -2265,16 +2571,25 @@
 "rank": null
 },
 "caminho": {
-"met": 8,
+"met": 9,
 "books": [
 3,
 11,
 20,
 21,
-28
+28,
+35
 ],
 "first": 3,
 "rank": 512
+},
+"caminhámos": {
+"met": 1,
+"books": [
+31
+],
+"first": 31,
+"rank": null
 },
 "camisola": {
 "met": 3,
@@ -2333,10 +2648,11 @@
 "rank": null
 },
 "cansada": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-21
+21,
+33
 ],
 "first": 8,
 "rank": 3718
@@ -2369,6 +2685,14 @@
 "first": 17,
 "rank": null
 },
+"cantava": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
+"rank": null
+},
 "capacete": {
 "met": 8,
 "books": [
@@ -2398,12 +2722,14 @@
 "rank": null
 },
 "cara": {
-"met": 4,
+"met": 6,
 "books": [
 8,
 9,
 12,
-20
+20,
+30,
+33
 ],
 "first": 8,
 "rank": 180
@@ -2432,15 +2758,24 @@
 "first": 10,
 "rank": 3223
 },
+"carregámos": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
+"rank": null
+},
 "carrinha": {
-"met": 7,
+"met": 10,
 "books": [
 10,
 11,
 17,
 18,
 20,
-21
+21,
+35
 ],
 "first": 10,
 "rank": null
@@ -2454,7 +2789,7 @@
 "rank": null
 },
 "carro": {
-"met": 27,
+"met": 31,
 "books": [
 3,
 4,
@@ -2468,7 +2803,10 @@
 17,
 18,
 28,
-29
+29,
+30,
+31,
+32
 ],
 "first": 3,
 "rank": 513
@@ -2512,7 +2850,7 @@
 "rank": 1673
 },
 "casa": {
-"met": 29,
+"met": 40,
 "books": [
 1,
 2,
@@ -2525,39 +2863,47 @@
 22,
 24,
 25,
-28
+28,
+30,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 86
 },
 "casaco": {
-"met": 3,
+"met": 4,
 "books": [
 3,
 6,
-27
+27,
+31
 ],
 "first": 3,
 "rank": null
 },
 "casas": {
-"met": 4,
+"met": 5,
 "books": [
 7,
 23,
 25,
-27
+27,
+33
 ],
 "first": 7,
 "rank": 1074
 },
 "cascata": {
-"met": 4,
+"met": 5,
 "books": [
 3,
 7,
 18,
-28
+28,
+32
 ],
 "first": 3,
 "rank": null
@@ -2587,38 +2933,43 @@
 "rank": null
 },
 "cauda": {
-"met": 2,
+"met": 4,
 "books": [
 5,
-8
+8,
+30,
+33
 ],
 "first": 5,
 "rank": null
 },
 "causa": {
-"met": 4,
+"met": 5,
 "books": [
 5,
 9,
 13,
-27
+27,
+30
 ],
 "first": 5,
 "rank": 313
 },
 "caía": {
-"met": 1,
+"met": 2,
 "books": [
-28
+28,
+30
 ],
 "first": 28,
 "rank": null
 },
 "cedo": {
-"met": 2,
+"met": 3,
 "books": [
 11,
-21
+21,
+30
 ],
 "first": 11,
 "rank": 982
@@ -2649,11 +3000,12 @@
 "rank": 2103
 },
 "cesto": {
-"met": 3,
+"met": 4,
 "books": [
 4,
 5,
-29
+29,
+30
 ],
 "first": 4,
 "rank": null
@@ -2667,42 +3019,54 @@
 "rank": null
 },
 "chamo-me": {
-"met": 1,
+"met": 2,
 "books": [
-27
+27,
+33
 ],
 "first": 27,
 "rank": null
 },
 "chapéu": {
-"met": 4,
+"met": 5,
 "books": [
 2,
 5,
 25,
-26
+26,
+30
 ],
 "first": 2,
 "rank": null
 },
 "chave": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "first": 10,
 "rank": 1256
 },
 "chaves": {
-"met": 4,
+"met": 5,
 "books": [
 8,
 12,
 22,
-24
+24,
+33
 ],
 "first": 8,
 "rank": 2786
+},
+"chefe": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": 706
 },
 "chega": {
 "met": 4,
@@ -2760,27 +3124,30 @@
 "rank": null
 },
 "chegou": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-19
+19,
+33
 ],
 "first": 8,
 "rank": 427
 },
 "cheia": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "first": 8,
 "rank": 1674
 },
 "cheio": {
-"met": 2,
+"met": 3,
 "books": [
 5,
-20
+20,
+30
 ],
 "first": 5,
 "rank": 1344
@@ -2812,22 +3179,32 @@
 "rank": null
 },
 "chinelos": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "first": 9,
 "rank": null
 },
 "chocolate": {
-"met": 3,
+"met": 4,
 "books": [
 2,
 9,
-26
+26,
+34
 ],
 "first": 2,
 "rank": 2428
+},
+"chorar": {
+"met": 1,
+"books": [
+31
+],
+"first": 31,
+"rank": 2429
 },
 "chouriço": {
 "met": 1,
@@ -2838,29 +3215,34 @@
 "rank": null
 },
 "chover": {
-"met": 2,
+"met": 3,
 "books": [
 5,
-11
+11,
+30
 ],
 "first": 5,
 "rank": null
 },
 "chuva": {
-"met": 5,
+"met": 11,
 "books": [
 5,
-6
+6,
+30,
+31
 ],
 "first": 5,
 "rank": 1474
 },
 "chá": {
-"met": 3,
+"met": 5,
 "books": [
 5,
 6,
-27
+27,
+30,
+31
 ],
 "first": 5,
 "rank": 2574
@@ -2876,7 +3258,7 @@
 "rank": null
 },
 "chão": {
-"met": 10,
+"met": 12,
 "books": [
 10,
 14,
@@ -2884,7 +3266,8 @@
 22,
 23,
 24,
-27
+27,
+35
 ],
 "first": 10,
 "rank": 1076
@@ -2909,7 +3292,7 @@
 "rank": 116
 },
 "cima": {
-"met": 18,
+"met": 21,
 "books": [
 1,
 6,
@@ -2923,17 +3306,21 @@
 21,
 22,
 24,
-25
+25,
+31,
+32,
+34
 ],
 "first": 1,
 "rank": 542
 },
 "cinco": {
-"met": 3,
+"met": 4,
 "books": [
 6,
 17,
-29
+29,
+31
 ],
 "first": 6,
 "rank": 344
@@ -2947,35 +3334,40 @@
 "rank": null
 },
 "cinzenta": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "first": 8,
 "rank": null
 },
 "cinzento": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "first": 5,
 "rank": null
 },
 "claro": {
-"met": 4,
+"met": 6,
 "books": [
 19,
 22,
-24
+24,
+34,
+35
 ],
 "first": 19,
 "rank": 356
 },
 "cliente": {
-"met": 1,
+"met": 2,
 "books": [
-17
+17,
+33
 ],
 "first": 17,
 "rank": 1971
@@ -2997,14 +3389,18 @@
 "rank": null
 },
 "coisa": {
-"met": 7,
+"met": 11,
 "books": [
 14,
 16,
 22,
 24,
 27,
-28
+28,
+30,
+31,
+34,
+35
 ],
 "first": 14,
 "rank": 99
@@ -3018,9 +3414,10 @@
 "rank": 142
 },
 "colchão": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "first": 10,
 "rank": null
@@ -3066,7 +3463,7 @@
 "rank": null
 },
 "com": {
-"met": 97,
+"met": 118,
 "books": [
 1,
 3,
@@ -3094,7 +3491,13 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": null
@@ -3131,10 +3534,12 @@
 "rank": null
 },
 "comemos": {
-"met": 2,
+"met": 4,
 "books": [
 21,
-24
+24,
+30,
+35
 ],
 "first": 21,
 "rank": null
@@ -3157,9 +3562,10 @@
 "rank": null
 },
 "comeu": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+33
 ],
 "first": 6,
 "rank": null
@@ -3198,6 +3604,15 @@
 "first": 27,
 "rank": 1545
 },
+"começou": {
+"met": 2,
+"books": [
+30,
+32
+],
+"first": 30,
+"rank": 375
+},
 "começámos": {
 "met": 1,
 "books": [
@@ -3207,9 +3622,10 @@
 "rank": null
 },
 "comi": {
-"met": 1,
+"met": 2,
 "books": [
-25
+25,
+31
 ],
 "first": 25,
 "rank": null
@@ -3223,7 +3639,7 @@
 "rank": 278
 },
 "como": {
-"met": 17,
+"met": 21,
 "books": [
 11,
 12,
@@ -3237,7 +3653,10 @@
 23,
 26,
 27,
-28
+28,
+31,
+32,
+34
 ],
 "first": 11,
 "rank": 19
@@ -3296,9 +3715,10 @@
 "rank": 1257
 },
 "conduz": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+31
 ],
 "first": 10,
 "rank": null
@@ -3320,9 +3740,10 @@
 "rank": null
 },
 "conduziu": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
@@ -3334,6 +3755,14 @@
 ],
 "first": 16,
 "rank": null
+},
+"confesso": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
+"rank": 4617
 },
 "confiar": {
 "met": 1,
@@ -3367,12 +3796,21 @@
 "first": 26,
 "rank": null
 },
+"conheci": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": 2284
+},
 "conhecia": {
-"met": 3,
+"met": 4,
 "books": [
 24,
 25,
-26
+26,
+30
 ],
 "first": 24,
 "rank": 4361
@@ -3419,12 +3857,13 @@
 "rank": 469
 },
 "conta": {
-"met": 4,
+"met": 5,
 "books": [
 4,
 13,
 23,
-29
+29,
+31
 ],
 "first": 4,
 "rank": 204
@@ -3436,6 +3875,14 @@
 26
 ],
 "first": 21,
+"rank": null
+},
+"contei-lhe": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
 "rank": null
 },
 "contente": {
@@ -3472,9 +3919,11 @@
 "rank": 1310
 },
 "contou-me": {
-"met": 1,
+"met": 3,
 "books": [
-27
+27,
+32,
+33
 ],
 "first": 27,
 "rank": null
@@ -3499,9 +3948,10 @@
 "rank": 1281
 },
 "contrário": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "first": 10,
 "rank": 966
@@ -3513,6 +3963,22 @@
 ],
 "first": 25,
 "rank": 947
+},
+"conversar": {
+"met": 1,
+"books": [
+30
+],
+"first": 30,
+"rank": 1118
+},
+"convidei": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": null
 },
 "convidou-me": {
 "met": 1,
@@ -3547,11 +4013,12 @@
 "rank": null
 },
 "copo": {
-"met": 3,
+"met": 4,
 "books": [
 4,
 10,
-27
+27,
+35
 ],
 "first": 4,
 "rank": 3041
@@ -3565,20 +4032,22 @@
 "rank": null
 },
 "cor-de-laranja": {
-"met": 3,
+"met": 4,
 "books": [
 4,
 9,
-29
+29,
+34
 ],
 "first": 4,
 "rank": null
 },
 "cor-de-rosa": {
-"met": 2,
+"met": 3,
 "books": [
 4,
-6
+6,
+31
 ],
 "first": 4,
 "rank": null
@@ -3590,6 +4059,14 @@
 ],
 "first": 15,
 "rank": null
+},
+"coração": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": 457
 },
 "corda": {
 "met": 2,
@@ -3609,12 +4086,14 @@
 "rank": null
 },
 "cores": {
-"met": 4,
+"met": 6,
 "books": [
 1,
 8,
 9,
-25
+25,
+33,
+34
 ],
 "first": 1,
 "rank": 1975
@@ -3656,10 +4135,11 @@
 "rank": null
 },
 "correu": {
-"met": 2,
+"met": 3,
 "books": [
 6,
-27
+27,
+31
 ],
 "first": 6,
 "rank": null
@@ -3673,17 +4153,19 @@
 "rank": 1612
 },
 "corrimão": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
 },
 "cortinas": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "first": 10,
 "rank": null
@@ -3706,7 +4188,7 @@
 "rank": 1644
 },
 "cozinha": {
-"met": 11,
+"met": 12,
 "books": [
 1,
 8,
@@ -3716,15 +4198,17 @@
 24,
 25,
 27,
-29
+29,
+33
 ],
 "first": 1,
 "rank": 1645
 },
 "cristo": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "first": 9,
 "rank": null
@@ -3771,12 +4255,13 @@
 "rank": null
 },
 "curvas": {
-"met": 4,
+"met": 5,
 "books": [
 3,
 6,
 21,
-28
+28,
+31
 ],
 "first": 3,
 "rank": null
@@ -3793,8 +4278,16 @@
 "first": 20,
 "rank": 710
 },
+"cães": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": 2688
+},
 "cão": {
-"met": 25,
+"met": 31,
 "books": [
 2,
 3,
@@ -3806,13 +4299,17 @@
 22,
 24,
 26,
-28
+28,
+30,
+31,
+32,
+33
 ],
 "first": 2,
 "rank": 2917
 },
 "céu": {
-"met": 15,
+"met": 19,
 "books": [
 1,
 4,
@@ -3823,15 +4320,19 @@
 20,
 21,
 25,
-29
+29,
+30,
+31,
+32
 ],
 "first": 1,
 "rank": 1095
 },
 "círculo": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "first": 9,
 "rank": 3449
@@ -3861,7 +4362,7 @@
 "rank": null
 },
 "da": {
-"met": 95,
+"met": 116,
 "books": [
 1,
 2,
@@ -3888,7 +4389,13 @@
 25,
 26,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 7
@@ -3913,9 +4420,10 @@
 "rank": 2436
 },
 "daquela": {
-"met": 1,
+"met": 2,
 "books": [
-28
+28,
+32
 ],
 "first": 28,
 "rank": 2343
@@ -3945,7 +4453,7 @@
 "rank": 151
 },
 "das": {
-"met": 17,
+"met": 19,
 "books": [
 3,
 4,
@@ -3958,13 +4466,15 @@
 18,
 24,
 25,
-28
+28,
+31,
+32
 ],
 "first": 3,
 "rank": 31
 },
 "de": {
-"met": 202,
+"met": 246,
 "books": [
 1,
 2,
@@ -3994,13 +4504,19 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 1
 },
 "debaixo": {
-"met": 7,
+"met": 11,
 "books": [
 6,
 7,
@@ -4008,10 +4524,21 @@
 17,
 20,
 24,
-29
+29,
+31,
+32,
+34
 ],
 "first": 6,
 "rank": 3882
+},
+"decide": {
+"met": 1,
+"books": [
+30
+],
+"first": 30,
+"rank": 3227
 },
 "decidiu": {
 "met": 1,
@@ -4022,13 +4549,22 @@
 "rank": 1346
 },
 "dedos": {
-"met": 2,
+"met": 3,
 "books": [
 9,
-21
+21,
+34
 ],
 "first": 9,
 "rank": 3044
+},
+"dei-lhe": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": null
 },
 "deita-se": {
 "met": 1,
@@ -4064,15 +4600,17 @@
 "rank": 2533
 },
 "deixei": {
-"met": 1,
+"met": 3,
 "books": [
-29
+29,
+33,
+35
 ],
 "first": 29,
 "rank": 2796
 },
 "dela": {
-"met": 17,
+"met": 20,
 "books": [
 7,
 8,
@@ -4083,15 +4621,18 @@
 21,
 22,
 24,
-26
+26,
+30,
+33
 ],
 "first": 7,
 "rank": 270
 },
 "delas": {
-"met": 1,
+"met": 2,
 "books": [
-29
+29,
+32
 ],
 "first": 29,
 "rank": 949
@@ -4122,28 +4663,30 @@
 "rank": 357
 },
 "demais": {
-"met": 6,
+"met": 7,
 "books": [
 10,
 11,
 12,
-22
+22,
+35
 ],
 "first": 10,
 "rank": 393
 },
 "dentro": {
-"met": 3,
+"met": 4,
 "books": [
 10,
 17,
-18
+18,
+35
 ],
 "first": 10,
 "rank": 225
 },
 "depois": {
-"met": 44,
+"met": 53,
 "books": [
 1,
 3,
@@ -4167,10 +4710,23 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34
 ],
 "first": 1,
 "rank": 72
+},
+"depressa": {
+"met": 1,
+"books": [
+30
+],
+"first": 30,
+"rank": null
 },
 "depósito": {
 "met": 3,
@@ -4233,9 +4789,10 @@
 "rank": null
 },
 "descemos": {
-"met": 1,
+"met": 2,
 "books": [
-21
+21,
+30
 ],
 "first": 21,
 "rank": null
@@ -4272,6 +4829,14 @@
 ],
 "first": 9,
 "rank": 3309
+},
+"descobri": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
+"rank": 2534
 },
 "descola": {
 "met": 1,
@@ -4325,10 +4890,11 @@
 "rank": null
 },
 "desiludida": {
-"met": 2,
+"met": 3,
 "books": [
 7,
-8
+8,
+33
 ],
 "first": 7,
 "rank": null
@@ -4341,10 +4907,19 @@
 "first": 11,
 "rank": null
 },
-"despertador": {
+"desistiu": {
 "met": 1,
 "books": [
-6
+32
+],
+"first": 32,
+"rank": null
+},
+"despertador": {
+"met": 2,
+"books": [
+6,
+31
 ],
 "first": 6,
 "rank": null
@@ -4375,6 +4950,15 @@
 "first": 27,
 "rank": 318
 },
+"deu": {
+"met": 3,
+"books": [
+34,
+35
+],
+"first": 34,
+"rank": 326
+},
 "deu-lhe": {
 "met": 1,
 "books": [
@@ -4384,10 +4968,11 @@
 "rank": null
 },
 "deu-me": {
-"met": 2,
+"met": 3,
 "books": [
 24,
-28
+28,
+31
 ],
 "first": 24,
 "rank": null
@@ -4401,7 +4986,7 @@
 "rank": null
 },
 "devagar": {
-"met": 16,
+"met": 17,
 "books": [
 1,
 3,
@@ -4414,7 +4999,8 @@
 21,
 25,
 26,
-29
+29,
+34
 ],
 "first": 1,
 "rank": null
@@ -4452,11 +5038,12 @@
 "rank": 2020
 },
 "dez": {
-"met": 3,
+"met": 4,
 "books": [
 17,
 23,
-27
+27,
+34
 ],
 "first": 17,
 "rank": 725
@@ -4470,7 +5057,7 @@
 "rank": 3393
 },
 "dia": {
-"met": 18,
+"met": 25,
 "books": [
 1,
 2,
@@ -4484,7 +5071,12 @@
 24,
 25,
 26,
-28
+28,
+30,
+31,
+32,
+33,
+35
 ],
 "first": 1,
 "rank": 47
@@ -4501,9 +5093,10 @@
 "rank": 129
 },
 "difícil": {
-"met": 1,
+"met": 2,
 "books": [
-18
+18,
+33
 ],
 "first": 18,
 "rank": 382
@@ -4559,7 +5152,7 @@
 "rank": 2982
 },
 "disse": {
-"met": 27,
+"met": 34,
 "books": [
 6,
 7,
@@ -4572,15 +5165,21 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+35
 ],
 "first": 6,
 "rank": 162
 },
 "disse-lhes": {
-"met": 1,
+"met": 2,
 "books": [
-27
+27,
+32
 ],
 "first": 27,
 "rank": null
@@ -4591,6 +5190,14 @@
 16
 ],
 "first": 16,
+"rank": null
+},
+"dissemos": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
 "rank": null
 },
 "disser": {
@@ -4618,9 +5225,10 @@
 "rank": null
 },
 "disso": {
-"met": 1,
+"met": 2,
 "books": [
-27
+27,
+32
 ],
 "first": 27,
 "rank": 236
@@ -4658,7 +5266,7 @@
 "rank": null
 },
 "diz": {
-"met": 43,
+"met": 44,
 "books": [
 1,
 4,
@@ -4677,7 +5285,8 @@
 20,
 22,
 23,
-26
+26,
+31
 ],
 "first": 1,
 "rank": 146
@@ -4699,10 +5308,13 @@
 "rank": 737
 },
 "dizer": {
-"met": 4,
+"met": 10,
 "books": [
 9,
-11
+11,
+33,
+34,
+35
 ],
 "first": 9,
 "rank": 181
@@ -4717,7 +5329,7 @@
 "rank": 1900
 },
 "do": {
-"met": 106,
+"met": 131,
 "books": [
 1,
 3,
@@ -4746,7 +5358,13 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": null
@@ -4768,7 +5386,7 @@
 "rank": null
 },
 "dois": {
-"met": 30,
+"met": 34,
 "books": [
 1,
 2,
@@ -4788,7 +5406,10 @@
 23,
 25,
 26,
-27
+27,
+30,
+34,
+35
 ],
 "first": 1,
 "rank": 102
@@ -4863,15 +5484,16 @@
 "rank": 859
 },
 "dormiu": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
 },
 "dos": {
-"met": 11,
+"met": 12,
 "books": [
 1,
 8,
@@ -4882,7 +5504,8 @@
 21,
 22,
 24,
-25
+25,
+33
 ],
 "first": 1,
 "rank": 22
@@ -4896,9 +5519,10 @@
 "rank": null
 },
 "dourado": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
@@ -4912,13 +5536,15 @@
 "rank": null
 },
 "duas": {
-"met": 8,
+"met": 12,
 "books": [
 2,
 15,
 18,
 28,
-29
+29,
+32,
+33
 ],
 "first": 2,
 "rank": 174
@@ -4984,7 +5610,7 @@
 "rank": 1550
 },
 "e": {
-"met": 306,
+"met": 376,
 "books": [
 1,
 2,
@@ -5014,7 +5640,13 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 5
@@ -5028,7 +5660,7 @@
 "rank": 442
 },
 "ela": {
-"met": 68,
+"met": 86,
 "books": [
 5,
 6,
@@ -5049,7 +5681,13 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 5,
 "rank": 44
@@ -5063,7 +5701,7 @@
 "rank": 283
 },
 "ele": {
-"met": 34,
+"met": 36,
 "books": [
 7,
 8,
@@ -5082,7 +5720,9 @@
 23,
 24,
 25,
-27
+27,
+30,
+34
 ],
 "first": 7,
 "rank": 34
@@ -5098,17 +5738,18 @@
 "rank": 82
 },
 "elevador": {
-"met": 4,
+"met": 6,
 "books": [
 8,
 15,
-22
+22,
+33
 ],
 "first": 8,
 "rank": null
 },
 "em": {
-"met": 46,
+"met": 50,
 "books": [
 1,
 2,
@@ -5136,15 +5777,19 @@
 25,
 26,
 27,
-28
+28,
+31,
+32,
+35
 ],
 "first": 1,
 "rank": 6
 },
 "embora": {
-"met": 3,
+"met": 4,
 "books": [
-15
+15,
+34
 ],
 "first": 15,
 "rank": 279
@@ -5214,6 +5859,14 @@
 27
 ],
 "first": 5,
+"rank": null
+},
+"empurravam": {
+"met": 1,
+"books": [
+30
+],
+"first": 30,
 "rank": null
 },
 "enche": {
@@ -5339,12 +5992,13 @@
 "rank": null
 },
 "enorme": {
-"met": 5,
+"met": 6,
 "books": [
 11,
 21,
 22,
-25
+25,
+31
 ],
 "first": 11,
 "rank": 1315
@@ -5391,6 +6045,14 @@
 "first": 16,
 "rank": null
 },
+"ensinei-lhe": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": null
+},
 "entra": {
 "met": 3,
 "books": [
@@ -5402,9 +6064,10 @@
 "rank": 1316
 },
 "entrada": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "first": 8,
 "rank": 901
@@ -5419,7 +6082,7 @@
 "rank": 4816
 },
 "entre": {
-"met": 19,
+"met": 23,
 "books": [
 3,
 4,
@@ -5436,7 +6099,11 @@
 21,
 23,
 28,
-29
+29,
+31,
+32,
+33,
+34
 ],
 "first": 3,
 "rank": 67
@@ -5464,6 +6131,14 @@
 ],
 "first": 24,
 "rank": 1236
+},
+"entrámos": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
+"rank": null
 },
 "então": {
 "met": 8,
@@ -5513,7 +6188,7 @@
 "rank": 2924
 },
 "era": {
-"met": 14,
+"met": 21,
 "books": [
 7,
 14,
@@ -5524,7 +6199,12 @@
 25,
 26,
 27,
-29
+29,
+30,
+32,
+33,
+34,
+35
 ],
 "first": 7,
 "rank": 68
@@ -5538,11 +6218,12 @@
 "rank": null
 },
 "escada": {
-"met": 4,
+"met": 5,
 "books": [
 2,
 10,
-26
+26,
+35
 ],
 "first": 2,
 "rank": null
@@ -5597,6 +6278,14 @@
 "first": 17,
 "rank": null
 },
+"esconder": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": 2986
+},
 "escondi-o": {
 "met": 1,
 "books": [
@@ -5648,9 +6337,10 @@
 "rank": 950
 },
 "escrevi": {
-"met": 1,
+"met": 3,
 "books": [
-29
+29,
+32
 ],
 "first": 29,
 "rank": 3668
@@ -5673,23 +6363,25 @@
 "rank": 1553
 },
 "escuro": {
-"met": 5,
+"met": 6,
 "books": [
 3,
 6,
 18,
 24,
-28
+28,
+31
 ],
 "first": 3,
 "rank": 2987
 },
 "espelho": {
-"met": 4,
+"met": 6,
 "books": [
 10,
 16,
-19
+19,
+35
 ],
 "first": 10,
 "rank": 3237
@@ -5722,12 +6414,29 @@
 "rank": null
 },
 "esperar": {
-"met": 1,
+"met": 2,
 "books": [
-25
+25,
+30
 ],
 "first": 25,
 "rank": 838
+},
+"esperava-nos": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
+"rank": null
+},
+"esperei-a": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": null
 },
 "espero": {
 "met": 3,
@@ -5749,7 +6458,7 @@
 "rank": null
 },
 "esplanada": {
-"met": 7,
+"met": 9,
 "books": [
 4,
 6,
@@ -5757,7 +6466,9 @@
 12,
 14,
 24,
-29
+29,
+31,
+33
 ],
 "first": 4,
 "rank": null
@@ -5772,9 +6483,10 @@
 "rank": null
 },
 "espuma": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": null
@@ -5803,6 +6515,14 @@
 ],
 "first": 25,
 "rank": 1583
+},
+"esqueci-me": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
+"rank": null
 },
 "esquerda": {
 "met": 1,
@@ -5857,9 +6577,10 @@
 "rank": null
 },
 "estante": {
-"met": 2,
+"met": 3,
 "books": [
-10
+10,
+35
 ],
 "first": 10,
 "rank": null
@@ -5874,7 +6595,7 @@
 "rank": 1780
 },
 "estava": {
-"met": 24,
+"met": 36,
 "books": [
 6,
 7,
@@ -5885,26 +6606,34 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+34,
+35
 ],
 "first": 6,
 "rank": 154
 },
 "estavam": {
-"met": 3,
+"met": 5,
 "books": [
 21,
 28,
-29
+29,
+31,
+35
 ],
 "first": 21,
 "rank": 459
 },
 "estação": {
-"met": 4,
+"met": 6,
 "books": [
 5,
-9
+9,
+30
 ],
 "first": 5,
 "rank": 1053
@@ -5983,6 +6712,14 @@
 "first": 24,
 "rank": 2541
 },
+"estivesses": {
+"met": 1,
+"books": [
+31
+],
+"first": 31,
+"rank": null
+},
 "estou": {
 "met": 1,
 "books": [
@@ -5992,47 +6729,52 @@
 "rank": 121
 },
 "estrada": {
-"met": 5,
+"met": 6,
 "books": [
 3,
 4,
 6,
 28,
-29
+29,
+31
 ],
 "first": 3,
 "rank": 1123
 },
 "estradas": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": 3106
 },
 "estreita": {
-"met": 2,
+"met": 4,
 "books": [
 8,
-10
+10,
+33,
+35
 ],
 "first": 8,
 "rank": null
 },
 "estrelas": {
-"met": 4,
+"met": 5,
 "books": [
 4,
 6,
 24,
-29
+29,
+31
 ],
 "first": 4,
 "rank": 1714
 },
 "está": {
-"met": 37,
+"met": 40,
 "books": [
 1,
 2,
@@ -6049,7 +6791,9 @@
 19,
 22,
 24,
-27
+27,
+30,
+34
 ],
 "first": 1,
 "rank": 41
@@ -6063,9 +6807,10 @@
 "rank": 4297
 },
 "estátua": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "first": 9,
 "rank": null
@@ -6092,7 +6837,7 @@
 "rank": 77
 },
 "eu": {
-"met": 86,
+"met": 125,
 "books": [
 6,
 8,
@@ -6113,7 +6858,13 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 6,
 "rank": 18
@@ -6162,9 +6913,10 @@
 "rank": 1404
 },
 "explicou": {
-"met": 1,
+"met": 2,
 "books": [
-21
+21,
+34
 ],
 "first": 21,
 "rank": 3241
@@ -6179,9 +6931,10 @@
 "rank": null
 },
 "fala": {
-"met": 1,
+"met": 2,
 "books": [
-28
+28,
+34
 ],
 "first": 28,
 "rank": 385
@@ -6225,6 +6978,30 @@
 "first": 27,
 "rank": null
 },
+"falava": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": 3525
+},
+"falavam": {
+"met": 2,
+"books": [
+34
+],
+"first": 34,
+"rank": null
+},
+"falei-lhe": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": null
+},
 "falem": {
 "met": 1,
 "books": [
@@ -6232,6 +7009,14 @@
 ],
 "first": 18,
 "rank": null
+},
+"falo": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": 1939
 },
 "falou": {
 "met": 1,
@@ -6242,9 +7027,10 @@
 "rank": 840
 },
 "falou-me": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "first": 8,
 "rank": null
@@ -6266,10 +7052,19 @@
 "first": 10,
 "rank": 3978
 },
-"falámos": {
+"faltavam": {
 "met": 1,
 "books": [
-26
+35
+],
+"first": 35,
+"rank": null
+},
+"falámos": {
+"met": 2,
+"books": [
+26,
+30
 ],
 "first": 26,
 "rank": null
@@ -6286,9 +7081,10 @@
 "rank": null
 },
 "família": {
-"met": 1,
+"met": 2,
 "books": [
-26
+26,
+30
 ],
 "first": 26,
 "rank": 205
@@ -6327,18 +7123,20 @@
 "rank": null
 },
 "fatia": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "first": 10,
 "rank": null
 },
 "fato": {
-"met": 2,
+"met": 3,
 "books": [
 7,
-9
+9,
+34
 ],
 "first": 7,
 "rank": 443
@@ -6391,26 +7189,29 @@
 "rank": 1350
 },
 "faço": {
-"met": 1,
+"met": 2,
 "books": [
-13
+13,
+32
 ],
 "first": 13,
 "rank": 682
 },
 "fecha": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-14
+14,
+33
 ],
 "first": 8,
 "rank": 4722
 },
 "fechado": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "first": 5,
 "rank": 2587
@@ -6422,6 +7223,14 @@
 ],
 "first": 27,
 "rank": 1871
+},
+"fechou": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": null
 },
 "feitio": {
 "met": 1,
@@ -6452,25 +7261,28 @@
 "rank": 2026
 },
 "fenda": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "first": 9,
 "rank": null
 },
 "fendas": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "first": 10,
 "rank": null
 },
 "feriado": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "first": 5,
 "rank": 3527
@@ -6551,9 +7363,10 @@
 "rank": 157
 },
 "ficaram": {
-"met": 1,
+"met": 2,
 "books": [
-27
+27,
+31
 ],
 "first": 27,
 "rank": 1715
@@ -6574,8 +7387,16 @@
 "first": 24,
 "rank": 3603
 },
+"ficava": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": 2802
+},
 "ficou": {
-"met": 11,
+"met": 20,
 "books": [
 6,
 7,
@@ -6583,15 +7404,22 @@
 24,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 6,
 "rank": 327
 },
 "ficámos": {
-"met": 1,
+"met": 2,
 "books": [
-26
+26,
+30
 ],
 "first": 26,
 "rank": null
@@ -6630,7 +7458,7 @@
 "rank": 287
 },
 "fim": {
-"met": 10,
+"met": 14,
 "books": [
 3,
 8,
@@ -6641,7 +7469,10 @@
 20,
 27,
 28,
-29
+29,
+32,
+33,
+35
 ],
 "first": 3,
 "rank": 208
@@ -6663,6 +7494,15 @@
 "first": 5,
 "rank": 739
 },
+"fingia": {
+"met": 2,
+"books": [
+34,
+35
+],
+"first": 34,
+"rank": null
+},
 "fins": {
 "met": 1,
 "books": [
@@ -6672,12 +7512,15 @@
 "rank": 2027
 },
 "fiquei": {
-"met": 8,
+"met": 11,
 "books": [
 24,
 25,
 28,
-29
+29,
+30,
+33,
+35
 ],
 "first": 24,
 "rank": 861
@@ -6699,20 +7542,22 @@
 "rank": null
 },
 "fiz": {
-"met": 1,
+"met": 2,
 "books": [
-25
+25,
+34
 ],
 "first": 25,
 "rank": 445
 },
 "flores": {
-"met": 4,
+"met": 5,
 "books": [
 8,
 12,
 25,
-27
+27,
+33
 ],
 "first": 8,
 "rank": 1649
@@ -6744,7 +7589,7 @@
 "rank": null
 },
 "foi": {
-"met": 16,
+"met": 22,
 "books": [
 1,
 2,
@@ -6756,45 +7601,62 @@
 24,
 25,
 26,
-27
+27,
+32,
+34,
+35
 ],
 "first": 1,
 "rank": 24
 },
-"folga": {
+"foi-se": {
 "met": 1,
 "books": [
-7
+34
+],
+"first": 34,
+"rank": null
+},
+"folga": {
+"met": 2,
+"books": [
+7,
+32
 ],
 "first": 7,
 "rank": null
 },
 "fomos": {
-"met": 2,
+"met": 4,
 "books": [
 26,
-28
+28,
+30,
+32
 ],
 "first": 26,
 "rank": 1903
 },
 "fora": {
-"met": 6,
+"met": 7,
 "books": [
 1,
 6,
 12,
 23,
 27,
-28
+28,
+31
 ],
 "first": 1,
 "rank": 227
 },
 "foram": {
-"met": 1,
+"met": 3,
 "books": [
-7
+7,
+31,
+32
 ],
 "first": 7,
 "rank": 91
@@ -6808,12 +7670,13 @@
 "rank": null
 },
 "força": {
-"met": 4,
+"met": 5,
 "books": [
 4,
 5,
 16,
-29
+29,
+30
 ],
 "first": 4,
 "rank": 386
@@ -6839,7 +7702,7 @@
 "rank": 2028
 },
 "fotografia": {
-"met": 8,
+"met": 11,
 "books": [
 5,
 7,
@@ -6847,18 +7710,24 @@
 11,
 17,
 23,
-27
+27,
+30,
+32,
+35
 ],
 "first": 5,
 "rank": 1784
 },
 "fotografias": {
-"met": 4,
+"met": 7,
 "books": [
 6,
 7,
 8,
-13
+13,
+31,
+32,
+33
 ],
 "first": 6,
 "rank": 3111
@@ -6872,14 +7741,15 @@
 "rank": null
 },
 "frente": {
-"met": 8,
+"met": 9,
 "books": [
 6,
 17,
 18,
 20,
 21,
-27
+27,
+31
 ],
 "first": 6,
 "rank": 254
@@ -6901,20 +7771,22 @@
 "rank": null
 },
 "fria": {
-"met": 3,
+"met": 4,
 "books": [
 3,
 9,
-28
+28,
+34
 ],
 "first": 3,
 "rank": 3050
 },
 "frio": {
-"met": 2,
+"met": 3,
 "books": [
 6,
-21
+21,
+31
 ],
 "first": 6,
 "rank": 1351
@@ -6945,12 +7817,13 @@
 "rank": null
 },
 "fui": {
-"met": 5,
+"met": 6,
 "books": [
 15,
 24,
 27,
-29
+29,
+35
 ],
 "first": 15,
 "rank": 337
@@ -6972,7 +7845,7 @@
 "rank": null
 },
 "funchal": {
-"met": 14,
+"met": 16,
 "books": [
 1,
 6,
@@ -6982,7 +7855,9 @@
 22,
 25,
 26,
-29
+29,
+31,
+33
 ],
 "first": 1,
 "rank": null
@@ -7004,22 +7879,24 @@
 "rank": null
 },
 "funcionário": {
-"met": 3,
+"met": 4,
 "books": [
 5,
-11
+11,
+30
 ],
 "first": 5,
 "rank": 3981
 },
 "fundo": {
-"met": 5,
+"met": 6,
 "books": [
 8,
 14,
 16,
 17,
-18
+18,
+33
 ],
 "first": 8,
 "rank": 800
@@ -7034,9 +7911,10 @@
 "rank": 411
 },
 "fácil": {
-"met": 1,
+"met": 2,
 "books": [
-24
+24,
+32
 ],
 "first": 24,
 "rank": 432
@@ -7058,18 +7936,20 @@
 "rank": null
 },
 "gaivotas": {
-"met": 2,
+"met": 3,
 "books": [
 7,
-24
+24,
+32
 ],
 "first": 7,
 "rank": null
 },
 "galão": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "first": 5,
 "rank": null
@@ -7107,10 +7987,12 @@
 "rank": null
 },
 "garajau": {
-"met": 3,
+"met": 5,
 "books": [
 8,
-9
+9,
+33,
+34
 ],
 "first": 8,
 "rank": null
@@ -7133,10 +8015,11 @@
 "rank": 4727
 },
 "garrafas": {
-"met": 3,
+"met": 4,
 "books": [
 9,
-15
+15,
+34
 ],
 "first": 9,
 "rank": null
@@ -7161,10 +8044,11 @@
 "rank": 4139
 },
 "gelado": {
-"met": 2,
+"met": 3,
 "books": [
 6,
-26
+26,
+31
 ],
 "first": 6,
 "rank": null
@@ -7223,17 +8107,19 @@
 "rank": null
 },
 "gordo": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "first": 9,
 "rank": 4636
 },
 "gorro": {
-"met": 2,
+"met": 4,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
@@ -7337,9 +8223,10 @@
 "rank": null
 },
 "graus": {
-"met": 2,
+"met": 4,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": 3322
@@ -7386,6 +8273,16 @@
 "first": 14,
 "rank": 3408
 },
+"gritei": {
+"met": 3,
+"books": [
+30,
+32,
+34
+],
+"first": 30,
+"rank": null
+},
 "gritou": {
 "met": 2,
 "books": [
@@ -7422,9 +8319,10 @@
 "rank": null
 },
 "guarda-sol": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
@@ -7446,13 +8344,16 @@
 "rank": null
 },
 "havia": {
-"met": 7,
+"met": 13,
 "books": [
 6,
 7,
 21,
 25,
-28
+28,
+30,
+31,
+33
 ],
 "first": 6,
 "rank": 288
@@ -7466,7 +8367,7 @@
 "rank": null
 },
 "hoje": {
-"met": 14,
+"met": 19,
 "books": [
 2,
 3,
@@ -7478,7 +8379,10 @@
 24,
 25,
 26,
-29
+29,
+30,
+32,
+35
 ],
 "first": 2,
 "rank": 109
@@ -7493,22 +8397,24 @@
 "rank": 228
 },
 "homens": {
-"met": 5,
+"met": 6,
 "books": [
 5,
 21,
 23,
-27
+27,
+30
 ],
 "first": 5,
 "rank": 378
 },
 "hora": {
-"met": 3,
+"met": 4,
 "books": [
 5,
 14,
-27
+27,
+30
 ],
 "first": 5,
 "rank": 213
@@ -7522,11 +8428,12 @@
 "rank": 238
 },
 "horizonte": {
-"met": 3,
+"met": 4,
 "books": [
 6,
 13,
-21
+21,
+31
 ],
 "first": 6,
 "rank": 2069
@@ -7579,17 +8486,27 @@
 "rank": 83
 },
 "ia": {
-"met": 8,
+"met": 11,
 "books": [
 16,
 17,
 21,
 25,
 27,
-29
+29,
+33,
+35
 ],
 "first": 16,
 "rank": 561
+},
+"ias": {
+"met": 1,
+"books": [
+31
+],
+"first": 31,
+"rank": null
 },
 "idade": {
 "met": 3,
@@ -7602,9 +8519,11 @@
 "rank": 579
 },
 "ideia": {
-"met": 1,
+"met": 3,
 "books": [
-25
+25,
+30,
+35
 ],
 "first": 25,
 "rank": 486
@@ -7618,11 +8537,12 @@
 "rank": 1352
 },
 "idosa": {
-"met": 3,
+"met": 4,
 "books": [
 10,
 12,
-22
+22,
+35
 ],
 "first": 10,
 "rank": null
@@ -7670,6 +8590,14 @@
 ],
 "first": 8,
 "rank": null
+},
+"importante": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
+"rank": 289
 },
 "impressionado": {
 "met": 1,
@@ -7721,9 +8649,10 @@
 "rank": 3743
 },
 "inverno": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": 2149
@@ -7755,12 +8684,14 @@
 "rank": null
 },
 "isso": {
-"met": 4,
+"met": 6,
 "books": [
 10,
 15,
 23,
-26
+26,
+33,
+35
 ],
 "first": 10,
 "rank": 36
@@ -7784,7 +8715,7 @@
 "rank": null
 },
 "janela": {
-"met": 16,
+"met": 18,
 "books": [
 1,
 2,
@@ -7797,7 +8728,9 @@
 25,
 26,
 27,
-28
+28,
+33,
+35
 ],
 "first": 1,
 "rank": 2150
@@ -7813,13 +8746,14 @@
 "rank": null
 },
 "jantar": {
-"met": 7,
+"met": 8,
 "books": [
 10,
 12,
 13,
 19,
-24
+24,
+35
 ],
 "first": 10,
 "rank": 1944
@@ -7841,18 +8775,20 @@
 "rank": null
 },
 "jardins": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "first": 5,
 "rank": null
 },
 "joelhos": {
-"met": 2,
+"met": 3,
 "books": [
 10,
-16
+16,
+35
 ],
 "first": 10,
 "rank": null
@@ -7916,7 +8852,7 @@
 "rank": 2504
 },
 "joão": {
-"met": 51,
+"met": 62,
 "books": [
 7,
 8,
@@ -7935,7 +8871,10 @@
 23,
 24,
 26,
-27
+27,
+33,
+34,
+35
 ],
 "first": 7,
 "rank": null
@@ -7979,7 +8918,7 @@
 "rank": null
 },
 "já": {
-"met": 19,
+"met": 24,
 "books": [
 1,
 4,
@@ -7995,7 +8934,10 @@
 24,
 25,
 27,
-29
+29,
+31,
+33,
+34
 ],
 "first": 1,
 "rank": 37
@@ -8027,7 +8969,7 @@
 "rank": null
 },
 "lado": {
-"met": 20,
+"met": 25,
 "books": [
 1,
 3,
@@ -8042,15 +8984,19 @@
 20,
 24,
 25,
-28
+28,
+30,
+31,
+34
 ],
 "first": 1,
 "rank": 182
 },
 "ladrava": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": null
@@ -8113,6 +9059,14 @@
 1
 ],
 "first": 1,
+"rank": null
+},
+"largou": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
 "rank": null
 },
 "lavam": {
@@ -8252,33 +9206,45 @@
 "rank": null
 },
 "levantou": {
-"met": 2,
+"met": 3,
 "books": [
-21
+21,
+35
 ],
 "first": 21,
 "rank": null
 },
 "levantou-se": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": null
 },
 "levar": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "first": 10,
 "rank": 488
 },
-"levei": {
+"levava": {
 "met": 1,
 "books": [
-29
+35
+],
+"first": 35,
+"rank": null
+},
+"levei": {
+"met": 2,
+"books": [
+29,
+31
 ],
 "first": 29,
 "rank": null
@@ -8299,6 +9265,14 @@
 "first": 17,
 "rank": null
 },
+"lhe": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": 295
+},
 "lido": {
 "met": 1,
 "books": [
@@ -8316,6 +9290,22 @@
 "first": 5,
 "rank": 803
 },
+"liga-me": {
+"met": 1,
+"books": [
+31
+],
+"first": 31,
+"rank": null
+},
+"liguei": {
+"met": 1,
+"books": [
+30
+],
+"first": 30,
+"rank": null
+},
 "limpa": {
 "met": 1,
 "books": [
@@ -8325,9 +9315,10 @@
 "rank": 2940
 },
 "limpa-para-brisas": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
@@ -8342,9 +9333,10 @@
 "rank": 4070
 },
 "limão": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": null
@@ -8375,12 +9367,13 @@
 "rank": 4479
 },
 "lisboa": {
-"met": 5,
+"met": 6,
 "books": [
 19,
 20,
 25,
-26
+26,
+31
 ],
 "first": 19,
 "rank": 1215
@@ -8394,9 +9387,10 @@
 "rank": 461
 },
 "livre": {
-"met": 1,
+"met": 2,
 "books": [
-18
+18,
+35
 ],
 "first": 18,
 "rank": 499
@@ -8412,9 +9406,10 @@
 "rank": 349
 },
 "livros": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "first": 10,
 "rank": 658
@@ -8438,14 +9433,15 @@
 "rank": null
 },
 "logo": {
-"met": 8,
+"met": 9,
 "books": [
 9,
 19,
 23,
 26,
 27,
-28
+28,
+32
 ],
 "first": 9,
 "rank": 291
@@ -8483,6 +9479,14 @@
 ],
 "first": 17,
 "rank": null
+},
+"louco": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": 1558
 },
 "loureiros": {
 "met": 1,
@@ -8527,11 +9531,12 @@
 "rank": null
 },
 "luvas": {
-"met": 3,
+"met": 4,
 "books": [
 6,
 11,
-21
+21,
+31
 ],
 "first": 6,
 "rank": null
@@ -8545,16 +9550,18 @@
 "rank": 565
 },
 "luzes": {
-"met": 2,
+"met": 4,
 "books": [
 6,
-10
+10,
+31,
+35
 ],
 "first": 6,
 "rank": 4560
 },
 "lá": {
-"met": 23,
+"met": 27,
 "books": [
 1,
 3,
@@ -8573,7 +9580,10 @@
 23,
 25,
 27,
-28
+28,
+31,
+33,
+35
 ],
 "first": 1,
 "rank": 135
@@ -8598,18 +9608,19 @@
 "rank": null
 },
 "madeira": {
-"met": 4,
+"met": 5,
 "books": [
 6,
 14,
 15,
-18
+18,
+31
 ],
 "first": 6,
 "rank": 1488
 },
 "mais": {
-"met": 20,
+"met": 28,
 "books": [
 6,
 7,
@@ -8625,7 +9636,12 @@
 26,
 27,
 28,
-29
+29,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 6,
 "rank": 21
@@ -8679,7 +9695,7 @@
 "rank": null
 },
 "manhã": {
-"met": 18,
+"met": 20,
 "books": [
 1,
 3,
@@ -8695,7 +9711,9 @@
 19,
 23,
 25,
-26
+26,
+31,
+32
 ],
 "first": 1,
 "rank": 397
@@ -8738,7 +9756,7 @@
 "rank": 2751
 },
 "mar": {
-"met": 35,
+"met": 42,
 "books": [
 1,
 2,
@@ -8761,7 +9779,11 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33
 ],
 "first": 1,
 "rank": 780
@@ -8794,10 +9816,11 @@
 "rank": 954
 },
 "marcava": {
-"met": 3,
+"met": 4,
 "books": [
 6,
-27
+27,
+31
 ],
 "first": 6,
 "rank": null
@@ -8820,10 +9843,11 @@
 "rank": 1128
 },
 "marina": {
-"met": 3,
+"met": 4,
 "books": [
 8,
-13
+13,
+33
 ],
 "first": 8,
 "rank": 3060
@@ -8837,14 +9861,17 @@
 "rank": null
 },
 "marta": {
-"met": 16,
+"met": 24,
 "books": [
 7,
 8,
 9,
 15,
 22,
-24
+24,
+32,
+33,
+34
 ],
 "first": 7,
 "rank": null
@@ -8858,7 +9885,7 @@
 "rank": null
 },
 "mas": {
-"met": 52,
+"met": 67,
 "books": [
 1,
 3,
@@ -8881,7 +9908,13 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 23
@@ -8895,31 +9928,34 @@
 "rank": null
 },
 "mau": {
-"met": 1,
+"met": 2,
 "books": [
-23
+23,
+35
 ],
 "first": 23,
 "rank": 1829
 },
 "me": {
-"met": 9,
+"met": 10,
 "books": [
 15,
 20,
 25,
 26,
-29
+29,
+34
 ],
 "first": 15,
 "rank": null
 },
 "mecânico": {
-"met": 3,
+"met": 4,
 "books": [
 10,
 11,
-21
+21,
+35
 ],
 "first": 10,
 "rank": null
@@ -8949,7 +9985,7 @@
 "rank": null
 },
 "medo": {
-"met": 10,
+"met": 14,
 "books": [
 3,
 9,
@@ -8957,16 +9993,19 @@
 14,
 21,
 27,
-28
+28,
+31,
+34
 ],
 "first": 3,
 "rank": 350
 },
 "meia": {
-"met": 2,
+"met": 3,
 "books": [
 5,
-14
+14,
+30
 ],
 "first": 5,
 "rank": 992
@@ -8994,11 +10033,12 @@
 "rank": 176
 },
 "meio-dia": {
-"met": 3,
+"met": 4,
 "books": [
 7,
 13,
-21
+21,
+32
 ],
 "first": 7,
 "rank": null
@@ -9012,12 +10052,14 @@
 "rank": 2702
 },
 "melhor": {
-"met": 4,
+"met": 6,
 "books": [
 25,
 26,
 28,
-29
+29,
+32,
+33
 ],
 "first": 25,
 "rank": 89
@@ -9065,12 +10107,14 @@
 "rank": 139
 },
 "mensagem": {
-"met": 5,
+"met": 7,
 "books": [
 7,
 9,
 12,
-16
+16,
+32,
+34
 ],
 "first": 7,
 "rank": 611
@@ -9103,25 +10147,29 @@
 "rank": null
 },
 "mergulhar": {
-"met": 1,
+"met": 3,
 "books": [
-8
+8,
+33,
+34
 ],
 "first": 8,
 "rank": null
 },
 "mergulho": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "first": 9,
 "rank": null
 },
 "mero": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "first": 9,
 "rank": null
@@ -9147,22 +10195,26 @@
 "rank": 338
 },
 "mesma": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "first": 5,
 "rank": 255
 },
 "mesmo": {
-"met": 6,
+"met": 10,
 "books": [
 6,
 8,
 10,
 12,
 14,
-26
+26,
+31,
+34,
+35
 ],
 "first": 6,
 "rank": 52
@@ -9192,7 +10244,7 @@
 "rank": null
 },
 "meu": {
-"met": 17,
+"met": 26,
 "books": [
 11,
 22,
@@ -9200,7 +10252,12 @@
 25,
 26,
 27,
-29
+29,
+30,
+32,
+33,
+34,
+35
 ],
 "first": 11,
 "rank": 42
@@ -9242,7 +10299,7 @@
 "rank": 243
 },
 "mim": {
-"met": 10,
+"met": 15,
 "books": [
 21,
 23,
@@ -9250,13 +10307,17 @@
 26,
 27,
 28,
-29
+29,
+30,
+32,
+34,
+35
 ],
 "first": 21,
 "rank": 106
 },
 "minha": {
-"met": 13,
+"met": 19,
 "books": [
 7,
 16,
@@ -9267,15 +10328,19 @@
 25,
 26,
 27,
-29
+29,
+32,
+34,
+35
 ],
 "first": 7,
 "rank": 61
 },
 "minhas": {
-"met": 1,
+"met": 2,
 "books": [
-19
+19,
+33
 ],
 "first": 19,
 "rank": 434
@@ -9302,23 +10367,25 @@
 "rank": 435
 },
 "miradouro": {
-"met": 3,
+"met": 4,
 "books": [
 3,
 6,
-28
+28,
+31
 ],
 "first": 3,
 "rank": null
 },
 "mochila": {
-"met": 5,
+"met": 6,
 "books": [
 2,
 3,
 6,
 26,
-28
+28,
+31
 ],
 "first": 2,
 "rank": null
@@ -9332,10 +10399,11 @@
 "rank": null
 },
 "moderno": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-22
+22,
+33
 ],
 "first": 8,
 "rank": 3063
@@ -9366,10 +10434,12 @@
 "rank": null
 },
 "molhado": {
-"met": 2,
+"met": 5,
 "books": [
 5,
-7
+7,
+30,
+32
 ],
 "first": 5,
 "rank": null
@@ -9392,11 +10462,12 @@
 "rank": 189
 },
 "moniz": {
-"met": 3,
+"met": 4,
 "books": [
 4,
 7,
-29
+29,
+32
 ],
 "first": 4,
 "rank": null
@@ -9428,18 +10499,28 @@
 "rank": 2601
 },
 "monte": {
-"met": 3,
+"met": 5,
 "books": [
 5,
-8
+8,
+30
 ],
 "first": 5,
 "rank": 910
 },
-"montra": {
+"montei": {
 "met": 1,
 "books": [
-5
+35
+],
+"first": 35,
+"rank": null
+},
+"montra": {
+"met": 2,
+"books": [
+5,
+30
 ],
 "first": 5,
 "rank": null
@@ -9531,6 +10612,14 @@
 "first": 27,
 "rank": null
 },
+"mostrei-lhe": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": null
+},
 "mostrou": {
 "met": 2,
 "books": [
@@ -9564,9 +10653,10 @@
 "rank": 2081
 },
 "muda": {
-"met": 1,
+"met": 2,
 "books": [
-20
+20,
+30
 ],
 "first": 20,
 "rank": 2302
@@ -9581,9 +10671,10 @@
 "rank": 934
 },
 "mudar": {
-"met": 1,
+"met": 2,
 "books": [
-29
+29,
+35
 ],
 "first": 29,
 "rank": 580
@@ -9597,16 +10688,25 @@
 "rank": null
 },
 "mudou": {
-"met": 2,
+"met": 3,
 "books": [
 6,
-21
+21,
+35
 ],
 "first": 6,
 "rank": 1058
 },
+"muita": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": 365
+},
 "muitas": {
-"met": 10,
+"met": 12,
 "books": [
 3,
 6,
@@ -9616,13 +10716,15 @@
 19,
 21,
 23,
-28
+28,
+31,
+32
 ],
 "first": 3,
 "rank": 256
 },
 "muito": {
-"met": 37,
+"met": 45,
 "books": [
 1,
 2,
@@ -9644,7 +10746,12 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 35
@@ -9677,9 +10784,10 @@
 "rank": 4320
 },
 "mundo": {
-"met": 1,
+"met": 2,
 "books": [
-28
+28,
+34
 ],
 "first": 28,
 "rank": 76
@@ -9706,26 +10814,36 @@
 "first": 3,
 "rank": null
 },
-"máscaras": {
+"má": {
 "met": 1,
 "books": [
-9
+35
+],
+"first": 35,
+"rank": 2303
+},
+"máscaras": {
+"met": 2,
+"books": [
+9,
+34
 ],
 "first": 9,
 "rank": null
 },
 "mãe": {
-"met": 14,
+"met": 19,
 "books": [
 19,
 20,
-24
+24,
+31
 ],
 "first": 19,
 "rank": 158
 },
 "mão": {
-"met": 21,
+"met": 24,
 "books": [
 8,
 9,
@@ -9740,7 +10858,10 @@
 23,
 24,
 25,
-27
+27,
+33,
+34,
+35
 ],
 "first": 8,
 "rank": 419
@@ -9769,11 +10890,12 @@
 "rank": 2394
 },
 "mês": {
-"met": 3,
+"met": 4,
 "books": [
 8,
 22,
-24
+24,
+33
 ],
 "first": 8,
 "rank": 412
@@ -9788,7 +10910,7 @@
 "rank": 231
 },
 "na": {
-"met": 107,
+"met": 132,
 "books": [
 1,
 2,
@@ -9818,13 +10940,19 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 15
 },
 "nada": {
-"met": 13,
+"met": 16,
 "books": [
 6,
 7,
@@ -9836,7 +10964,10 @@
 21,
 23,
 27,
-29
+29,
+31,
+33,
+34
 ],
 "first": 6,
 "rank": 87
@@ -9850,19 +10981,21 @@
 "rank": null
 },
 "nadar": {
-"met": 1,
+"met": 2,
 "books": [
-28
+28,
+34
 ],
 "first": 28,
 "rank": null
 },
 "naquela": {
-"met": 3,
+"met": 4,
 "books": [
 19,
 24,
-29
+29,
+35
 ],
 "first": 19,
 "rank": 1830
@@ -9877,7 +11010,7 @@
 "rank": 1291
 },
 "nas": {
-"met": 11,
+"met": 12,
 "books": [
 4,
 9,
@@ -9888,24 +11021,27 @@
 23,
 27,
 28,
-29
+29,
+34
 ],
 "first": 4,
 "rank": 70
 },
 "nasceu": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": 1412
 },
 "nata": {
-"met": 2,
+"met": 3,
 "books": [
 5,
-27
+27,
+30
 ],
 "first": 5,
 "rank": null
@@ -9929,28 +11065,31 @@
 "rank": 2304
 },
 "navios": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "first": 5,
 "rank": 4752
 },
 "nem": {
-"met": 3,
+"met": 4,
 "books": [
 17,
 25,
-28
+28,
+30
 ],
 "first": 17,
 "rank": 113
 },
 "nenhum": {
-"met": 2,
+"met": 3,
 "books": [
 15,
-24
+24,
+30
 ],
 "first": 15,
 "rank": 398
@@ -9964,63 +11103,72 @@
 "rank": 462
 },
 "nervosa": {
-"met": 3,
+"met": 5,
 "books": [
 9,
 20,
-21
+21,
+32,
+34
 ],
 "first": 9,
 "rank": null
 },
 "nervoso": {
-"met": 2,
+"met": 3,
 "books": [
 24,
-29
+29,
+32
 ],
 "first": 24,
 "rank": 3544
 },
 "nessa": {
-"met": 3,
+"met": 4,
 "books": [
 22,
-26
+26,
+33
 ],
 "first": 22,
 "rank": 490
 },
 "nesse": {
-"met": 4,
+"met": 7,
 "books": [
 22,
 25,
-28
+28,
+30,
+32,
+35
 ],
 "first": 22,
 "rank": 380
 },
 "nevoeiro": {
-"met": 11,
+"met": 12,
 "books": [
 3,
 6,
 16,
 20,
 21,
-28
+28,
+31
 ],
 "first": 3,
 "rank": null
 },
 "ninguém": {
-"met": 4,
+"met": 5,
 "books": [
 13,
 16,
 25,
-27
+27,
+34
 ],
 "first": 13,
 "rank": 187
@@ -10034,7 +11182,7 @@
 "rank": 1358
 },
 "no": {
-"met": 135,
+"met": 158,
 "books": [
 1,
 2,
@@ -10064,13 +11212,19 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 13
 },
 "noite": {
-"met": 21,
+"met": 24,
 "books": [
 1,
 2,
@@ -10087,7 +11241,10 @@
 24,
 25,
 27,
-29
+29,
+32,
+33,
+35
 ],
 "first": 1,
 "rank": 163
@@ -10138,13 +11295,15 @@
 "rank": 1217
 },
 "nova": {
-"met": 7,
+"met": 9,
 "books": [
 8,
 10,
 15,
 25,
-26
+26,
+33,
+35
 ],
 "first": 8,
 "rank": 165
@@ -10177,7 +11336,7 @@
 "rank": 127
 },
 "num": {
-"met": 11,
+"met": 15,
 "books": [
 5,
 6,
@@ -10187,13 +11346,17 @@
 20,
 24,
 26,
-29
+29,
+30,
+31,
+32,
+33
 ],
 "first": 5,
 "rank": 215
 },
 "numa": {
-"met": 13,
+"met": 14,
 "books": [
 3,
 4,
@@ -10203,13 +11366,14 @@
 14,
 18,
 24,
-28
+28,
+34
 ],
 "first": 3,
 "rank": 245
 },
 "nunca": {
-"met": 9,
+"met": 11,
 "books": [
 6,
 16,
@@ -10217,24 +11381,28 @@
 24,
 25,
 26,
-29
+29,
+31,
+32
 ],
 "first": 6,
 "rank": 103
 },
 "nuvens": {
-"met": 7,
+"met": 10,
 "books": [
 5,
 6,
 18,
-27
+27,
+30,
+31
 ],
 "first": 5,
 "rank": null
 },
 "não": {
-"met": 72,
+"met": 87,
 "books": [
 2,
 3,
@@ -10259,7 +11427,13 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 2,
 "rank": 10
@@ -10273,25 +11447,28 @@
 "rank": null
 },
 "nós": {
-"met": 2,
+"met": 5,
 "books": [
 22,
-26
+26,
+33,
+34
 ],
 "first": 22,
 "rank": 123
 },
 "número": {
-"met": 2,
+"met": 3,
 "books": [
 7,
-29
+29,
+32
 ],
 "first": 7,
 "rank": 246
 },
 "o": {
-"met": 377,
+"met": 446,
 "books": [
 1,
 2,
@@ -10321,7 +11498,13 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 3
@@ -10349,6 +11532,14 @@
 10
 ],
 "first": 10,
+"rank": null
+},
+"ofereceu-nos": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
 "rank": null
 },
 "oficial": {
@@ -10426,12 +11617,14 @@
 "rank": null
 },
 "olhar": {
-"met": 4,
+"met": 6,
 "books": [
 9,
 13,
 25,
-28
+28,
+30,
+32
 ],
 "first": 9,
 "rank": 660
@@ -10445,12 +11638,13 @@
 "rank": null
 },
 "olhava": {
-"met": 5,
+"met": 6,
 "books": [
 7,
 21,
 27,
-29
+29,
+35
 ],
 "first": 7,
 "rank": null
@@ -10464,11 +11658,13 @@
 "rank": null
 },
 "olhei": {
-"met": 3,
+"met": 5,
 "books": [
 24,
 25,
-28
+28,
+30,
+34
 ],
 "first": 24,
 "rank": null
@@ -10482,33 +11678,38 @@
 "rank": null
 },
 "olho": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "first": 10,
 "rank": 1181
 },
 "olhos": {
-"met": 7,
+"met": 10,
 "books": [
 8,
 14,
 16,
 20,
 24,
-28
+28,
+33
 ],
 "first": 8,
 "rank": 502
 },
 "olhou": {
-"met": 5,
+"met": 11,
 "books": [
 7,
 25,
 26,
-29
+29,
+30,
+34,
+35
 ],
 "first": 7,
 "rank": null
@@ -10542,9 +11743,10 @@
 "rank": null
 },
 "onda": {
-"met": 1,
+"met": 3,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": 1948
@@ -10560,22 +11762,25 @@
 "rank": 3191
 },
 "onde": {
-"met": 6,
+"met": 8,
 "books": [
 10,
 13,
 14,
 18,
 19,
-28
+28,
+32,
+35
 ],
 "first": 10,
 "rank": 74
 },
 "ontem": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": 491
@@ -10589,7 +11794,7 @@
 "rank": null
 },
 "os": {
-"met": 78,
+"met": 96,
 "books": [
 2,
 5,
@@ -10615,27 +11820,35 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 2,
 "rank": 17
 },
 "ou": {
-"met": 2,
+"met": 3,
 "books": [
 7,
-18
+18,
+35
 ],
 "first": 7,
 "rank": 32
 },
 "outra": {
-"met": 4,
+"met": 5,
 "books": [
 1,
 7,
 9,
-18
+18,
+34
 ],
 "first": 1,
 "rank": 188
@@ -10651,10 +11864,11 @@
 "rank": 131
 },
 "outros": {
-"met": 2,
+"met": 3,
 "books": [
 13,
-19
+19,
+32
 ],
 "first": 13,
 "rank": 108
@@ -10684,10 +11898,20 @@
 "first": 21,
 "rank": 1694
 },
-"ouvidos": {
-"met": 1,
+"ouvia": {
+"met": 3,
 "books": [
-8
+32,
+34
+],
+"first": 32,
+"rank": null
+},
+"ouvidos": {
+"met": 2,
+"books": [
+8,
+33
 ],
 "first": 8,
 "rank": 3994
@@ -10745,11 +11969,12 @@
 "rank": null
 },
 "pai": {
-"met": 7,
+"met": 8,
 "books": [
 7,
 22,
-24
+24,
+32
 ],
 "first": 7,
 "rank": 221
@@ -10787,21 +12012,24 @@
 "rank": 475
 },
 "palha": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "first": 5,
 "rank": null
 },
 "palmas": {
-"met": 6,
+"met": 8,
 "books": [
 7,
 9,
 11,
 14,
-23
+23,
+32,
+34
 ],
 "first": 7,
 "rank": null
@@ -10817,7 +12045,7 @@
 "rank": 420
 },
 "para": {
-"met": 105,
+"met": 126,
 "books": [
 1,
 2,
@@ -10846,7 +12074,12 @@
 26,
 27,
 28,
-29
+29,
+30,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 9
@@ -10876,17 +12109,19 @@
 "rank": 2039
 },
 "parafusos": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "first": 10,
 "rank": null
 },
 "paragem": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "first": 5,
 "rank": null
@@ -10938,18 +12173,21 @@
 "rank": 210
 },
 "pareciam": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
 },
 "parede": {
-"met": 3,
+"met": 6,
 "books": [
 8,
-10
+10,
+33,
+35
 ],
 "first": 8,
 "rank": 1910
@@ -10969,6 +12207,22 @@
 ],
 "first": 11,
 "rank": 1327
+},
+"partiu": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": 3272
+},
+"partiu-se": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
+"rank": null
 },
 "passa": {
 "met": 3,
@@ -11005,6 +12259,14 @@
 "first": 6,
 "rank": 1561
 },
+"passavam": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
+"rank": null
+},
 "passeio": {
 "met": 1,
 "books": [
@@ -11030,19 +12292,29 @@
 "rank": 2211
 },
 "passou": {
-"met": 3,
+"met": 4,
 "books": [
 6,
-26
+26,
+31
 ],
 "first": 6,
 "rank": 449
 },
+"passámos": {
+"met": 1,
+"books": [
+31
+],
+"first": 31,
+"rank": null
+},
 "pastéis": {
-"met": 2,
+"met": 3,
 "books": [
 5,
-27
+27,
+30
 ],
 "first": 5,
 "rank": null
@@ -11099,22 +12371,32 @@
 "rank": null
 },
 "pediu": {
-"met": 4,
+"met": 5,
 "books": [
 24,
-29
+29,
+30
 ],
 "first": 24,
 "rank": 1182
 },
+"pediu-me": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
+"rank": null
+},
 "pedra": {
-"met": 5,
+"met": 6,
 "books": [
 3,
 8,
 18,
 26,
-28
+28,
+33
 ],
 "first": 3,
 "rank": 1562
@@ -11175,16 +12457,17 @@
 "rank": null
 },
 "peixes": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-9
+9,
+34
 ],
 "first": 8,
 "rank": 2606
 },
 "pela": {
-"met": 14,
+"met": 17,
 "books": [
 1,
 2,
@@ -11197,20 +12480,26 @@
 24,
 25,
 26,
-29
+29,
+31,
+34,
+35
 ],
 "first": 1,
 "rank": 48
 },
 "pelo": {
-"met": 7,
+"met": 10,
 "books": [
 5,
 6,
 8,
 10,
 13,
-16
+16,
+30,
+31,
+33
 ],
 "first": 5,
 "rank": 43
@@ -11221,6 +12510,14 @@
 10
 ],
 "first": 10,
+"rank": null
+},
+"pendurou": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
 "rank": null
 },
 "penha": {
@@ -11273,19 +12570,23 @@
 "rank": null
 },
 "pensava": {
-"met": 2,
+"met": 3,
 "books": [
 19,
-24
+24,
+34
 ],
 "first": 19,
 "rank": 3996
 },
 "pensei": {
-"met": 2,
+"met": 6,
 "books": [
 25,
-29
+29,
+30,
+32,
+35
 ],
 "first": 25,
 "rank": 1150
@@ -11344,12 +12645,23 @@
 "first": 2,
 "rank": 685
 },
+"percebeu": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": 4157
+},
 "percebi": {
-"met": 3,
+"met": 6,
 "books": [
 21,
 26,
-28
+28,
+30,
+33,
+34
 ],
 "first": 21,
 "rank": 2705
@@ -11361,6 +12673,14 @@
 ],
 "first": 16,
 "rank": 4087
+},
+"perdi": {
+"met": 1,
+"books": [
+31
+],
+"first": 31,
+"rank": 1879
 },
 "perfeito": {
 "met": 5,
@@ -11398,15 +12718,24 @@
 "first": 17,
 "rank": 1219
 },
+"perguntei": {
+"met": 1,
+"books": [
+30
+],
+"first": 30,
+"rank": 4570
+},
 "perguntou": {
-"met": 7,
+"met": 8,
 "books": [
 7,
 16,
 20,
 21,
 23,
-24
+24,
+35
 ],
 "first": 7,
 "rank": 2308
@@ -11451,9 +12780,10 @@
 "rank": null
 },
 "pescador": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": null
@@ -11475,11 +12805,12 @@
 "rank": 2757
 },
 "pessoas": {
-"met": 3,
+"met": 4,
 "books": [
 6,
 23,
-28
+28,
+31
 ],
 "first": 6,
 "rank": 54
@@ -11501,9 +12832,10 @@
 "rank": 2400
 },
 "pico": {
-"met": 2,
+"met": 3,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
@@ -11525,9 +12857,10 @@
 "rank": null
 },
 "pintadas": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "first": 8,
 "rank": null
@@ -11541,13 +12874,22 @@
 "rank": null
 },
 "piscinas": {
-"met": 6,
+"met": 7,
 "books": [
 4,
 7,
-29
+29,
+32
 ],
 "first": 4,
+"rank": null
+},
+"pisquei": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
 "rank": null
 },
 "pista": {
@@ -11559,11 +12901,12 @@
 "rank": 1798
 },
 "pizza": {
-"met": 3,
+"met": 5,
 "books": [
 10,
 22,
-24
+24,
+35
 ],
 "first": 10,
 "rank": 4572
@@ -11585,11 +12928,12 @@
 "rank": null
 },
 "planta": {
-"met": 3,
+"met": 4,
 "books": [
 10,
 15,
-22
+22,
+35
 ],
 "first": 10,
 "rank": 2949
@@ -11640,18 +12984,20 @@
 "rank": 889
 },
 "polegar": {
-"met": 2,
+"met": 3,
 "books": [
 9,
-19
+19,
+34
 ],
 "first": 9,
 "rank": null
 },
 "polvo": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "first": 9,
 "rank": null
@@ -11665,11 +13011,13 @@
 "rank": null
 },
 "poncha": {
-"met": 3,
+"met": 5,
 "books": [
 7,
 10,
-27
+27,
+32,
+35
 ],
 "first": 7,
 "rank": null
@@ -11683,7 +13031,7 @@
 "rank": 2215
 },
 "por": {
-"met": 25,
+"met": 28,
 "books": [
 5,
 6,
@@ -11703,25 +13051,36 @@
 22,
 24,
 26,
-27
+27,
+30,
+31
 ],
 "first": 5,
 "rank": 16
 },
 "porque": {
-"met": 5,
+"met": 6,
 "books": [
 1,
 16,
 21,
 26,
-27
+27,
+31
 ],
 "first": 1,
 "rank": 84
 },
+"porquê": {
+"met": 2,
+"books": [
+35
+],
+"first": 35,
+"rank": 2041
+},
 "porta": {
-"met": 8,
+"met": 10,
 "books": [
 2,
 5,
@@ -11730,7 +13089,9 @@
 12,
 16,
 24,
-26
+26,
+30,
+33
 ],
 "first": 2,
 "rank": 783
@@ -11744,15 +13105,16 @@
 "rank": null
 },
 "portas": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "first": 8,
 "rank": 1758
 },
 "porto": {
-"met": 13,
+"met": 16,
 "books": [
 4,
 5,
@@ -11764,7 +13126,10 @@
 22,
 24,
 25,
-29
+29,
+30,
+32,
+35
 ],
 "first": 4,
 "rank": 492
@@ -11791,9 +13156,10 @@
 "rank": 159
 },
 "poças": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "first": 5,
 "rank": null
@@ -11807,7 +13173,7 @@
 "rank": 4941
 },
 "praia": {
-"met": 19,
+"met": 22,
 "books": [
 2,
 6,
@@ -11816,15 +13182,19 @@
 10,
 14,
 26,
-29
+29,
+32,
+34,
+35
 ],
 "first": 2,
 "rank": 784
 },
 "prancha": {
-"met": 2,
+"met": 4,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": null
@@ -11870,6 +13240,14 @@
 "first": 22,
 "rank": 1222
 },
+"precisava": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": 2365
+},
 "precisem": {
 "met": 1,
 "books": [
@@ -11879,9 +13257,11 @@
 "rank": null
 },
 "preciso": {
-"met": 1,
+"met": 4,
 "books": [
-13
+13,
+33,
+34
 ],
 "first": 13,
 "rank": 233
@@ -11908,6 +13288,14 @@
 18
 ],
 "first": 18,
+"rank": null
+},
+"preocupas": {
+"met": 1,
+"books": [
+31
+],
+"first": 31,
 "rank": null
 },
 "preocupem": {
@@ -11970,11 +13358,12 @@
 "rank": null
 },
 "preta": {
-"met": 3,
+"met": 4,
 "books": [
 2,
 7,
-26
+26,
+32
 ],
 "first": 2,
 "rank": 2651
@@ -12006,20 +13395,22 @@
 "rank": 939
 },
 "primeira": {
-"met": 7,
+"met": 9,
 "books": [
 7,
 11,
 12,
 18,
 22,
-25
+25,
+34,
+35
 ],
 "first": 7,
 "rank": 177
 },
 "primeiro": {
-"met": 16,
+"met": 17,
 "books": [
 1,
 3,
@@ -12034,7 +13425,8 @@
 18,
 21,
 25,
-28
+28,
+33
 ],
 "first": 1,
 "rank": 132
@@ -12049,11 +13441,12 @@
 "rank": 274
 },
 "procura": {
-"met": 3,
+"met": 4,
 "books": [
 10,
 17,
-19
+19,
+32
 ],
 "first": 10,
 "rank": 1086
@@ -12067,11 +13460,20 @@
 "rank": 1361
 },
 "procurava": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
+"rank": null
+},
+"procurou-os": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
 "rank": null
 },
 "professor": {
@@ -12091,9 +13493,10 @@
 "rank": null
 },
 "pronta": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "first": 10,
 "rank": 2950
@@ -12107,12 +13510,13 @@
 "rank": null
 },
 "prédio": {
-"met": 5,
+"met": 7,
 "books": [
 8,
 10,
 24,
-26
+26,
+33
 ],
 "first": 8,
 "rank": 1596
@@ -12133,6 +13537,14 @@
 "first": 9,
 "rank": 571
 },
+"puderes": {
+"met": 1,
+"books": [
+31
+],
+"first": 31,
+"rank": null
+},
 "pudim": {
 "met": 3,
 "books": [
@@ -12144,9 +13556,11 @@
 "rank": null
 },
 "pus": {
-"met": 1,
+"met": 4,
 "books": [
-28
+28,
+31,
+35
 ],
 "first": 28,
 "rank": null
@@ -12179,11 +13593,12 @@
 "rank": 1835
 },
 "pé": {
-"met": 4,
+"met": 5,
 "books": [
 7,
 11,
-25
+25,
+32
 ],
 "first": 7,
 "rank": 825
@@ -12218,12 +13633,14 @@
 "rank": null
 },
 "pôr": {
-"met": 4,
+"met": 6,
 "books": [
 7,
 9,
 13,
-21
+21,
+32,
+34
 ],
 "first": 7,
 "rank": 3072
@@ -12256,15 +13673,16 @@
 "rank": 275
 },
 "quadro": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "first": 10,
 "rank": 1884
 },
 "quando": {
-"met": 26,
+"met": 35,
 "books": [
 5,
 7,
@@ -12282,15 +13700,22 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 5,
 "rank": 40
 },
 "quantos": {
-"met": 1,
+"met": 2,
 "books": [
-19
+19,
+31
 ],
 "first": 19,
 "rank": 1761
@@ -12304,35 +13729,38 @@
 "rank": 4853
 },
 "quarto": {
-"met": 2,
+"met": 3,
 "books": [
 6,
-22
+22,
+31
 ],
 "first": 6,
 "rank": 550
 },
 "quase": {
-"met": 5,
+"met": 7,
 "books": [
 10,
 14,
 19,
-29
+29,
+35
 ],
 "first": 10,
 "rank": 222
 },
 "quatro": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": 325
 },
 "que": {
-"met": 79,
+"met": 102,
 "books": [
 4,
 5,
@@ -12357,7 +13785,13 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 4,
 "rank": 4
@@ -12379,36 +13813,40 @@
 "rank": null
 },
 "quem": {
-"met": 4,
+"met": 5,
 "books": [
 9,
 10,
-15
+15,
+30
 ],
 "first": 9,
 "rank": 64
 },
 "quente": {
-"met": 7,
+"met": 10,
 "books": [
 1,
 2,
 6,
 9,
 15,
-25
+25,
+31,
+34
 ],
 "first": 1,
 "rank": 1497
 },
 "quer": {
-"met": 7,
+"met": 9,
 "books": [
 9,
 11,
 12,
 15,
-28
+28,
+34
 ],
 "first": 9,
 "rank": 120
@@ -12422,12 +13860,14 @@
 "rank": null
 },
 "queria": {
-"met": 5,
+"met": 8,
 "books": [
 20,
 21,
 26,
-28
+28,
+30,
+33
 ],
 "first": 20,
 "rank": 249
@@ -12467,9 +13907,10 @@
 "rank": null
 },
 "quinto": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "first": 8,
 "rank": 4406
@@ -12491,10 +13932,19 @@
 "first": 2,
 "rank": null
 },
-"radar": {
+"quis": {
 "met": 1,
 "books": [
-6
+30
+],
+"first": 30,
+"rank": 1186
+},
+"radar": {
+"met": 2,
+"books": [
+6,
+31
 ],
 "first": 6,
 "rank": null
@@ -12508,9 +13958,10 @@
 "rank": null
 },
 "raparigas": {
-"met": 1,
+"met": 2,
 "books": [
-29
+29,
+32
 ],
 "first": 29,
 "rank": null
@@ -12525,20 +13976,31 @@
 "rank": 2044
 },
 "rapazes": {
-"met": 1,
+"met": 2,
 "books": [
-27
+27,
+30
 ],
 "first": 27,
 "rank": 4765
 },
 "razão": {
-"met": 1,
+"met": 3,
 "books": [
-24
+24,
+30,
+31
 ],
 "first": 24,
 "rank": 745
+},
+"razões": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": 2087
 },
 "raízes": {
 "met": 3,
@@ -12582,9 +14044,10 @@
 "rank": null
 },
 "rei": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "first": 9,
 "rank": 746
@@ -12600,9 +14063,10 @@
 "rank": null
 },
 "remar": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": null
@@ -12617,7 +14081,7 @@
 "rank": 2045
 },
 "repente": {
-"met": 9,
+"met": 10,
 "books": [
 6,
 9,
@@ -12627,10 +14091,19 @@
 19,
 20,
 21,
-25
+25,
+31
 ],
 "first": 6,
 "rank": 2661
+},
+"repeti": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
+"rank": null
 },
 "respira": {
 "met": 2,
@@ -12665,13 +14138,22 @@
 "rank": 2663
 },
 "respondeu": {
-"met": 2,
+"met": 3,
 "books": [
 6,
-19
+19,
+32
 ],
 "first": 6,
 "rank": 2406
+},
+"respondi": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
+"rank": null
 },
 "resposta": {
 "met": 1,
@@ -12682,22 +14164,24 @@
 "rank": 716
 },
 "restaurante": {
-"met": 8,
+"met": 10,
 "books": [
 4,
 7,
 19,
 23,
 26,
-29
+29,
+32
 ],
 "first": 4,
 "rank": 2407
 },
 "ri-me": {
-"met": 1,
+"met": 2,
 "books": [
-21
+21,
+33
 ],
 "first": 21,
 "rank": null
@@ -12718,6 +14202,22 @@
 23
 ],
 "first": 5,
+"rank": null
+},
+"ria-se": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": null
+},
+"riam": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
 "rank": null
 },
 "ribeira": {
@@ -12746,7 +14246,7 @@
 "rank": null
 },
 "rir": {
-"met": 9,
+"met": 10,
 "books": [
 8,
 11,
@@ -12755,7 +14255,8 @@
 16,
 17,
 18,
-21
+21,
+30
 ],
 "first": 8,
 "rank": 3076
@@ -12785,7 +14286,7 @@
 "rank": null
 },
 "rita": {
-"met": 171,
+"met": 197,
 "books": [
 1,
 2,
@@ -12814,41 +14315,58 @@
 26,
 27,
 28,
-29
+29,
+30,
+32,
+33,
+35
 ],
 "first": 1,
 "rank": 4252
 },
+"riu": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
+"rank": null
+},
 "riu-se": {
-"met": 5,
+"met": 7,
 "books": [
 7,
 24,
 26,
-29
+29,
+30,
+35
 ],
 "first": 7,
 "rank": null
 },
 "rocha": {
-"met": 4,
+"met": 5,
 "books": [
 9,
 11,
-18
+18,
+34
 ],
 "first": 9,
 "rank": 2894
 },
 "rochas": {
-"met": 6,
+"met": 8,
 "books": [
 3,
 4,
 6,
 9,
 28,
-29
+29,
+31,
+34
 ],
 "first": 3,
 "rank": null
@@ -12878,6 +14396,14 @@
 "first": 19,
 "rank": null
 },
+"romântico": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
+"rank": 4168
+},
 "roupas": {
 "met": 2,
 "books": [
@@ -12887,15 +14413,16 @@
 "rank": 1392
 },
 "roxo": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": null
 },
 "rua": {
-"met": 11,
+"met": 15,
 "books": [
 1,
 5,
@@ -12905,7 +14432,10 @@
 15,
 17,
 24,
-25
+25,
+30,
+33,
+35
 ],
 "first": 1,
 "rank": 389
@@ -12920,9 +14450,10 @@
 "rank": 4413
 },
 "rápida": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": 2047
@@ -12936,25 +14467,60 @@
 "rank": null
 },
 "sabe": {
-"met": 1,
+"met": 2,
 "books": [
-21
+21,
+34
 ],
 "first": 21,
 "rank": 148
 },
+"sabem": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": 869
+},
+"saber": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
+"rank": 199
+},
+"sabes": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": 4169
+},
 "sabia": {
-"met": 7,
+"met": 9,
 "books": [
 8,
 9,
 24,
 25,
 26,
-29
+29,
+34,
+35
 ],
 "first": 8,
 "rank": 674
+},
+"sabíamos": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": null
 },
 "saco": {
 "met": 1,
@@ -12994,10 +14560,11 @@
 "rank": 941
 },
 "sair": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-26
+26,
+33
 ],
 "first": 8,
 "rank": 265
@@ -13019,9 +14586,10 @@
 "rank": 596
 },
 "salada": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "first": 8,
 "rank": null
@@ -13097,9 +14665,10 @@
 "rank": 3638
 },
 "saí": {
-"met": 1,
+"met": 2,
 "books": [
-25
+25,
+32
 ],
 "first": 25,
 "rank": null
@@ -13113,7 +14682,7 @@
 "rank": 1132
 },
 "se": {
-"met": 44,
+"met": 47,
 "books": [
 9,
 10,
@@ -13131,7 +14700,10 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+35
 ],
 "first": 9,
 "rank": 14
@@ -13150,6 +14722,14 @@
 13
 ],
 "first": 13,
+"rank": null
+},
+"secavam": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
 "rank": null
 },
 "seco": {
@@ -13210,13 +14790,14 @@
 "rank": null
 },
 "seguinte": {
-"met": 5,
+"met": 6,
 "books": [
 8,
 14,
 20,
 22,
-24
+24,
+33
 ],
 "first": 8,
 "rank": 597
@@ -13241,18 +14822,20 @@
 "rank": null
 },
 "segundo": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-12
+12,
+33
 ],
 "first": 8,
 "rank": 160
 },
 "segundos": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": 1463
@@ -13266,12 +14849,15 @@
 "rank": 1842
 },
 "sei": {
-"met": 6,
+"met": 11,
 "books": [
 21,
 24,
 27,
-28
+28,
+31,
+32,
+35
 ],
 "first": 21,
 "rank": 110
@@ -13285,18 +14871,21 @@
 "rank": 506
 },
 "seixal": {
-"met": 3,
+"met": 5,
 "books": [
 7,
-10
+10,
+32,
+35
 ],
 "first": 7,
 "rank": null
 },
 "seixos": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "first": 9,
 "rank": null
@@ -13312,7 +14901,7 @@
 "rank": 128
 },
 "sem": {
-"met": 12,
+"met": 13,
 "books": [
 2,
 8,
@@ -13323,7 +14912,8 @@
 22,
 24,
 25,
-26
+26,
+33
 ],
 "first": 2,
 "rank": 65
@@ -13341,7 +14931,7 @@
 "rank": 211
 },
 "sempre": {
-"met": 14,
+"met": 16,
 "books": [
 12,
 14,
@@ -13351,7 +14941,9 @@
 25,
 26,
 27,
-28
+28,
+33,
+34
 ],
 "first": 12,
 "rank": 92
@@ -13365,11 +14957,13 @@
 "rank": null
 },
 "senhor": {
-"met": 3,
+"met": 5,
 "books": [
 1,
 7,
-25
+25,
+32,
+34
 ],
 "first": 1,
 "rank": 465
@@ -13413,11 +15007,12 @@
 "rank": null
 },
 "sentados": {
-"met": 3,
+"met": 4,
 "books": [
 9,
 10,
-22
+22,
+34
 ],
 "first": 9,
 "rank": null
@@ -13493,11 +15088,13 @@
 "rank": 1366
 },
 "sete": {
-"met": 3,
+"met": 5,
 "books": [
 6,
 10,
-15
+15,
+31,
+35
 ],
 "first": 6,
 "rank": 807
@@ -13553,6 +15150,14 @@
 "first": 17,
 "rank": 450
 },
+"sido": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": 200
+},
 "silencioso": {
 "met": 1,
 "books": [
@@ -13562,22 +15167,24 @@
 "rank": null
 },
 "sim": {
-"met": 5,
+"met": 6,
 "books": [
 19,
 21,
 22,
-24
+24,
+31
 ],
 "first": 19,
 "rank": 137
 },
 "simpático": {
-"met": 4,
+"met": 5,
 "books": [
 2,
 7,
-13
+13,
+32
 ],
 "first": 2,
 "rank": null
@@ -13591,18 +15198,21 @@
 "rank": null
 },
 "sinais": {
-"met": 1,
+"met": 3,
 "books": [
-9
+9,
+34
 ],
 "first": 9,
 "rank": 1843
 },
 "sinal": {
-"met": 4,
+"met": 7,
 "books": [
 9,
-17
+17,
+34,
+35
 ],
 "first": 9,
 "rank": 1110
@@ -13628,13 +15238,14 @@
 "rank": null
 },
 "sobre": {
-"met": 5,
+"met": 6,
 "books": [
 5,
 9,
 14,
 18,
-22
+22,
+30
 ],
 "first": 5,
 "rank": 49
@@ -13668,18 +15279,20 @@
 "rank": null
 },
 "sofá": {
-"met": 4,
+"met": 6,
 "books": [
 7,
 8,
 10,
-19
+19,
+32,
+35
 ],
 "first": 7,
 "rank": 3640
 },
 "sol": {
-"met": 20,
+"met": 26,
 "books": [
 1,
 2,
@@ -13695,7 +15308,11 @@
 23,
 25,
 26,
-29
+29,
+30,
+31,
+32,
+34
 ],
 "first": 1,
 "rank": 718
@@ -13727,7 +15344,7 @@
 "rank": null
 },
 "sorri": {
-"met": 8,
+"met": 9,
 "books": [
 8,
 9,
@@ -13735,7 +15352,8 @@
 12,
 16,
 19,
-22
+22,
+33
 ],
 "first": 8,
 "rank": null
@@ -13768,11 +15386,21 @@
 "first": 19,
 "rank": null
 },
+"sorriso": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
+"rank": 2958
+},
 "sorriu": {
-"met": 2,
+"met": 4,
 "books": [
 26,
-29
+29,
+33,
+34
 ],
 "first": 26,
 "rank": null
@@ -13794,12 +15422,16 @@
 "rank": null
 },
 "sou": {
-"met": 5,
+"met": 10,
 "books": [
 21,
 24,
 26,
-28
+28,
+31,
+32,
+34,
+35
 ],
 "first": 21,
 "rank": 100
@@ -13824,9 +15456,10 @@
 "rank": 1424
 },
 "sozinho": {
-"met": 1,
+"met": 2,
 "books": [
-23
+23,
+35
 ],
 "first": 23,
 "rank": 1111
@@ -13856,18 +15489,20 @@
 "rank": null
 },
 "subir": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-9
+9,
+34
 ],
 "first": 8,
 "rank": 2132
 },
 "subiu": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": 4676
@@ -13889,9 +15524,10 @@
 "rank": null
 },
 "surf": {
-"met": 2,
+"met": 3,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": null
@@ -13905,9 +15541,10 @@
 "rank": null
 },
 "surfistas": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": null
@@ -13922,7 +15559,7 @@
 "rank": 1566
 },
 "sábado": {
-"met": 21,
+"met": 26,
 "books": [
 2,
 7,
@@ -13936,15 +15573,20 @@
 17,
 18,
 19,
-26
+26,
+32,
+33,
+34,
+35
 ],
 "first": 2,
 "rank": 827
 },
 "sábados": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": null
@@ -13964,9 +15606,10 @@
 "rank": 30
 },
 "séria": {
-"met": 1,
+"met": 2,
 "books": [
-11
+11,
+35
 ],
 "first": 11,
 "rank": 4344
@@ -13989,7 +15632,7 @@
 "rank": 1803
 },
 "só": {
-"met": 20,
+"met": 25,
 "books": [
 7,
 8,
@@ -14006,15 +15649,19 @@
 24,
 26,
 27,
-29
+29,
+32,
+33,
+34
 ],
 "first": 7,
 "rank": 46
 },
 "t-shirt": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
@@ -14042,7 +15689,7 @@
 "rank": 423
 },
 "também": {
-"met": 16,
+"met": 21,
 "books": [
 8,
 9,
@@ -14056,7 +15703,11 @@
 24,
 26,
 27,
-28
+28,
+30,
+32,
+33,
+35
 ],
 "first": 8,
 "rank": 39
@@ -14089,9 +15740,10 @@
 "rank": 223
 },
 "tantos": {
-"met": 1,
+"met": 2,
 "books": [
-25
+25,
+31
 ],
 "first": 25,
 "rank": 1804
@@ -14106,24 +15758,26 @@
 "rank": null
 },
 "tapete": {
-"met": 2,
+"met": 3,
 "books": [
 10,
-19
+19,
+35
 ],
 "first": 10,
 "rank": null
 },
 "tapou": {
-"met": 1,
+"met": 3,
 "books": [
-21
+21,
+33
 ],
 "first": 21,
 "rank": null
 },
 "tarde": {
-"met": 17,
+"met": 23,
 "books": [
 2,
 4,
@@ -14138,16 +15792,22 @@
 20,
 26,
 28,
-29
+29,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 2,
 "rank": 257
 },
 "tartaruga": {
-"met": 3,
+"met": 4,
 "books": [
 8,
-9
+9,
+34
 ],
 "first": 8,
 "rank": null
@@ -14161,11 +15821,12 @@
 "rank": 3643
 },
 "te": {
-"met": 3,
+"met": 4,
 "books": [
 15,
 23,
-26
+26,
+31
 ],
 "first": 15,
 "rank": 55
@@ -14179,18 +15840,37 @@
 "first": 28,
 "rank": 1190
 },
+"telefonou": {
+"met": 1,
+"books": [
+32
+],
+"first": 32,
+"rank": null
+},
+"telefonou-me": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": null
+},
 "teleférico": {
-"met": 5,
+"met": 9,
 "books": [
 5,
 8,
-9
+9,
+30,
+33,
+34
 ],
 "first": 5,
 "rank": null
 },
 "telemóvel": {
-"met": 16,
+"met": 21,
 "books": [
 5,
 7,
@@ -14201,25 +15881,30 @@
 12,
 15,
 16,
-19
+19,
+30,
+33,
+34
 ],
 "first": 5,
 "rank": null
 },
 "telhados": {
-"met": 5,
+"met": 7,
 "books": [
 5,
 8,
 14,
 24,
-25
+25,
+30,
+33
 ],
 "first": 5,
 "rank": null
 },
 "tem": {
-"met": 13,
+"met": 15,
 "books": [
 2,
 3,
@@ -14230,7 +15915,8 @@
 19,
 23,
 27,
-29
+29,
+31
 ],
 "first": 2,
 "rank": 29
@@ -14245,7 +15931,7 @@
 "rank": 267
 },
 "tempo": {
-"met": 10,
+"met": 13,
 "books": [
 6,
 10,
@@ -14255,7 +15941,9 @@
 24,
 25,
 27,
-29
+29,
+33,
+35
 ],
 "first": 6,
 "rank": 79
@@ -14269,14 +15957,15 @@
 "rank": 341
 },
 "tenho": {
-"met": 11,
+"met": 12,
 "books": [
 19,
 21,
 23,
 24,
 25,
-27
+27,
+30
 ],
 "first": 19,
 "rank": 85
@@ -14306,19 +15995,21 @@
 "rank": null
 },
 "ter": {
-"met": 3,
+"met": 4,
 "books": [
 11,
 12,
-25
+25,
+32
 ],
 "first": 11,
 "rank": 56
 },
 "terceira": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": 1570
@@ -14340,18 +16031,21 @@
 "rank": 620
 },
 "termo": {
-"met": 2,
+"met": 4,
 "books": [
 6,
-9
+9,
+31,
+34
 ],
 "first": 6,
 "rank": 1464
 },
 "termómetro": {
-"met": 2,
+"met": 3,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
@@ -14413,7 +16107,7 @@
 "rank": null
 },
 "tinha": {
-"met": 20,
+"met": 29,
 "books": [
 13,
 14,
@@ -14423,7 +16117,12 @@
 25,
 26,
 28,
-29
+29,
+30,
+31,
+33,
+34,
+35
 ],
 "first": 13,
 "rank": 149
@@ -14456,28 +16155,55 @@
 "rank": null
 },
 "tiraram": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
 },
 "tirava": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "first": 7,
 "rank": null
 },
-"tive": {
+"tirei": {
 "met": 1,
 "books": [
-25
+30
+],
+"first": 30,
+"rank": 4861
+},
+"tirou": {
+"met": 1,
+"books": [
+30
+],
+"first": 30,
+"rank": 2274
+},
+"tive": {
+"met": 2,
+"books": [
+25,
+31
 ],
 "first": 25,
 "rank": 687
+},
+"tivemos": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
+"rank": 2413
 },
 "tiveres": {
 "met": 1,
@@ -14515,11 +16241,12 @@
 "rank": null
 },
 "toalhas": {
-"met": 3,
+"met": 4,
 "books": [
 9,
 18,
-26
+26,
+34
 ],
 "first": 9,
 "rank": null
@@ -14550,26 +16277,28 @@
 "rank": null
 },
 "tocou": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": 3854
 },
 "toda": {
-"met": 4,
+"met": 5,
 "books": [
 15,
 16,
 17,
-23
+23,
+32
 ],
 "first": 15,
 "rank": 166
 },
 "todas": {
-"met": 7,
+"met": 9,
 "books": [
 1,
 8,
@@ -14577,15 +16306,18 @@
 19,
 22,
 23,
-25
+25,
+31,
+34
 ],
 "first": 1,
 "rank": 179
 },
 "todo": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "first": 5,
 "rank": 104
@@ -14617,9 +16349,10 @@
 "rank": null
 },
 "torto": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "first": 10,
 "rank": null
@@ -14634,11 +16367,12 @@
 "rank": 1395
 },
 "trabalhar": {
-"met": 3,
+"met": 4,
 "books": [
 6,
 22,
-29
+29,
+31
 ],
 "first": 6,
 "rank": 537
@@ -14653,14 +16387,16 @@
 "rank": 3856
 },
 "trabalho": {
-"met": 6,
+"met": 8,
 "books": [
 19,
 20,
 21,
 22,
 24,
-26
+26,
+30,
+33
 ],
 "first": 19,
 "rank": 122
@@ -14805,6 +16541,14 @@
 "first": 18,
 "rank": null
 },
+"tremia": {
+"met": 1,
+"books": [
+31
+],
+"first": 31,
+"rank": null
+},
 "tremiam-me": {
 "met": 1,
 "books": [
@@ -14822,10 +16566,11 @@
 "rank": null
 },
 "trilho": {
-"met": 2,
+"met": 3,
 "books": [
 6,
-21
+21,
+31
 ],
 "first": 6,
 "rank": null
@@ -14841,12 +16586,13 @@
 "rank": 2899
 },
 "triste": {
-"met": 5,
+"met": 6,
 "books": [
 5,
 22,
 24,
-28
+28,
+30
 ],
 "first": 5,
 "rank": 1134
@@ -14877,25 +16623,27 @@
 "rank": 1770
 },
 "trás": {
-"met": 3,
+"met": 4,
 "books": [
 6,
 11,
-18
+18,
+31
 ],
 "first": 6,
 "rank": 809
 },
 "trânsito": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "first": 8,
 "rank": 2520
 },
 "três": {
-"met": 12,
+"met": 15,
 "books": [
 1,
 6,
@@ -14907,18 +16655,21 @@
 18,
 19,
 22,
-25
+25,
+31,
+32
 ],
 "first": 1,
 "rank": 155
 },
 "tu": {
-"met": 5,
+"met": 6,
 "books": [
 14,
 17,
 21,
-22
+22,
+31
 ],
 "first": 14,
 "rank": 224
@@ -14932,7 +16683,7 @@
 "rank": 622
 },
 "tudo": {
-"met": 13,
+"met": 22,
 "books": [
 9,
 10,
@@ -14940,21 +16691,27 @@
 21,
 25,
 26,
-27
+27,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 9,
 "rank": 57
 },
 "táxis": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "first": 8,
 "rank": null
 },
 "tão": {
-"met": 8,
+"met": 9,
 "books": [
 6,
 15,
@@ -14962,7 +16719,8 @@
 24,
 25,
 26,
-29
+29,
+35
 ],
 "first": 6,
 "rank": 111
@@ -14986,19 +16744,21 @@
 "rank": 4589
 },
 "túneis": {
-"met": 2,
+"met": 4,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": null
 },
 "túnel": {
-"met": 5,
+"met": 6,
 "books": [
 3,
 6,
-28
+28,
+31
 ],
 "first": 3,
 "rank": null
@@ -15020,7 +16780,7 @@
 "rank": null
 },
 "um": {
-"met": 155,
+"met": 178,
 "books": [
 1,
 2,
@@ -15050,13 +16810,19 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 11
 },
 "uma": {
-"met": 93,
+"met": 116,
 "books": [
 1,
 2,
@@ -15085,7 +16851,13 @@
 26,
 27,
 28,
-29
+29,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 12
@@ -15160,35 +16932,39 @@
 "rank": 538
 },
 "vamos": {
-"met": 8,
+"met": 11,
 "books": [
 5,
 7,
 13,
 16,
 22,
-24
+24,
+30
 ],
 "first": 5,
 "rank": 190
 },
 "varanda": {
-"met": 7,
+"met": 11,
 "books": [
 8,
 10,
 15,
 22,
-24
+24,
+33,
+35
 ],
 "first": 8,
 "rank": null
 },
 "vasos": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-12
+12,
+33
 ],
 "first": 8,
 "rank": null
@@ -15300,13 +17076,16 @@
 "rank": null
 },
 "velha": {
-"met": 5,
+"met": 8,
 "books": [
 8,
 9,
 10,
 19,
-22
+22,
+33,
+34,
+35
 ],
 "first": 8,
 "rank": 1540
@@ -15328,13 +17107,14 @@
 "rank": 874
 },
 "vem": {
-"met": 5,
+"met": 6,
 "books": [
 5,
 16,
 22,
 23,
-24
+24,
+30
 ],
 "first": 5,
 "rank": 229
@@ -15365,12 +17145,21 @@
 "rank": null
 },
 "vendido": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "first": 8,
 "rank": 4683
+},
+"vendo": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": 1252
 },
 "vens": {
 "met": 1,
@@ -15381,20 +17170,22 @@
 "rank": null
 },
 "vento": {
-"met": 7,
+"met": 9,
 "books": [
 5,
 10,
 13,
 14,
 23,
-28
+28,
+30,
+35
 ],
 "first": 5,
 "rank": 1847
 },
 "ver": {
-"met": 9,
+"met": 10,
 "books": [
 8,
 9,
@@ -15402,10 +17193,19 @@
 22,
 24,
 25,
-29
+29,
+32
 ],
 "first": 8,
 "rank": 88
+},
+"verdade": {
+"met": 1,
+"books": [
+35
+],
+"first": 35,
+"rank": 191
 },
 "verde": {
 "met": 4,
@@ -15426,8 +17226,16 @@
 "first": 7,
 "rank": 4018
 },
+"vergonha": {
+"met": 1,
+"books": [
+33
+],
+"first": 33,
+"rank": 1600
+},
 "vermelha": {
-"met": 11,
+"met": 14,
 "books": [
 7,
 9,
@@ -15437,7 +17245,10 @@
 22,
 23,
 24,
-27
+27,
+32,
+34,
+35
 ],
 "first": 7,
 "rank": 2372
@@ -15454,19 +17265,21 @@
 "rank": 1271
 },
 "vermelhos": {
-"met": 3,
+"met": 4,
 "books": [
 5,
 8,
-25
+25,
+30
 ],
 "first": 5,
 "rank": null
 },
 "verão": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": 964
@@ -15477,6 +17290,14 @@
 20
 ],
 "first": 20,
+"rank": null
+},
+"vesti": {
+"met": 1,
+"books": [
+31
+],
+"first": 31,
 "rank": null
 },
 "vestia": {
@@ -15512,7 +17333,7 @@
 "rank": null
 },
 "vez": {
-"met": 12,
+"met": 14,
 "books": [
 1,
 7,
@@ -15522,48 +17343,66 @@
 17,
 18,
 19,
-22
+22,
+34,
+35
 ],
 "first": 1,
 "rank": 96
 },
 "vezes": {
-"met": 6,
+"met": 11,
 "books": [
 8,
 16,
 18,
 26,
-28
+28,
+32,
+33,
+34
 ],
 "first": 8,
 "rank": 171
 },
 "vi": {
-"met": 6,
+"met": 9,
 "books": [
 6,
 23,
 26,
 27,
-29
+29,
+32,
+34,
+35
 ],
 "first": 6,
 "rank": 312
 },
 "via": {
-"met": 2,
+"met": 3,
 "books": [
 6,
-21
+21,
+31
 ],
 "first": 6,
 "rank": 509
 },
-"viaduto": {
+"via-se": {
 "met": 1,
 "books": [
-6
+33
+],
+"first": 33,
+"rank": null
+},
+"viaduto": {
+"met": 2,
+"books": [
+6,
+31
 ],
 "first": 6,
 "rank": null
@@ -15579,11 +17418,21 @@
 "first": 9,
 "rank": null
 },
+"vibrou": {
+"met": 1,
+"books": [
+34
+],
+"first": 34,
+"rank": null
+},
 "vida": {
-"met": 2,
+"met": 4,
 "books": [
 25,
-29
+29,
+30,
+35
 ],
 "first": 25,
 "rank": 80
@@ -15622,9 +17471,10 @@
 "rank": 1428
 },
 "vimos": {
-"met": 1,
+"met": 2,
 "books": [
-28
+28,
+30
 ],
 "first": 28,
 "rank": 3859
@@ -15658,9 +17508,10 @@
 "rank": 2051
 },
 "vinte": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "first": 6,
 "rank": 2133
@@ -15732,21 +17583,23 @@
 "rank": 523
 },
 "visto": {
-"met": 4,
+"met": 5,
 "books": [
 12,
 23,
 25,
-29
+29,
+31
 ],
 "first": 12,
 "rank": 583
 },
 "viu": {
-"met": 2,
+"met": 3,
 "books": [
 26,
-29
+29,
+33
 ],
 "first": 26,
 "rank": 466
@@ -15780,12 +17633,13 @@
 "rank": 539
 },
 "vizinha": {
-"met": 4,
+"met": 6,
 "books": [
 2,
 10,
 15,
-26
+26,
+35
 ],
 "first": 2,
 "rank": 4867
@@ -15836,13 +17690,14 @@
 "rank": null
 },
 "volta": {
-"met": 5,
+"met": 6,
 "books": [
 9,
 11,
 13,
 19,
-24
+24,
+34
 ],
 "first": 9,
 "rank": 201
@@ -15856,10 +17711,11 @@
 "rank": null
 },
 "voltar": {
-"met": 2,
+"met": 3,
 "books": [
 7,
-9
+9,
+30
 ],
 "first": 7,
 "rank": 441
@@ -15882,7 +17738,7 @@
 "rank": 998
 },
 "vou": {
-"met": 8,
+"met": 9,
 "books": [
 2,
 15,
@@ -15890,7 +17746,8 @@
 23,
 25,
 26,
-29
+29,
+32
 ],
 "first": 2,
 "rank": 75
@@ -15939,18 +17796,21 @@
 "rank": null
 },
 "zona": {
-"met": 4,
+"met": 7,
 "books": [
 8,
 9,
 10,
-19
+19,
+33,
+34,
+35
 ],
 "first": 8,
 "rank": 922
 },
 "à": {
-"met": 78,
+"met": 97,
 "books": [
 1,
 2,
@@ -15977,13 +17837,19 @@
 25,
 26,
 27,
-28
+28,
+30,
+31,
+32,
+33,
+34,
+35
 ],
 "first": 1,
 "rank": 33
 },
 "às": {
-"met": 9,
+"met": 13,
 "books": [
 1,
 6,
@@ -15991,13 +17857,16 @@
 19,
 25,
 26,
-28
+28,
+31,
+32,
+33
 ],
 "first": 1,
 "rank": 118
 },
 "água": {
-"met": 16,
+"met": 21,
 "books": [
 2,
 3,
@@ -16008,7 +17877,10 @@
 18,
 20,
 26,
-28
+28,
+32,
+34,
+35
 ],
 "first": 2,
 "rank": 235
@@ -16043,7 +17915,7 @@
 "rank": 2010
 },
 "é": {
-"met": 57,
+"met": 62,
 "books": [
 1,
 2,
@@ -16070,7 +17942,10 @@
 25,
 26,
 27,
-28
+28,
+30,
+33,
+35
 ],
 "first": 1,
 "rank": 8
@@ -16085,10 +17960,11 @@
 "rank": 1965
 },
 "íamos": {
-"met": 2,
+"met": 3,
 "books": [
 26,
-28
+28,
+30
 ],
 "first": 26,
 "rank": null
@@ -16103,12 +17979,13 @@
 "rank": 3372
 },
 "última": {
-"met": 4,
+"met": 5,
 "books": [
 10,
 11,
 20,
-21
+21,
+35
 ],
 "first": 10,
 "rank": 381
@@ -16125,9 +18002,10 @@
 },
 "keys": {
 "abana": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "shown": "abana"
 },
@@ -16140,19 +18018,21 @@
 "shown": "abana a cabeça"
 },
 "abraca": {
-"met": 2,
+"met": 3,
 "books": [
 9,
-16
+16,
+34
 ],
 "shown": "abraça"
 },
 "abre": {
-"met": 3,
+"met": 4,
 "books": [
 1,
 5,
-8
+8,
+33
 ],
 "shown": "abre"
 },
@@ -16172,9 +18052,10 @@
 "shown": "acende"
 },
 "acenou": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "shown": "acenou"
 },
@@ -16200,9 +18081,10 @@
 "shown": "aeroporto"
 },
 "agencia": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "shown": "agência"
 },
@@ -16214,7 +18096,7 @@
 "shown": "agente"
 },
 "agua": {
-"met": 10,
+"met": 13,
 "books": [
 2,
 3,
@@ -16223,7 +18105,10 @@
 10,
 18,
 26,
-28
+28,
+32,
+34,
+35
 ],
 "shown": "água"
 },
@@ -16310,19 +18195,21 @@
 "shown": "árbitro"
 },
 "arcoiris": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "shown": "arco-íris"
 },
 "areia": {
-"met": 6,
+"met": 7,
 "books": [
 2,
 7,
 14,
-26
+26,
+32
 ],
 "shown": "areia"
 },
@@ -16349,10 +18236,11 @@
 "shown": "arrancam"
 },
 "arruma": {
-"met": 2,
+"met": 3,
 "books": [
 10,
-18
+18,
+35
 ],
 "shown": "arruma"
 },
@@ -16398,9 +18286,10 @@
 "shown": "autocarro"
 },
 "avenida": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "shown": "avenida"
 },
@@ -16412,9 +18301,10 @@
 "shown": "avião"
 },
 "aviso": {
-"met": 2,
+"met": 3,
 "books": [
-5
+5,
+30
 ],
 "shown": "aviso"
 },
@@ -16426,17 +18316,19 @@
 "shown": "azeitonas"
 },
 "azul": {
-"met": 2,
+"met": 3,
 "books": [
 2,
-9
+9,
+34
 ],
 "shown": "azul"
 },
 "azulejos": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "shown": "azulejos"
 },
@@ -16448,11 +18340,12 @@
 "shown": "baía"
 },
 "balcao": {
-"met": 3,
+"met": 4,
 "books": [
 7,
 11,
-19
+19,
+32
 ],
 "shown": "balcão"
 },
@@ -16490,10 +18383,11 @@
 "shown": "bancadas"
 },
 "banco": {
-"met": 2,
+"met": 3,
 "books": [
 6,
-11
+11,
+31
 ],
 "shown": "banco"
 },
@@ -16506,24 +18400,27 @@
 "shown": "bandeira"
 },
 "bar": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "shown": "bar"
 },
 "barbatanas": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "barbatanas"
 },
 "barcos": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-22
+22,
+33
 ],
 "shown": "barcos"
 },
@@ -16551,11 +18448,12 @@
 "shown": "Bebe"
 },
 "beijinhos": {
-"met": 3,
+"met": 4,
 "books": [
 9,
 12,
-16
+16,
+34
 ],
 "shown": "beijinhos"
 },
@@ -16589,9 +18487,10 @@
 "shown": "bilhete"
 },
 "binoculos": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "binóculos"
 },
@@ -16619,9 +18518,10 @@
 "shown": "bolachas"
 },
 "bolhas": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "bolhas"
 },
@@ -16664,10 +18564,11 @@
 "shown": "bomba"
 },
 "bone": {
-"met": 2,
+"met": 3,
 "books": [
 10,
-16
+16,
+35
 ],
 "shown": "boné"
 },
@@ -16687,10 +18588,11 @@
 "shown": "botas"
 },
 "braco": {
-"met": 2,
+"met": 3,
 "books": [
 7,
-9
+9,
+32
 ],
 "shown": "braço"
 },
@@ -16703,17 +18605,19 @@
 "shown": "braços"
 },
 "branco": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "branco"
 },
 "brindam": {
-"met": 2,
+"met": 3,
 "books": [
 10,
-15
+15,
+35
 ],
 "shown": "brindam"
 },
@@ -16755,26 +18659,29 @@
 "shown": "cabeça"
 },
 "cabelo": {
-"met": 2,
+"met": 3,
 "books": [
 7,
-21
+21,
+32
 ],
 "shown": "cabelo"
 },
 "cabine": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "cabine"
 },
 "cachecol": {
-"met": 3,
+"met": 4,
 "books": [
 6,
 23,
-27
+27,
+31
 ],
 "shown": "cachecol"
 },
@@ -16798,9 +18705,10 @@
 "shown": "café"
 },
 "cafelocal": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "shown": "café"
 },
@@ -16925,9 +18833,10 @@
 "shown": "caneta"
 },
 "cansada": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "shown": "cansada"
 },
@@ -16949,7 +18858,7 @@
 "shown": "cantam"
 },
 "cao": {
-"met": 14,
+"met": 16,
 "books": [
 2,
 3,
@@ -16960,7 +18869,9 @@
 16,
 22,
 24,
-26
+26,
+30,
+33
 ],
 "shown": "cão"
 },
@@ -16981,29 +18892,32 @@
 "shown": "capô"
 },
 "cara": {
-"met": 3,
+"met": 4,
 "books": [
 8,
 12,
-20
+20,
+33
 ],
 "shown": "cara"
 },
 "carregam": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "shown": "carregam"
 },
 "carrinha": {
-"met": 5,
+"met": 6,
 "books": [
 10,
 11,
 17,
 18,
-20
+20,
+35
 ],
 "shown": "carrinha"
 },
@@ -17015,7 +18929,7 @@
 "shown": "carrinho"
 },
 "carro": {
-"met": 13,
+"met": 15,
 "books": [
 3,
 4,
@@ -17027,14 +18941,17 @@
 17,
 18,
 28,
-29
+29,
+31,
+32
 ],
 "shown": "carro"
 },
 "carrodecesto": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "shown": "carro de cesto"
 },
@@ -17070,28 +18987,32 @@
 "shown": "casa"
 },
 "casaco": {
-"met": 2,
+"met": 3,
 "books": [
 3,
-6
+6,
+31
 ],
 "shown": "casaco"
 },
 "cascata": {
-"met": 4,
+"met": 5,
 "books": [
 3,
 7,
 18,
-28
+28,
+32
 ],
 "shown": "cascata"
 },
 "cauda": {
-"met": 2,
+"met": 4,
 "books": [
 5,
-8
+8,
+30,
+33
 ],
 "shown": "cauda"
 },
@@ -17104,7 +19025,7 @@
 "shown": "cesto"
 },
 "ceu": {
-"met": 8,
+"met": 9,
 "books": [
 1,
 4,
@@ -17113,40 +19034,46 @@
 7,
 21,
 25,
-29
+29,
+30
 ],
 "shown": "céu"
 },
 "cha": {
-"met": 2,
+"met": 4,
 "books": [
 5,
-6
+6,
+30,
+31
 ],
 "shown": "chá"
 },
 "chao": {
-"met": 3,
+"met": 4,
 "books": [
 10,
 14,
-22
+22,
+35
 ],
 "shown": "chão"
 },
 "chapeu": {
-"met": 3,
+"met": 4,
 "books": [
 2,
 5,
-26
+26,
+30
 ],
 "shown": "chapéu"
 },
 "chavefendas": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "shown": "chave de fendas"
 },
@@ -17158,28 +19085,31 @@
 "shown": "chávena"
 },
 "chaves": {
-"met": 4,
+"met": 5,
 "books": [
 8,
 12,
 22,
-24
+24,
+33
 ],
 "shown": "chaves"
 },
 "chinelos": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "chinelos"
 },
 "chocolate": {
-"met": 3,
+"met": 4,
 "books": [
 2,
 9,
-26
+26,
+34
 ],
 "shown": "chocolate"
 },
@@ -17191,18 +19121,21 @@
 "shown": "chouriço"
 },
 "chover": {
-"met": 2,
+"met": 3,
 "books": [
 5,
-11
+11,
+30
 ],
 "shown": "chover"
 },
 "chuva": {
-"met": 2,
+"met": 4,
 "books": [
 5,
-6
+6,
+30,
+31
 ],
 "shown": "chuva"
 },
@@ -17222,10 +19155,12 @@
 "shown": "cinto"
 },
 "cinzento": {
-"met": 2,
+"met": 4,
 "books": [
 5,
-8
+8,
+30,
+33
 ],
 "shown": "cinzento"
 },
@@ -17244,9 +19179,10 @@
 "shown": "clube"
 },
 "colchao": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "shown": "colchão"
 },
@@ -17289,9 +19225,10 @@
 "shown": "computador"
 },
 "conduziu": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "conduziu"
 },
@@ -17319,11 +19256,12 @@
 "shown": "convés"
 },
 "copo": {
-"met": 3,
+"met": 4,
 "books": [
 4,
 10,
-29
+29,
+35
 ],
 "shown": "copo"
 },
@@ -17343,11 +19281,12 @@
 "shown": "corda"
 },
 "corlaranja": {
-"met": 3,
+"met": 4,
 "books": [
 4,
 9,
-29
+29,
+34
 ],
 "shown": "cor-de-laranja"
 },
@@ -17367,31 +19306,35 @@
 "shown": "corre"
 },
 "correu": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "correu"
 },
 "corrimao": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "corrimão"
 },
 "corrosa": {
-"met": 2,
+"met": 3,
 "books": [
 4,
-6
+6,
+31
 ],
 "shown": "cor-de-rosa"
 },
 "cortinas": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "shown": "cortinas"
 },
@@ -17411,13 +19354,14 @@
 "shown": "costas"
 },
 "cozinha": {
-"met": 5,
+"met": 6,
 "books": [
 1,
 8,
 15,
 22,
-25
+25,
+33
 ],
 "shown": "cozinha"
 },
@@ -17436,11 +19380,12 @@
 "shown": "curva"
 },
 "curvas": {
-"met": 3,
+"met": 4,
 "books": [
 3,
 6,
-28
+28,
+31
 ],
 "shown": "curvas"
 },
@@ -17452,10 +19397,11 @@
 "shown": "dá"
 },
 "dedos": {
-"met": 2,
+"met": 3,
 "books": [
 9,
-21
+21,
+34
 ],
 "shown": "dedos"
 },
@@ -17483,17 +19429,19 @@
 "shown": "ilhas Desertas"
 },
 "desiludida": {
-"met": 2,
+"met": 3,
 "books": [
 7,
-8
+8,
+33
 ],
 "shown": "desiludida"
 },
 "despertador": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "despertador"
 },
@@ -17543,17 +19491,19 @@
 "shown": "dorme"
 },
 "dourado": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "dourado"
 },
 "elevador": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-22
+22,
+33
 ],
 "shown": "elevador"
 },
@@ -17587,9 +19537,10 @@
 "shown": "empurra"
 },
 "empurram": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "shown": "empurram"
 },
@@ -17637,11 +19588,12 @@
 "shown": "envergonhados"
 },
 "escada": {
-"met": 3,
+"met": 4,
 "books": [
 2,
 10,
-26
+26,
+35
 ],
 "shown": "escada"
 },
@@ -17668,18 +19620,20 @@
 "shown": "escritório"
 },
 "escuro": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "escuro"
 },
 "espelho": {
-"met": 3,
+"met": 4,
 "books": [
 10,
 16,
-19
+19,
+35
 ],
 "shown": "espelho"
 },
@@ -17692,14 +19646,16 @@
 "shown": "espetada"
 },
 "esplanada": {
-"met": 6,
+"met": 8,
 "books": [
 4,
 6,
 8,
 12,
 14,
-29
+29,
+31,
+33
 ],
 "shown": "esplanada"
 },
@@ -17711,9 +19667,10 @@
 "shown": "espreita"
 },
 "espuma": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "shown": "espuma"
 },
@@ -17725,10 +19682,11 @@
 "shown": "esquadra"
 },
 "estacao": {
-"met": 2,
+"met": 3,
 "books": [
 5,
-9
+9,
+30
 ],
 "shown": "estação"
 },
@@ -17740,16 +19698,18 @@
 "shown": "estaciona"
 },
 "estante": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "shown": "estante"
 },
 "estatua": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "estátua"
 },
@@ -17761,22 +19721,24 @@
 "shown": "estendem"
 },
 "estrada": {
-"met": 6,
+"met": 7,
 "books": [
 3,
 4,
 6,
 28,
-29
+29,
+31
 ],
 "shown": "estrada"
 },
 "estrelas": {
-"met": 3,
+"met": 4,
 "books": [
 4,
 6,
-29
+29,
+31
 ],
 "shown": "estrelas"
 },
@@ -17812,9 +19774,10 @@
 "shown": "farol"
 },
 "fatia": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "shown": "fatia"
 },
@@ -17826,9 +19789,10 @@
 "shown": "fatos de corrida"
 },
 "fatomergulho": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "fato de mergulho"
 },
@@ -17856,9 +19820,10 @@
 "shown": "feliz"
 },
 "fenda": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "fenda"
 },
@@ -17892,10 +19857,11 @@
 "shown": "fivelas"
 },
 "flores": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-12
+12,
+33
 ],
 "shown": "flores"
 },
@@ -17930,14 +19896,17 @@
 "shown": "formulário"
 },
 "fotografia": {
-"met": 6,
+"met": 9,
 "books": [
 5,
 6,
 7,
 11,
 13,
-17
+17,
+30,
+31,
+32
 ],
 "shown": "fotografia"
 },
@@ -17957,9 +19926,10 @@
 "shown": "fria"
 },
 "frio": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "frio"
 },
@@ -17992,10 +19962,11 @@
 "shown": "funcionária"
 },
 "funcionario": {
-"met": 2,
+"met": 3,
 "books": [
 5,
-11
+11,
+30
 ],
 "shown": "funcionário"
 },
@@ -18008,16 +19979,18 @@
 "shown": "futebol"
 },
 "gaivotas": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "shown": "gaivotas"
 },
 "galao": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "shown": "galão"
 },
@@ -18036,9 +20009,10 @@
 "shown": "gargalhadas"
 },
 "garrafas": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "garrafas"
 },
@@ -18053,11 +20027,12 @@
 "shown": "gato"
 },
 "gelado": {
-"met": 3,
+"met": 4,
 "books": [
 2,
 6,
-26
+26,
+31
 ],
 "shown": "gelados"
 },
@@ -18083,16 +20058,18 @@
 "shown": "golo"
 },
 "gordo": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "gordo"
 },
 "gorro": {
-"met": 2,
+"met": 3,
 "books": [
-6
+6,
+31
 ],
 "shown": "gorro"
 },
@@ -18118,9 +20095,10 @@
 "shown": "grade"
 },
 "graus": {
-"met": 2,
+"met": 4,
 "books": [
-6
+6,
+31
 ],
 "shown": "graus"
 },
@@ -18132,18 +20110,20 @@
 "shown": "gravata"
 },
 "grita": {
-"met": 3,
+"met": 4,
 "books": [
 9,
 14,
-18
+18,
+34
 ],
 "shown": "grita"
 },
 "gritou": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "shown": "gritou"
 },
@@ -18162,9 +20142,10 @@
 "shown": "guarda-chuva"
 },
 "guardasol": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "guarda-sol"
 },
@@ -18192,18 +20173,20 @@
 "shown": "homem"
 },
 "homens": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "shown": "homens"
 },
 "horizonte": {
-"met": 3,
+"met": 4,
 "books": [
 6,
 13,
-21
+21,
+31
 ],
 "shown": "horizonte"
 },
@@ -18244,7 +20227,7 @@
 "shown": "instrutor"
 },
 "janela": {
-"met": 10,
+"met": 12,
 "books": [
 1,
 2,
@@ -18254,14 +20237,17 @@
 17,
 24,
 25,
-26
+26,
+33,
+35
 ],
 "shown": "janela"
 },
 "jardins": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "shown": "jardins"
 },
@@ -18311,9 +20297,10 @@
 "shown": "kartódromo"
 },
 "ladrava": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "shown": "ladrava"
 },
@@ -18386,9 +20373,10 @@
 "shown": "levada"
 },
 "levantou": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "shown": "levantou-se"
 },
@@ -18400,16 +20388,18 @@
 "shown": "liga"
 },
 "limao": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "shown": "limão"
 },
 "limpaparabrisas": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "limpa-para-brisas"
 },
@@ -18445,9 +20435,10 @@
 "shown": "livro"
 },
 "livros": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "shown": "livros"
 },
@@ -18482,11 +20473,12 @@
 "shown": "luva"
 },
 "luvas": {
-"met": 3,
+"met": 4,
 "books": [
 6,
 11,
-21
+21,
+31
 ],
 "shown": "luvas"
 },
@@ -18498,10 +20490,12 @@
 "shown": "luz"
 },
 "luzes": {
-"met": 2,
+"met": 4,
 "books": [
 6,
-10
+10,
+31,
+35
 ],
 "shown": "luzes"
 },
@@ -18564,7 +20558,7 @@
 "shown": "manteiga"
 },
 "mao": {
-"met": 8,
+"met": 9,
 "books": [
 9,
 11,
@@ -18573,7 +20567,8 @@
 19,
 20,
 22,
-24
+24,
+34
 ],
 "shown": "mão"
 },
@@ -18587,7 +20582,7 @@
 "shown": "mãos dadas"
 },
 "mar": {
-"met": 17,
+"met": 21,
 "books": [
 1,
 2,
@@ -18604,7 +20599,11 @@
 25,
 26,
 28,
-29
+29,
+30,
+31,
+32,
+33
 ],
 "shown": "mar"
 },
@@ -18619,10 +20618,11 @@
 "shown": "maracujás"
 },
 "marina": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-13
+13,
+33
 ],
 "shown": "marina"
 },
@@ -18635,9 +20635,10 @@
 "shown": "Marta"
 },
 "mascaras": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "máscaras"
 },
@@ -18649,11 +20650,12 @@
 "shown": "matrícula"
 },
 "mecanico": {
-"met": 3,
+"met": 4,
 "books": [
 10,
 11,
-21
+21,
+35
 ],
 "shown": "mecânico"
 },
@@ -18673,11 +20675,13 @@
 "shown": "médica"
 },
 "mensagem": {
-"met": 3,
+"met": 5,
 "books": [
 7,
 9,
-12
+12,
+32,
+34
 ],
 "shown": "mensagem"
 },
@@ -18696,9 +20700,10 @@
 "shown": "mergulha"
 },
 "mero": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "mero"
 },
@@ -18720,23 +20725,25 @@
 "shown": "meta"
 },
 "miradouro": {
-"met": 3,
+"met": 4,
 "books": [
 3,
 6,
-28
+28,
+31
 ],
 "shown": "miradouro"
 },
 "mochila": {
-"met": 6,
+"met": 7,
 "books": [
 2,
 3,
 6,
 14,
 26,
-28
+28,
+31
 ],
 "shown": "mochila"
 },
@@ -18748,18 +20755,21 @@
 "shown": "moldura"
 },
 "molhado": {
-"met": 3,
+"met": 5,
 "books": [
 5,
 7,
-11
+11,
+30,
+32
 ],
 "shown": "molhado"
 },
 "monta": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "shown": "monta"
 },
@@ -18773,9 +20783,10 @@
 "shown": "montanha"
 },
 "montra": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "shown": "montra"
 },
@@ -18848,17 +20859,19 @@
 "shown": "música"
 },
 "nada": {
-"met": 2,
+"met": 3,
 "books": [
 9,
-13
+13,
+34
 ],
 "shown": "nada"
 },
 "nasceu": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "nasceu"
 },
@@ -18872,21 +20885,23 @@
 "shown": "navio"
 },
 "nervosa": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "nervosa"
 },
 "nevoeiro": {
-"met": 6,
+"met": 7,
 "books": [
 3,
 6,
 16,
 20,
 21,
-28
+28,
+31
 ],
 "shown": "nevoeiro"
 },
@@ -18916,11 +20931,13 @@
 "shown": "norte"
 },
 "nuvens": {
-"met": 4,
+"met": 6,
 "books": [
 5,
 6,
-18
+18,
+30,
+31
 ],
 "shown": "nuvens"
 },
@@ -18956,11 +20973,12 @@
 "shown": "olha"
 },
 "olhos": {
-"met": 3,
+"met": 4,
 "books": [
 8,
 14,
-24
+24,
+33
 ],
 "shown": "fecha os olhos"
 },
@@ -18974,12 +20992,13 @@
 "shown": "ombro"
 },
 "ondas": {
-"met": 4,
+"met": 5,
 "books": [
 4,
 7,
 13,
-29
+29,
+32
 ],
 "shown": "ondas"
 },
@@ -18991,9 +21010,10 @@
 "shown": "ouvem"
 },
 "ouvidos": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "shown": "ouvidos"
 },
@@ -19019,19 +21039,22 @@
 "shown": "painel"
 },
 "palha": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "shown": "palha"
 },
 "palmas": {
-"met": 4,
+"met": 6,
 "books": [
 7,
 9,
 11,
-14
+14,
+32,
+34
 ],
 "shown": "bateu palmas"
 },
@@ -19061,16 +21084,18 @@
 "shown": "para-brisas"
 },
 "parafusos": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "shown": "parafusos"
 },
 "paragem": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "shown": "paragem"
 },
@@ -19089,17 +21114,20 @@
 "shown": "parapente"
 },
 "parede": {
-"met": 2,
+"met": 4,
 "books": [
 8,
-10
+10,
+33,
+35
 ],
 "shown": "parede"
 },
 "partese": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "shown": "parte-se"
 },
@@ -19118,9 +21146,10 @@
 "shown": "passageiros"
 },
 "pastel": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "shown": "pastéis de nata"
 },
@@ -19139,9 +21168,10 @@
 "shown": "planalto do Paul da Serra"
 },
 "pe": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "shown": "pé"
 },
@@ -19168,12 +21198,13 @@
 "shown": "pede"
 },
 "pedra": {
-"met": 4,
+"met": 5,
 "books": [
 3,
 8,
 18,
-28
+28,
+33
 ],
 "shown": "pedra"
 },
@@ -19185,18 +21216,20 @@
 "shown": "pedras"
 },
 "peixe": {
-"met": 3,
+"met": 4,
 "books": [
 4,
 9,
-29
+29,
+34
 ],
 "shown": "peixe-espada"
 },
 "pendura": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "shown": "pendura"
 },
@@ -19249,9 +21282,10 @@
 "shown": "pescadores"
 },
 "pessoas": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "pessoas"
 },
@@ -19263,9 +21297,10 @@
 "shown": "dá um pião"
 },
 "picoarieiro": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "Pico do Arieiro"
 },
@@ -19284,16 +21319,18 @@
 "shown": "pilotos"
 },
 "pintadas": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "shown": "pintadas"
 },
 "piscaolho": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "shown": "pisca o olho"
 },
@@ -19313,20 +21350,22 @@
 "shown": "pista"
 },
 "pizza": {
-"met": 3,
+"met": 4,
 "books": [
 10,
 22,
-24
+24,
+35
 ],
 "shown": "pizza"
 },
 "planta": {
-"met": 3,
+"met": 4,
 "books": [
 10,
 15,
-22
+22,
+35
 ],
 "shown": "planta"
 },
@@ -19345,9 +21384,10 @@
 "shown": "pneus"
 },
 "pocas": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "shown": "poças"
 },
@@ -19374,10 +21414,11 @@
 "shown": "Põe"
 },
 "polegar": {
-"met": 2,
+"met": 3,
 "books": [
 9,
-19
+19,
+34
 ],
 "shown": "polegar"
 },
@@ -19389,17 +21430,20 @@
 "shown": "pólo"
 },
 "polvo": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "polvo"
 },
 "poncha": {
-"met": 2,
+"met": 4,
 "books": [
 7,
-10
+10,
+32,
+35
 ],
 "shown": "poncha"
 },
@@ -19411,22 +21455,26 @@
 "shown": "Ponta de São Lourenço"
 },
 "pordosol": {
-"met": 4,
+"met": 6,
 "books": [
 7,
 9,
 13,
-21
+21,
+32,
+34
 ],
 "shown": "pôr do sol"
 },
 "porta": {
-"met": 5,
+"met": 8,
 "books": [
 2,
 5,
 8,
-26
+26,
+30,
+33
 ],
 "shown": "porta"
 },
@@ -19446,11 +21494,13 @@
 "shown": "portátil"
 },
 "porto": {
-"met": 3,
+"met": 5,
 "books": [
 5,
 10,
-22
+22,
+30,
+35
 ],
 "shown": "porto"
 },
@@ -19462,20 +21512,22 @@
 "shown": "Porto Moniz"
 },
 "praia": {
-"met": 7,
+"met": 8,
 "books": [
 2,
 6,
 7,
 14,
-26
+26,
+32
 ],
 "shown": "praia"
 },
 "prancha": {
-"met": 2,
+"met": 3,
 "books": [
-7
+7,
+32
 ],
 "shown": "pranchas"
 },
@@ -19501,9 +21553,10 @@
 "shown": "preço"
 },
 "predio": {
-"met": 2,
+"met": 4,
 "books": [
-8
+8,
+33
 ],
 "shown": "prédio"
 },
@@ -19544,9 +21597,10 @@
 "shown": "pudim"
 },
 "quadro": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "shown": "quadro"
 },
@@ -19574,9 +21628,10 @@
 "shown": "quilómetros"
 },
 "radar": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "radar"
 },
@@ -19618,9 +21673,10 @@
 "shown": "relva"
 },
 "remar": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "shown": "remar"
 },
@@ -19640,11 +21696,12 @@
 "shown": "respira fundo"
 },
 "restaurante": {
-"met": 3,
+"met": 4,
 "books": [
 4,
 7,
-19
+19,
+32
 ],
 "shown": "restaurante"
 },
@@ -19656,11 +21713,12 @@
 "shown": "ribeira"
 },
 "rise": {
-"met": 4,
+"met": 5,
 "books": [
 5,
 12,
-18
+18,
+30
 ],
 "shown": "ri-se"
 },
@@ -19688,14 +21746,16 @@
 "shown": "riu-se"
 },
 "rochas": {
-"met": 6,
+"met": 8,
 "books": [
 3,
 4,
 6,
 9,
 28,
-29
+29,
+31,
+34
 ],
 "shown": "rochas"
 },
@@ -19721,20 +21781,24 @@
 "shown": "roupas"
 },
 "roxo": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "shown": "roxo"
 },
 "rua": {
-"met": 6,
+"met": 9,
 "books": [
 1,
 5,
 8,
 10,
-25
+25,
+30,
+33,
+35
 ],
 "shown": "rua"
 },
@@ -19775,9 +21839,10 @@
 "shown": "sala"
 },
 "salada": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "shown": "salada"
 },
@@ -19800,16 +21865,18 @@
 "shown": "sandes"
 },
 "secam": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "secam"
 },
 "seixos": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "seixos"
 },
@@ -19821,11 +21888,12 @@
 "shown": "semáforo"
 },
 "senhor": {
-"met": 3,
+"met": 4,
 "books": [
 1,
 7,
-25
+25,
+32
 ],
 "shown": "senhor"
 },
@@ -19845,16 +21913,18 @@
 "shown": "senhoria"
 },
 "simpatico": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "shown": "simpático"
 },
 "sinais": {
-"met": 2,
+"met": 3,
 "books": [
-9
+9,
+34
 ],
 "shown": "sinais"
 },
@@ -19885,12 +21955,14 @@
 "shown": "sobremesa"
 },
 "sofa": {
-"met": 4,
+"met": 6,
 "books": [
 7,
 8,
 10,
-19
+19,
+32,
+35
 ],
 "shown": "sofá"
 },
@@ -19902,7 +21974,7 @@
 "shown": "Sofia"
 },
 "sol": {
-"met": 8,
+"met": 10,
 "books": [
 1,
 2,
@@ -19910,7 +21982,9 @@
 5,
 6,
 25,
-29
+29,
+30,
+31
 ],
 "shown": "sol"
 },
@@ -19931,14 +22005,15 @@
 "shown": "sopra"
 },
 "sorri": {
-"met": 6,
+"met": 7,
 "books": [
 8,
 11,
 12,
 14,
 16,
-19
+19,
+33
 ],
 "shown": "sorri"
 },
@@ -19964,9 +22039,10 @@
 "shown": "supermercado"
 },
 "surfistas": {
-"met": 1,
+"met": 2,
 "books": [
-7
+7,
+32
 ],
 "shown": "surfistas"
 },
@@ -19985,16 +22061,18 @@
 "shown": "taco"
 },
 "tapa": {
-"met": 2,
+"met": 4,
 "books": [
-8
+8,
+33
 ],
 "shown": "tapa"
 },
 "tapete": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "shown": "tapete"
 },
@@ -20006,30 +22084,35 @@
 "shown": "tapete rolante"
 },
 "tartaruga": {
-"met": 1,
+"met": 2,
 "books": [
-9
+9,
+34
 ],
 "shown": "tartaruga"
 },
 "taxis": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "shown": "táxis"
 },
 "teleferico": {
-"met": 5,
+"met": 8,
 "books": [
 5,
 8,
-9
+9,
+30,
+33,
+34
 ],
 "shown": "teleférico"
 },
 "telemovel": {
-"met": 12,
+"met": 15,
 "books": [
 5,
 7,
@@ -20039,16 +22122,20 @@
 12,
 15,
 16,
-19
+19,
+30,
+33
 ],
 "shown": "telemóvel"
 },
 "telhados": {
-"met": 3,
+"met": 5,
 "books": [
 5,
 8,
-14
+14,
+30,
+33
 ],
 "shown": "telhados"
 },
@@ -20067,17 +22154,20 @@
 "shown": "tentilhão"
 },
 "termo": {
-"met": 2,
+"met": 4,
 "books": [
 6,
-9
+9,
+31,
+34
 ],
 "shown": "termo"
 },
 "termometro": {
-"met": 2,
+"met": 3,
 "books": [
-6
+6,
+31
 ],
 "shown": "termómetro"
 },
@@ -20095,33 +22185,37 @@
 "shown": "Tiago"
 },
 "tira": {
-"met": 1,
+"met": 2,
 "books": [
-5
+5,
+30
 ],
 "shown": "tira"
 },
 "toalha": {
-"met": 6,
+"met": 7,
 "books": [
 2,
 9,
 18,
-26
+26,
+34
 ],
 "shown": "toalha"
 },
 "torto": {
-"met": 1,
+"met": 2,
 "books": [
-10
+10,
+35
 ],
 "shown": "torto"
 },
 "transito": {
-"met": 1,
+"met": 2,
 "books": [
-8
+8,
+33
 ],
 "shown": "trânsito"
 },
@@ -20161,18 +22255,20 @@
 "shown": "três"
 },
 "trilho": {
-"met": 2,
+"met": 3,
 "books": [
 6,
-21
+21,
+31
 ],
 "shown": "trilho"
 },
 "triste": {
-"met": 2,
+"met": 3,
 "books": [
 5,
-22
+22,
+30
 ],
 "shown": "triste"
 },
@@ -20184,18 +22280,20 @@
 "shown": "pombo-trocaz"
 },
 "tshirt": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "t-shirt"
 },
 "tunel": {
-"met": 3,
+"met": 4,
 "books": [
 3,
 6,
-28
+28,
+31
 ],
 "shown": "túnel"
 },
@@ -20229,20 +22327,22 @@
 "shown": "vale"
 },
 "varanda": {
-"met": 5,
+"met": 7,
 "books": [
 8,
 15,
 22,
-24
+24,
+33
 ],
 "shown": "varanda"
 },
 "vasos": {
-"met": 2,
+"met": 3,
 "books": [
 8,
-12
+12,
+33
 ],
 "shown": "vasos"
 },
@@ -20287,10 +22387,11 @@
 "shown": "vendedor"
 },
 "vento": {
-"met": 2,
+"met": 3,
 "books": [
 5,
-13
+13,
+30
 ],
 "shown": "vento"
 },
@@ -20302,14 +22403,16 @@
 "shown": "verdes"
 },
 "vermelha": {
-"met": 6,
+"met": 8,
 "books": [
 7,
 9,
 11,
 12,
 13,
-22
+22,
+32,
+34
 ],
 "shown": "vermelha"
 },
@@ -20321,25 +22424,28 @@
 "shown": "vestido"
 },
 "viaduto": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "viaduto"
 },
 "viarapida": {
-"met": 1,
+"met": 2,
 "books": [
-6
+6,
+31
 ],
 "shown": "via rápida"
 },
 "vibra": {
-"met": 3,
+"met": 4,
 "books": [
 9,
 12,
-16
+16,
+34
 ],
 "shown": "vibra"
 },
@@ -20376,12 +22482,13 @@
 "shown": "vista"
 },
 "vizinha": {
-"met": 4,
+"met": 5,
 "books": [
 2,
 10,
 15,
-26
+26,
+35
 ],
 "shown": "vizinha"
 },
@@ -20411,7 +22518,6 @@
 "missing_top2000": [
 "seus",
 "essa",
-"ano",
 "apenas",
 "suas",
 "parte",
@@ -20435,15 +22541,12 @@
 "tipo",
 "outras",
 "fez",
-"verdade",
 "aí",
 "foto",
 "nacional",
 "país",
 "presidente",
 "quanto",
-"saber",
-"sido",
 "pelos",
 "algo",
 "algumas",
@@ -20476,12 +22579,10 @@
 "deixar",
 "essas",
 "estamos",
-"importante",
 "lo",
 "mal",
 "sob",
 "geral",
-"lhe",
 "programa",
 "social",
 "vários",
@@ -20503,7 +22604,6 @@
 "milhões",
 "população",
 "posso",
-"deu",
 "nossos",
 "polícia",
 "processo",
@@ -20521,11 +22621,9 @@
 "relação",
 "tal",
 "pelas",
-"atenção",
 "desse",
 "fotos",
 "informações",
-"muita",
 "política",
 "ponto",
 "possível",
@@ -20534,7 +22632,6 @@
 "rede",
 "universidade",
 "apesar",
-"começou",
 "maneira",
 "empresa",
 "internet",
@@ -20581,7 +22678,6 @@
 "uns",
 "acesso",
 "aquela",
-"coração",
 "cultura",
 "junho",
 "pena",
@@ -20745,7 +22841,6 @@
 "terá",
 "boas",
 "campanha",
-"chefe",
 "conhecido",
 "entender",
 "eventos",
@@ -20858,7 +22953,6 @@
 "liberdade",
 "possa",
 "receber",
-"sabem",
 "sejam",
 "seleção",
 "superior",
@@ -21046,7 +23140,6 @@
 "vila",
 "áfrica",
 "aula",
-"conversar",
 "deputado",
 "desejo",
 "diante",
@@ -21059,7 +23152,6 @@
 "ruim",
 "tiveram",
 "acreditar",
-"alma",
 "artistas",
 "bons",
 "erro",
@@ -21099,7 +23191,6 @@
 "memória",
 "metros",
 "post",
-"quis",
 "regras",
 "relatório",
 "responsabilidade",
@@ -21154,7 +23245,6 @@
 "rapidamente",
 "reino",
 "sistemas",
-"vendo",
 "ato",
 "categoria",
 "digo",
@@ -21398,7 +23488,6 @@
 "george",
 "identidade",
 "imediatamente",
-"louco",
 "mensagens",
 "oeste",
 "pele",
@@ -21431,7 +23520,6 @@
 "quê",
 "temas",
 "verdadeira",
-"vergonha",
 "visitar",
 "aberta",
 "aceitar",
@@ -21663,7 +23751,6 @@
 "localização",
 "mínimo",
 "negra",
-"perdi",
 "pesquisas",
 "poderiam",
 "presidência",
@@ -21718,7 +23805,6 @@
 "eleito",
 "entendi",
 "esporte",
-"falo",
 "fortaleza",
 "garoto",
 "guia",
