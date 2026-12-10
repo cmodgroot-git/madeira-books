@@ -16,9 +16,9 @@ def clean(m):
     if n > 1:
         big = st[1:, 4].max(); m = np.isin(lb, [j for j in range(1, n) if st[j, 4] >= 0.04 * big]).astype(np.uint8)
     cs, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE); f = np.zeros_like(m); cv2.drawContours(f, cs, -1, 1, -1); return f
-def mask_png(m):   # same format as the book builders (tools/b22/hlmask.py)
-    ys, xs = np.nonzero(m); x0, y0, x1, y1 = max(0, xs.min() - 3), max(0, ys.min() - 3), min(W, xs.max() + 4), min(H, ys.max() + 4)
-    fl = cv2.GaussianBlur(m[y0:y1, x0:x1].astype(np.float32), (0, 0), 0.9)
+def mask_png(m, soft=False):   # same format as the book builders (tools/b22/hlmask.py); soft: m is 0..1 alpha already feathered
+    ys, xs = np.nonzero(m > (0.02 if soft else 0)); x0, y0, x1, y1 = max(0, xs.min() - 3), max(0, ys.min() - 3), min(W, xs.max() + 4), min(H, ys.max() + 4)
+    fl = m[y0:y1, x0:x1].astype(np.float32) if soft else cv2.GaussianBlur(m[y0:y1, x0:x1].astype(np.float32), (0, 0), 0.9)
     im = Image.fromarray((np.clip(fl, 0, 1) * 255).astype(np.uint8)).resize((max(1, (x1 - x0) // 2), max(1, (y1 - y0) // 2)), Image.LANCZOS).quantize(16).convert('L')
     b = io.BytesIO(); im.save(b, 'PNG', optimize=True); return base64.b64encode(b.getvalue()).decode(), (x0, y0, x1, y1), (xs.min(), ys.min(), xs.max(), ys.max())
 f2 = lambda v: f'{v:.1f}'
@@ -31,7 +31,16 @@ for f in glob.glob(f'{DOC}/photos/*.js'):
         for i, (keys, mid) in enumerate((g.group(1), g.group(2)) for g in A.RX_GRP.finditer(svg)):
             if mid in masks: old[(pm.group(1), int(pm.group(2)), i)] = masks[mid]
 repl = {}   # old b64 -> (new b64, mask box units, bb units)
-for k in dec['new'] + dec.get('fixed', []):
+P2 = os.path.join(AD, 'p2')   # second pass: {"recut2":[...], "soft":[...]} in decisions.json, masks p2/<k>.npz
+for k in dec.get('recut2', []) + dec.get('soft', []):
+    r = flags[k]; d = np.load(f"{P2}/{k}.npz"); soft = k in dec.get('soft', [])
+    if soft:
+        m = cv2.resize(d['soft'].astype(np.float32) / 255, (W, H), interpolation=cv2.INTER_LINEAR)
+    else:
+        m = (cv2.resize(d['recut'].astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR) > 0.5).astype(np.uint8)
+    b64, (x0, y0, x1, y1), (bx0, by0, bx1, by1) = mask_png(m, soft)
+    repl[old[(r['sid'], r['page'], r['i'])]] = (b64, [x0 * U, y0 * U, (x1 - x0) * U, (y1 - y0) * U], [bx0 * U, by0 * U, (bx1 - bx0) * U, (by1 - by0) * U])
+for k in ([] if dec.get('pass2_only') else dec['new'] + dec.get('fixed', [])):
     r = flags[k]; d = np.load(f"{AD}/masks/{r['sid']}_{r['page']}__{r['i']}.npz"); m = d['new']
     if k in dec.get('fixed', []): m = clean(m)
     m = (cv2.resize(m.astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR) > 0.5).astype(np.uint8)
