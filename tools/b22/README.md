@@ -1,6 +1,6 @@
 # Book 22: «O Jogo de Domingo» — id `jogo`
 
-Status: PUBLISHED Nov 16, 2026 (artifact version 1794890924-33e7).
+Status: PUBLISHED Nov 16, 2026 (artifact version 1794890924-33e7). Pitch pages 3–7 repainted Dec 10, 2026 (version 1796970540-03d3): framed in Blender (tools/previz), approved in Flow, Krea final; page 4 has a second picture 4b (Tiago blows Rita a kiss) that takes over at «Corre para as bancadas» (tools/reader/scenes.py). Tap regions for p3–p5 recut; the p3 sea animation was dropped (the new p3 has players and the fence over the sea). Retelling 22b keeps the old pictures.
 Story (sports): a charity football match for the firefighters on the Câmara de Lobos pitch, Tiago's workshop (navy) against
 João's restaurant (white); Dona Graça comes with her Marítimo scarf (her late husband played there 30 years); Bruno referees;
 Tiago heads a goal, fouls João (yellow card); Graça scolds them at half-time, they shake hands; João's penalty: 1–1, €800 raised;

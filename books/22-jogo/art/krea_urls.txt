@@ -7,3 +7,10 @@ p6 db29fccf-f4de-4052-b58c-66d6b3338952 (second painting: the handshake)
 p7 2caf3148-e27f-450a-a775-e28df55b68f0 (repainted 12bb1113 as a proper penalty; ball moved into the net by two edits)
 p8 cce3360b-5f1e-4979-b4ad-aee6677051aa (tender hand-hold, edited from cbb7e36b)
 p4v2 e793fe5f-a61c-45df-9b2f-1e9c1944f689 (Dec 10: Blender layout -> Nano Banana in Flow -> one krea-3 pass; stand beside the pitch)
+# Dec 10 2026 repaint (Blender-framed, Flow-approved, Krea final; job ids)
+p3 2ed30157-0833-45ba-8e7b-f479408c5190
+p4 0ddafcaa-bcca-4624-bc8f-3546d7d74b57
+p4b dc536be7-f780-4ce3-8202-009c4c86108d
+p5 1df1c127-1cd1-4eab-aca3-d490dd5cbedb
+p6 ced00acb-09cf-4e14-bae8-47b39d5c3000
+p7 5598621d-07a4-4494-a624-2a5590f62257

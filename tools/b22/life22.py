@@ -92,7 +92,9 @@ def build(pages=None,preview=False):
     def poly(pts): m=np.zeros((H,W),np.uint8); cv2.fillPoly(m,[np.array(pts,np.int32)],1); return m.astype(np.float32)
     # p3: the sea beyond the pitch moves (players kept still)
     i=2
-    if want(i):
+    if want(i) and os.environ.get('B22_P3_SEA'):   # the Dec 2026 repaint of p3 puts players and a fence over the sea: no sea life there
+        L.pop(i,None)
+    if False:
         B=hlmask.master(i).astype(np.float32); m=poly([(1262,290),(1600,290),(1600,352),(1262,352)])
         L[i]=layer([pack(ripple(B,m,16,near=1.0,far=.5,lam_near=22.,lam_far=12.,shine=.06),np.clip(cv2.GaussianBlur(m,(0,0),2),0,1),i,'sea',8.0)])
     # p8: the street lamp breathes
