@@ -15,3 +15,9 @@ Order the files were made in (scripts here and in `tools/previz/`; paths in the 
 
 Flow passes approved so far: page 4 `b22p4_flow_v6.jpg` (in the session; Krea final pass not run yet).
 The .blend files are large (40–80 MB) and are not committed: the user keeps them; these scripts rebuild them.
+
+## Hands and page 7 keeper (Dec 10)
+- `cast_scene.relax_hand` / `orient_hand`: hands sit in line with the forearm, fingers softly curled; `stand`, `sit`
+  and `jog` use it, so no more flat, sideways-bent "flipper" hands. Note: on this cast the hand bone's +z is the palm.
+- `b22/p7_keeper_face_field.py`: the keeper on page 7 was diving with his back to the pitch; turned 180° to face it.
+- `b22/p7_hands.py`: page 7 hands (João's fist and open reaching hand, open cheering hands, Graça clapping).

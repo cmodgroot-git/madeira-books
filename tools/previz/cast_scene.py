@@ -119,11 +119,41 @@ def hide_group(names):
 def W2A(arm, p):
     return arm.matrix_world.inverted() @ Vector(p)
 
+def orient_hand(arm, side, toward, dorsal):
+    """Turn a hand in world terms: fingers along `toward`, the bone's +z along `dorsal`. On this cast +z is the PALM
+    side (checked on renders), so pass the palm direction; relax_hand takes the back-of-hand direction.
+    Works on IK hands (turns hand_ik) and on FK hands whose follow_ik is off (turns the hand bone itself)."""
+    from mathutils import Matrix
+    hb = arm.pose.bones['hand.' + side]
+    fk = any(c.name == 'follow_ik' and c.influence < 0.5 for c in hb.constraints)
+    pb = hb if fk else arm.pose.bones['hand_ik.' + side]; bpy.context.view_layer.update(); W = arm.matrix_world
+    y = Vector(toward).normalized(); z = Vector(dorsal); z = (z - y * z.dot(y)).normalized(); x = y.cross(z)
+    Ra = W.to_3x3().normalized().inverted() @ Matrix((x, y, z)).transposed()
+    M = Ra.to_4x4(); M.translation = pb.matrix.translation; pb.matrix = M; bpy.context.view_layer.update()
+
+def relax_hand(arm, side, dorsal, bend=12, fingers=38, thumb=22):
+    """A natural hand: in line with the forearm (no broken wrist), bent `bend` degrees toward the palm, the back of
+    the hand along `dorsal` (world), fingers softly curled. Call after the arm's IK is set."""
+    bpy.context.view_layer.update()
+    fa = (arm.matrix_world @ arm.pose.bones['forearm.' + side].matrix).to_3x3() @ Vector((0, 1, 0))
+    d = Vector(dorsal); d = (d - fa * d.dot(fa)).normalized()
+    orient_hand(arm, side, fa.normalized() - d * math.tan(math.radians(bend)), -d)    # the hand bones' +z is the palm side
+    for f in ('index', 'middle', 'ring', 'pinky'):
+        k = {'index': 0.75, 'middle': 0.9, 'ring': 1.0, 'pinky': 1.1}[f]          # a relaxed cascade, pinky most
+        for i in (1, 2, 3): rot(arm, f'{f}.{i:02d}.{side}', x=fingers * k * (0.7 if i == 1 else 1.0))
+    for i in (2, 3): rot(arm, f'thumb.{i:02d}.{side}', x=thumb)
+
+def body_dirs(arm):
+    """world (left, forward, up) of a placed character"""
+    R = arm.matrix_world.to_3x3().normalized()
+    return (R @ Vector((1, 0, 0))).normalized(), (R @ Vector((0, -1, 0))).normalized(), Vector((0, 0, 1))
+
 def stand(arm, arms='down'):
-    """relaxed standing: arms down by the sides"""
+    """relaxed standing: arms down by the sides, palms to the thighs, the backs of the hands turned a little forward"""
     if arms == 'down':
-        to_arm(arm, 'hand_ik.L', (0.21, 0.02, 0.86), (0, -10, 92)); to_arm(arm, 'hand_ik.R', (-0.21, 0.02, 0.86), (0, 10, -92))
-        curl(arm, 'L', 20, 10); curl(arm, 'R', 20, 10)
+        to_arm(arm, 'hand_ik.L', (0.21, 0.02, 0.86)); to_arm(arm, 'hand_ik.R', (-0.21, 0.02, 0.86))
+        left, fwd, up = body_dirs(arm)
+        relax_hand(arm, 'L', left + fwd * 0.35); relax_hand(arm, 'R', -left + fwd * 0.35)
 
 def sit(arm, seat_world_xy, face_deg, seat_h=0.45, hands='knees'):
     """seated on a seat whose front edge centre is at seat_world_xy, facing face_deg"""
@@ -133,10 +163,13 @@ def sit(arm, seat_world_xy, face_deg, seat_h=0.45, hands='knees'):
     for s, sx in (('L', 1), ('R', -1)):
         to_arm(arm, f'foot_ik.{s}', (sx * 0.12, -0.42, 0.085)); to_arm(arm, f'knee_pole.{s}', (sx * 0.14, -1.0, 0.6))
         if hands == 'knees':
-            to_arm(arm, f'hand_ik.{s}', (sx * 0.12, -0.33, hz + 0.05), (90, 0, 0)); curl(arm, s, 25, 10)
+            to_arm(arm, f'hand_ik.{s}', (sx * 0.12, -0.33, hz + 0.05))
     if hands == 'lap':
-        to_arm(arm, 'hand_ik.L', (0.04, -0.26, hz + 0.10), (80, 0, 60)); to_arm(arm, 'hand_ik.R', (-0.04, -0.27, hz + 0.11), (80, 0, -60))
-        curl(arm, 'L', 40, 20); curl(arm, 'R', 40, 20)
+        to_arm(arm, 'hand_ik.L', (0.04, -0.26, hz + 0.10)); to_arm(arm, 'hand_ik.R', (-0.04, -0.27, hz + 0.11))
+    if hands in ('knees', 'lap'):
+        left, fwd, up = body_dirs(arm)
+        for s, sx in (('L', 1), ('R', -1)):           # resting on the knee or lap: back of the hand up, a little outward
+            relax_hand(arm, s, up + left * sx * 0.3, bend=25 if hands == 'knees' else 10, fingers=45)
     return hz
 
 def jog(arm, phase=0):
@@ -144,8 +177,9 @@ def jog(arm, phase=0):
     s1, s2 = ('L', 'R') if phase == 0 else ('R', 'L'); x1 = 0.10 if s1 == 'L' else -0.10
     to_arm(arm, 'hips', (0, -0.02, 0.90)); rot(arm, 'spine', x=8)
     to_arm(arm, f'foot_ik.{s1}', (x1, -0.30, 0.12), (-20, 0, 0)); to_arm(arm, f'foot_ik.{s2}', (-x1, 0.28, 0.24), (55, 0, 0))
-    to_arm(arm, f'hand_ik.{s2}', (-x1 * 2, -0.25, 1.05), (70, 0, 0)); to_arm(arm, f'hand_ik.{s1}', (x1 * 2, 0.18, 0.98))
-    curl(arm, 'L', 50, 20); curl(arm, 'R', 50, 20)
+    to_arm(arm, f'hand_ik.{s2}', (-x1 * 2, -0.25, 1.05)); to_arm(arm, f'hand_ik.{s1}', (x1 * 2, 0.18, 0.98))
+    left, fwd, up = body_dirs(arm)                      # loose runner's fists, thumbs up, palms in
+    relax_hand(arm, 'L', left, bend=5, fingers=70, thumb=40); relax_hand(arm, 'R', -left, bend=5, fingers=70, thumb=40)
 
 def hide_collection(name_prefix):
     for c in bpy.data.collections:

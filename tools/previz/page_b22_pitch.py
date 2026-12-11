@@ -25,12 +25,7 @@ def fresh(arm):
     for k, v in (('blink', 0.0), ('smile', 0.35), ('mouth_open', 0.0), ('brows', 0.0)): arm.pose.bones['face'][k] = v
 def head_of(arm): bpy.context.view_layer.update(); return arm.matrix_world @ arm.pose.bones['head'].tail
 def to_world(arm, ctrl, p, rotdeg=None): CS.to_arm(arm, ctrl, CS.W2A(arm, p), rotdeg)
-def orient_hand(a, side, toward, dorsal):
-    """Turn a hand IK control in world terms: fingers along `toward`, back of the hand along `dorsal` (palm opposite)."""
-    pb = a.pose.bones['hand_ik.' + side]; bpy.context.view_layer.update(); W = a.matrix_world
-    y = Vector(toward).normalized(); z = Vector(dorsal); z = (z - y * z.dot(y)).normalized(); x = y.cross(z)
-    Rw = Matrix((x, y, z)).transposed(); Ra = W.to_3x3().normalized().inverted() @ Rw
-    M = Ra.to_4x4(); M.translation = pb.matrix.translation; pb.matrix = M; bpy.context.view_layer.update()
+orient_hand = CS.orient_hand
 def show(prefix, on):
     for o in sc.objects:
         if o.type == 'MESH' and o.get('group') in (prefix, 'cabeca' if prefix == 'tiago' else None):
@@ -85,14 +80,19 @@ if page == 5:
     CS.to_arm(J, 'foot_ik.L', (0.16, -0.78, 0.30), (-60, 0, 0)); CS.to_arm(J, 'knee_pole.L', (0.2, -1.2, 0.9))
     CS.to_arm(J, 'foot_ik.R', (-0.12, -0.95, 0.08), (-10, 0, 0)); CS.to_arm(J, 'knee_pole.R', (-0.2, -1.2, 0.7))
     CS.to_arm(J, 'hand_ik.L', (0.32, 0.30, 0.02), (90, 0, 0)); CS.to_arm(J, 'hand_ik.R', (-0.42, -0.10, 1.30), (0, 0, -150))
-    CS.curl(J, 'L', 10, 5); CS.face(J, smile=0.0, mouth_open=0.8, brows=0.9); CS.rot(J, 'head', x=-15, z=-10)
+    lJ, fJ, uJ = CS.body_dirs(J)
+    fa = (J.matrix_world @ J.pose.bones['forearm.L'].matrix).to_3x3() @ Vector((0, 1, 0)); fa.z = 0
+    orient_hand(J, 'L', fa, Vector((0, 0, -1))); CS.curl(J, 'L', 10, 5)          # flat on the turf, palm down
+    CS.relax_hand(J, 'R', -fJ, bend=-5, fingers=12, thumb=5)                      # open hand up: "foul!"
+    CS.face(J, smile=0.0, mouth_open=0.8, brows=0.9); CS.rot(J, 'head', x=-15, z=-10)
     # Tiago stands over him, arms out, palms up: "it was nothing!"
     CS.place(TIAGO, (0.2, -6.4, 0), 232)
     CS.to_arm(TIAGO, 'hand_ik.L', (0.62, -0.28, 1.10), (0, -80, 180)); CS.to_arm(TIAGO, 'hand_ik.R', (-0.62, -0.28, 1.10), (0, 80, -180))
+    for s in 'LR': CS.relax_hand(TIAGO, s, Vector((0, 0, -1)), bend=-8, fingers=15, thumb=5)   # palms up, open
     CS.face(TIAGO, smile=0.4, mouth_open=0.5, brows=0.7)
     # Bruno whistles and shows Tiago the yellow card
     B = CS.append('bruno'); CS.place(B, (1.75, -6.3, 0), 178); CS.stand(B)       # side-on to the camera, facing Tiago
-    CS.to_arm(B, 'elbow_pole.L', (0.75, 0.25, 1.35)); CS.to_arm(B, 'hand_ik.L', (0.30, -0.28, 1.78), (0, -15, 175)); CS.curl(B, 'L', 55, 25)
+    CS.to_arm(B, 'elbow_pole.L', (0.75, 0.25, 1.35)); CS.to_arm(B, 'hand_ik.L', (0.30, -0.28, 1.78)); CS.relax_hand(B, 'L', CS.body_dirs(B)[1], bend=0, fingers=60, thumb=45)   # card held up, back of the hand to Tiago
     CS.prop_box('yellow_card', (0.075, 0.004, 0.105), (0.95, 0.80, 0.05), B, 'hand.L', (0, 0.09, 0.0))
     CS.prop_box('whistle', (0.012, 0.035, 0.012), (0.75, 0.75, 0.78), B, 'head', (0, 0.05, -0.12))
     CS.face(B, smile=0.0, mouth_open=0.2, brows=-0.6)
@@ -109,7 +109,7 @@ if page == 6:
     CS.place(GRACA, (-4.0, -3.9, 0), -10); CS.stand(GRACA)
     CS.to_arm(GRACA, 'elbow_pole.R', (-0.6, 0.3, 1.0)); CS.to_arm(GRACA, 'hand_ik.R', (-0.24, -0.30, 1.30), (0, 0, -175)); CS.curl(GRACA, 'R', 85, 40)
     for i in (1, 2, 3): CS.rot(GRACA, f'index.{i:02d}.R', x=0)
-    CS.to_arm(GRACA, 'hand_ik.L', (0.17, -0.05, 0.92), (0, -20, 100))
+    CS.to_arm(GRACA, 'hand_ik.L', (0.17, -0.05, 0.92)); lG, fG, _ = CS.body_dirs(GRACA); CS.relax_hand(GRACA, 'L', lG + fG * 0.35)
     CS.face(GRACA, smile=0.1, mouth_open=0.4, brows=0.6)
     # João and Tiago shake hands, eyes down
     J = CS.append('joao'); CS.place(J, (-2.78, -3.9, 0), 0); CS.stand(J)
