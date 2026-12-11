@@ -21,3 +21,4 @@ The .blend files are large (40–80 MB) and are not committed: the user keeps th
   and `jog` use it, so no more flat, sideways-bent "flipper" hands. Note: on this cast the hand bone's +z is the palm.
 - `b22/p7_keeper_face_field.py`: the keeper on page 7 was diving with his back to the pitch; turned 180° to face it.
 - `b22/p7_hands.py`: page 7 hands (João's fist and open reaching hand, open cheering hands, Graça clapping).
+- `b22/p4_rita_clap.py`: page 4 Rita turns to Tiago and claps; Graça's skirt no longer follows her arms (Flow painted the bunched skirt as a handbag); relaxed seated hands.
