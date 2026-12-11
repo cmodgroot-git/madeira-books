@@ -7,7 +7,7 @@ import sys, os, json, numpy as np, cv2
 from PIL import Image
 sys.path.insert(0, '/home/claude/madeira-books/tools/hl')
 import sam_backend
-D = '/home/claude/work/p7test/'
+import os as _os; D = _os.environ.get('DRIFT_DIR', '/home/claude/work/p7test/').rstrip('/') + '/'
 ids = np.load(D + 'ids.npy'); keys = json.load(open(D + 'id_keys.json')); H, W = ids.shape
 OBJ = {'João': ['tiago', 'tiago_face'], 'goalkeeper': ['keeper', 'keeper_face'], 'ball': ['bola'],
        'Rita': ['rita', 'rita_face'], 'Ana': ['ana', 'ana_face'], 'Graça': ['graca', 'graca_face']}

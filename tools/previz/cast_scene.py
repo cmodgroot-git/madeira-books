@@ -108,5 +108,5 @@ def retarget(dst, snap, keep_height=True):
 
 def hide_group(names):
     for o in bpy.context.scene.objects:
-        if o.get('group') in names or o.name in [f'{n}_rig' for n in names]:
+        if o.get('group') in names or o.name in [f'{n}_rig' for n in names] or (o.parent and o.parent.name in [f'{n}_rig' for n in names]):
             o.hide_render = True; o.hide_viewport = True
