@@ -22,3 +22,4 @@ The .blend files are large (40–80 MB) and are not committed: the user keeps th
 - `b22/p7_keeper_face_field.py`: the keeper on page 7 was diving with his back to the pitch; turned 180° to face it.
 - `b22/p7_hands.py`: page 7 hands (João's fist and open reaching hand, open cheering hands, Graça clapping).
 - `b22/p4_rita_clap.py`: page 4 Rita turns to Tiago and claps; Graça's skirt no longer follows her arms (Flow painted the bunched skirt as a handbag); relaxed seated hands.
+- `b22/p4b_kiss.py`: page 4b (second picture, from 'Corre para as bancadas'): Tiago runs to the stand, arm up, blowing Rita a kiss; camera from the pitch toward the stand.
