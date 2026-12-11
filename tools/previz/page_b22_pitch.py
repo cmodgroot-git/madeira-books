@@ -25,6 +25,12 @@ def fresh(arm):
     for k, v in (('blink', 0.0), ('smile', 0.35), ('mouth_open', 0.0), ('brows', 0.0)): arm.pose.bones['face'][k] = v
 def head_of(arm): bpy.context.view_layer.update(); return arm.matrix_world @ arm.pose.bones['head'].tail
 def to_world(arm, ctrl, p, rotdeg=None): CS.to_arm(arm, ctrl, CS.W2A(arm, p), rotdeg)
+def orient_hand(a, side, toward, dorsal):
+    """Turn a hand IK control in world terms: fingers along `toward`, back of the hand along `dorsal` (palm opposite)."""
+    pb = a.pose.bones['hand_ik.' + side]; bpy.context.view_layer.update(); W = a.matrix_world
+    y = Vector(toward).normalized(); z = Vector(dorsal); z = (z - y * z.dot(y)).normalized(); x = y.cross(z)
+    Rw = Matrix((x, y, z)).transposed(); Ra = W.to_3x3().normalized().inverted() @ Rw
+    M = Ra.to_4x4(); M.translation = pb.matrix.translation; pb.matrix = M; bpy.context.view_layer.update()
 def show(prefix, on):
     for o in sc.objects:
         if o.type == 'MESH' and o.get('group') in (prefix, 'cabeca' if prefix == 'tiago' else None):
@@ -52,9 +58,14 @@ if page == 3:
     for a in (GRACA, ANA, RITA): CS.face(a, smile=0.7)
     CS.rot(RITA, 'head', z=-10); CS.rot(ANA, 'head', z=-6)
     B = CS.append('bruno'); CS.place(B, (-2.75, -3.6, 0), -70)          # facing the camera, near the stand
-    CS.stand(B); CS.to_arm(B, 'hand_ik.R', (-0.16, -0.26, 1.24), (80, 0, -20)); CS.curl(B, 'R', 70, 30)
+    CS.stand(B); CS.to_arm(B, 'hand_ik.R', (-0.20, -0.30, 1.30))
+    # holding the whistle up to show it: fingers up, palm to the camera, the back of the hand toward his body
+    to_cam = Vector((-0.6, -8.6, 1.45)) - (B.matrix_world @ B.pose.bones['hand_ik.R'].matrix.translation); to_cam.z = 0
+    orient_hand(B, 'R', Vector((0, 0, 1)) + to_cam.normalized() * 0.25, to_cam); CS.curl(B, 'R', 75, 70)
     CS.face(B, smile=0.0, brows=-0.5)
-    CS.prop_box('whistle', (0.012, 0.035, 0.012), (0.75, 0.75, 0.78), B, 'hand.R', (0, 0.05, 0.02))
+    wh = CS.prop_box('whistle', (0.016, 0.045, 0.016), (0.80, 0.80, 0.84), B, 'hand.R')
+    bpy.context.view_layer.update(); hp = B.matrix_world @ B.pose.bones['hand.R'].tail
+    wh.matrix_world = Matrix.Translation(hp + to_cam.normalized() * 0.07 + Vector((0, 0, 0.05))) @ Matrix.Rotation(math.radians(90), 4, 'X') @ Matrix.Diagonal((0.022, 0.05, 0.022, 1))   # shown in front of the fist
     # warm-up on the pitch, near the goal
     EXTRAS = [('extra_n1', (0.78, 0.60), 14, 120, 0), ('extra_w1', (0.86, 0.58), 16, 200, 1),
               ('extra_n2', (0.93, 0.62), 13, 150, 1), ('extra_w2', (0.70, 0.57), 18, 60, 0)]
@@ -104,15 +115,16 @@ if page == 6:
     J = CS.append('joao'); CS.place(J, (-2.78, -3.9, 0), 0); CS.stand(J)
     CS.place(TIAGO, (-2.12, -3.78, 0), 180); CS.stand(TIAGO)
     mid = Vector((-2.45, -3.85, 1.02))
-    to_world(J, 'hand_ik.R', mid + Vector((-0.04, 0, 0)), None); to_world(TIAGO, 'hand_ik.R', mid + Vector((0.04, 0, 0)), None)
-    def grip(a, toward, dorsal):          # right hand in a handshake: fingers toward the other man, back of hand outward
-        pb = a.pose.bones['hand_ik.R']; bpy.context.view_layer.update(); W = a.matrix_world
-        y = Vector(toward).normalized(); z = Vector(dorsal); z = (z - y * z.dot(y)).normalized(); x = y.cross(z)
-        Rw = Matrix((x, y, z)).transposed(); Ra = W.to_3x3().normalized().inverted() @ Rw
-        M = Ra.to_4x4(); M.translation = pb.matrix.translation; pb.matrix = M; bpy.context.view_layer.update()
-    to_world(J, 'hand_ik.R', mid, None); to_world(TIAGO, 'hand_ik.R', mid, None)
-    grip(J, (1, 0.1, -0.15), (0, -1, 0.2)); grip(TIAGO, (-1, -0.1, -0.15), (0, 1, 0.2))
-    CS.curl(J, 'R', 45, 25); CS.curl(TIAGO, 'R', 45, 25)
+    # a real handshake: the wrists sit either side of the middle, the palms meet (index on top, thumbs up) and the
+    # fingers wrap round the other man's hand; João's hand on the camera side, Tiago's behind it
+    along = (TIAGO.matrix_world.translation - J.matrix_world.translation); along.z = 0; along.normalize()
+    across = Vector((along.y, -along.x, 0))                 # João's palm faces -across (toward Tiago's palm)
+    if across.y > 0: across = -across                       # keep João's hand on the camera (-y) side
+    to_world(J, 'hand_ik.R', mid - along * 0.065 + across * 0.018, None)
+    to_world(TIAGO, 'hand_ik.R', mid + along * 0.065 - across * 0.018, None)
+    orient_hand(J, 'R', along + Vector((0, 0, -0.12)), across + Vector((0, 0, 0.15)))
+    orient_hand(TIAGO, 'R', -along + Vector((0, 0, -0.12)), -across + Vector((0, 0, 0.15)))
+    CS.curl(J, 'R', 70, 40); CS.curl(TIAGO, 'R', 70, 40)
     for a in (J, TIAGO): CS.rot(a, 'head', x=18); CS.face(a, smile=0.15, brows=0.4)
     CS.look_at(GRACA, head_of(J))
     # her right arm points up at the two of them, index finger raised (FK, so the gesture reads clearly)
