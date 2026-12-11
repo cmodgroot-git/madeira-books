@@ -218,6 +218,11 @@ def build(name, out):
         allowed = {f'forearm.{s}', f'hand.{s}'} | {b.name for b in ad.bones if b.name.endswith(f'.{s}') and b.name.split('.')[0] in ('thumb', 'index', 'middle', 'ring', 'pinky')}
         for vg in list(h.vertex_groups):
             if vg.name not in allowed: h.vertex_groups.remove(vg)
+    # skirt / coat tail: hips and legs only (auto weights otherwise catch the arms hanging beside it)
+    for o in extras:
+        if 'skirt' in o.name:
+            for vg in list(o.vertex_groups):
+                if vg.name.split('.')[0] not in ('hips', 'spine', 'thigh', 'shin'): o.vertex_groups.remove(vg)
     # scarf: neck/chest only
     for o in extras:
         if 'scarf' in o.name:

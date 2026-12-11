@@ -12,6 +12,10 @@ def append(name, coll_name=None):
     c = dst.collections[0]; bpy.context.scene.collection.children.link(c)
     arm = [o for o in c.objects if o.type == 'ARMATURE'][0]
     lighten(c.all_objects)
+    for o in c.all_objects:            # skirts follow the hips and legs only
+        if o is not None and o.type == 'MESH' and 'skirt' in o.name:
+            for vg in list(o.vertex_groups):
+                if vg.name.split('.')[0] not in ('hips', 'spine', 'thigh', 'shin'): o.vertex_groups.remove(vg)
     return arm
 
 def lighten(objs, max_faces=120000):

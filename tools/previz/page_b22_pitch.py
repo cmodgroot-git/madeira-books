@@ -1,6 +1,6 @@
 # Book 22, the pitch pages 3, 5 and 6 in the same world as pages 4 and 7 (set, stand, fans' seats, background),
 # with the rebuilt cast posed for each page's text:
-#   p3  Rita, Ana and Dona Graça sit on the stand in the sun, the corgi at their feet; Bruno the referee, whistle in
+#   p3  Rita, Ana and Dona Graça sit on the stand in the sun (no dog: the text has none); Bruno the referee, whistle in
 #       hand, very serious; players in navy and white warm up on the pitch.
 #   p5  João, pushed by Tiago, has fallen on the turf and protests, arms up; Tiago protests too; Bruno whistles and
 #       shows Tiago a yellow card. The goal behind them.
@@ -30,6 +30,10 @@ def show(prefix, on):
         if o.type == 'MESH' and o.get('group') in (prefix, 'cabeca' if prefix == 'tiago' else None):
             o.hide_render = not on; o.hide_viewport = not on
 TIAGO, KEEPER, ANA, GRACA, RITA = rig('tiago'), rig('keeper'), rig('ana'), rig('graca'), rig('rita')
+for o in sc.objects:                  # Graça's skirt (in the page 4 file) follows her hips and legs only
+    if o.type == 'MESH' and 'skirt' in o.name:
+        for vg in list(o.vertex_groups):
+            if vg.name.split('.')[0] not in ('hips', 'spine', 'thigh', 'shin'): o.vertex_groups.remove(vg)
 for a in (TIAGO, KEEPER, ANA, GRACA, RITA): fresh(a)
 ball = OB['ball']
 # the front-row seats of the stand, as on page 4 (seat front edge, seated hip height 0.74 m)
@@ -37,16 +41,16 @@ SEAT = {'graca': (-5.17, -2.12), 'ana': (-5.17, -1.51), 'rita': (-5.17, -0.91)}
 def seat(arm, who, hands='knees'):
     k = arm.get('scale_k', 1.0); x, y = SEAT[who]
     return CS.sit(arm, (x + 0.06 * k, y), 0, seat_h=0.65, hands=hands)
-people = []        # (arm, points to keep in frame)
-def keep(arm): people.append(arm)
+KEY = []          # points the picture must hold: the story's important parts
+def bone_pt(a, b, tail=True): bpy.context.view_layer.update(); pb = a.pose.bones[b]; return a.matrix_world @ (pb.tail if tail else pb.head)
+def keep(arm, parts=('head', 'hand.L', 'hand.R', 'hips')):
+    for b in parts: KEY.append((arm, b))
 
 if page == 3:
     show('keeper', False); show('tiago', False)
     seat(GRACA, 'graca', 'lap'); seat(ANA, 'ana', 'knees'); seat(RITA, 'rita', 'knees')
     for a in (GRACA, ANA, RITA): CS.face(a, smile=0.7)
     CS.rot(RITA, 'head', z=-10); CS.rot(ANA, 'head', z=-6)
-    C = CS.append('corgi'); C.location = (-4.45, -1.85, 0); C.rotation_euler = (0, 0, math.radians(-60)); C.scale = (1, 1, 1)
-    C.pose.bones['face']['mouth_open'] = 0.6
     B = CS.append('bruno'); CS.place(B, (-2.75, -3.6, 0), -70)          # facing the camera, near the stand
     CS.stand(B); CS.to_arm(B, 'hand_ik.R', (-0.16, -0.26, 1.24), (80, 0, -20)); CS.curl(B, 'R', 70, 30)
     CS.face(B, smile=0.0, brows=-0.5)
@@ -55,11 +59,14 @@ if page == 3:
     EXTRAS = [('extra_n1', (0.78, 0.60), 14, 120, 0), ('extra_w1', (0.86, 0.58), 16, 200, 1),
               ('extra_n2', (0.93, 0.62), 13, 150, 1), ('extra_w2', (0.70, 0.57), 18, 60, 0)]
     BALL_AT = ((0.82, 0.64), 14)
-    keep(GRACA); keep(ANA); keep(RITA); keep(B)
-    cam_from, look = Vector((-0.6, -8.6, 1.45)), Vector((-2.6, -1.6, 0.95))
+    for a in (GRACA, ANA, RITA): keep(a, ('head', 'hips'))
+    keep(B, ('head', 'hand.R', 'hips'))
+    cam_from, look = Vector((-0.6, -8.6, 1.45)), Vector((-3.6, -2.2, 1.05))
 
 if page == 5:
-    show('keeper', False); show('ana', False); show('graca', False); show('rita', False)
+    show('keeper', False)
+    seat(GRACA, 'graca', 'lap'); seat(ANA, 'ana', 'knees'); seat(RITA, 'rita', 'knees')
+    for a in (GRACA, ANA, RITA): CS.face(a, smile=0.0, mouth_open=0.3, brows=0.7)
     J = CS.append('joao')
     # João sits on the turf where he fell, leaning back on one hand, the other arm up: "foul!"
     CS.place(J, (-1.3, -6.0, 0), 5); k = J['scale_k']
@@ -79,16 +86,17 @@ if page == 5:
     CS.prop_box('whistle', (0.012, 0.035, 0.012), (0.75, 0.75, 0.78), B, 'head', (0, 0.05, -0.12))
     CS.face(B, smile=0.0, mouth_open=0.2, brows=-0.6)
     CS.look_at(J, head_of(TIAGO)); CS.look_at(TIAGO, head_of(J)); CS.look_at(B, head_of(TIAGO))
+    for a in (GRACA, ANA, RITA): CS.look_at(a, head_of(J))
     ball.location = (-3.0, -4.6, 0.11)
-    keep(J); keep(TIAGO); keep(B)
-    cam_from, look = Vector((2.2, -13.0, 1.45)), Vector((-0.2, -5.0, 0.95))
+    keep(J, ('head', 'hand.R', 'hips', 'foot.L')); keep(TIAGO, ('head', 'hand.L', 'hand.R', 'hips')); keep(B, ('head', 'hand.L', 'hips'))
+    cam_from, look = Vector((2.2, -13.0, 1.45)), Vector((0.0, -6.2, 0.95))
 
 if page == 6:
     show('keeper', False); show('rita', False)
     seat(ANA, 'ana', 'knees'); CS.face(ANA, smile=0.8)
     # Dona Graça has come down onto the pitch: one finger raised, scolding
     CS.place(GRACA, (-4.0, -3.9, 0), -10); CS.stand(GRACA)
-    CS.to_arm(GRACA, 'hand_ik.R', (-0.20, -0.22, 1.18), (0, 0, -175)); CS.curl(GRACA, 'R', 85, 40)
+    CS.to_arm(GRACA, 'elbow_pole.R', (-0.6, 0.3, 1.0)); CS.to_arm(GRACA, 'hand_ik.R', (-0.24, -0.30, 1.30), (0, 0, -175)); CS.curl(GRACA, 'R', 85, 40)
     for i in (1, 2, 3): CS.rot(GRACA, f'index.{i:02d}.R', x=0)
     CS.to_arm(GRACA, 'hand_ik.L', (0.17, -0.05, 0.92), (0, -20, 100))
     CS.face(GRACA, smile=0.1, mouth_open=0.4, brows=0.6)
@@ -107,39 +115,51 @@ if page == 6:
     CS.curl(J, 'R', 45, 25); CS.curl(TIAGO, 'R', 45, 25)
     for a in (J, TIAGO): CS.rot(a, 'head', x=18); CS.face(a, smile=0.15, brows=0.4)
     CS.look_at(GRACA, head_of(J))
+    # her right arm points up at the two of them, index finger raised (FK, so the gesture reads clearly)
+    for c in GRACA.pose.bones['forearm.R'].constraints: c.influence = 0.0
+    for c in GRACA.pose.bones['hand.R'].constraints: c.influence = 0.0
+    GW = GRACA.matrix_world
+    def gaim(bone, d):
+        bpy.context.view_layer.update(); pb = GRACA.pose.bones[bone]; c = GW @ pb.matrix
+        y = (c.to_3x3() @ Vector((0, 1, 0))).normalized(); q = y.rotation_difference(d.normalized())
+        pb.matrix = GW.inverted() @ (Matrix.Translation(c.translation) @ q.to_matrix().to_4x4() @ Matrix.Translation(-c.translation) @ c)
+    men = (head_of(J) + head_of(TIAGO)) / 2; shg = GW @ GRACA.pose.bones['upperarm.R'].head
+    to = (men - shg).normalized()
+    gaim('upperarm.R', (to + Vector((0, 0, -0.35))).normalized()); gaim('forearm.R', (to + Vector((0, 0, 0.9))).normalized())
+    gaim('hand.R', (to + Vector((0, 0, 1.6))).normalized())
+    for f in ('middle', 'ring', 'pinky'):
+        for i in (1, 2, 3): CS.rot(GRACA, f'{f}.{i:02d}.R', x=80)
+    for i in (1, 2, 3): CS.rot(GRACA, f'index.{i:02d}.R', x=0)
+    CS.rot(GRACA, 'thumb.02.R', x=40); CS.rot(GRACA, 'thumb.03.R', x=40)
     EXTRAS = [('extra_w1', (0.72, 0.62), 8.6, None, 'stand'), ('extra_n1', (0.79, 0.61), 9.0, None, 'stand'),
               ('extra_w2', (0.86, 0.62), 8.8, None, 'stand'), ('extra_n2', (0.93, 0.60), 9.4, None, 'stand')]
     BALL_AT = ((0.82, 0.70), 8.0)
     LOOK_MID = mid
-    keep(GRACA); keep(J); keep(TIAGO)
-    cam_from, look = Vector((-0.9, -10.0, 1.5)), Vector((-2.6, -3.4, 1.05))
+    keep(GRACA, ('head', 'hand.R', 'hips')); keep(J, ('head', 'hand.R', 'hips')); keep(TIAGO, ('head', 'hand.R', 'hips'))
+    cam_from, look = Vector((-0.9, -10.0, 1.5)), Vector((-3.0, -3.7, 1.15))
 
-# ---- camera: from cam_from looking near `look`, framing the page's people (heads to feet) with margins
+# ---- camera: come in along the view and zoom so the story's key parts fill the picture (with margins)
 cam = sc.camera; bpy.context.view_layer.update()
-def frame_pts():
-    P = []
-    for a in people:
-        pb = a.pose.bones; W = a.matrix_world
-        P += [W @ pb['head'].tail, W @ pb['foot.L'].head, W @ pb['foot.R'].head, W @ pb['hand.L'].tail, W @ pb['hand.R'].tail]
-    return P
+pts = [bone_pt(a, b, b not in ('hips', 'foot.L', 'foot.R')) for a, b in KEY]
+fwd0 = (look - cam_from); fwd0.z = 0; fwd0.normalize(); side = Vector((fwd0.y, -fwd0.x, 0))
 best = None
-for lens in (24, 26, 28, 30, 32, 35, 40):
-    for dx in (-0.6, -0.3, 0, 0.3, 0.6):
-        for dz in (-0.2, 0, 0.2):
-            cam.location = cam_from; cam.data.lens = lens
-            fwd = (look - cam_from); fwd.z = 0; fwd.normalize(); side = Vector((fwd.y, -fwd.x, 0))
-            tgt = look + side * dx * (look - cam_from).length * 0.25 + Vector((0, 0, dz))
-            cam.rotation_euler = (tgt - cam.location).to_track_quat('-Z', 'Y').to_euler(); bpy.context.view_layer.update()
-            vs = [w2c(sc, cam, p) for p in frame_pts()]
-            if all(0.05 < v.x < 0.95 and 0.06 < v.y < 0.94 and v.z > 0 for v in vs):
-                fill = (max(v.x for v in vs) - min(v.x for v in vs)) * (max(v.y for v in vs) - min(v.y for v in vs))
-                if best is None or fill > best[0]: best = (fill, lens, dx, dz)
-_, lens, dx, dz = best
-cam.location = cam_from; cam.data.lens = lens
-fwd = (look - cam_from); fwd.z = 0; fwd.normalize(); side = Vector((fwd.y, -fwd.x, 0))
-cam.rotation_euler = ((look + side * dx * (look - cam_from).length * 0.25 + Vector((0, 0, dz))) - cam.location).to_track_quat('-Z', 'Y').to_euler()
+for d in [x * 0.5 for x in range(0, 13)]:
+    for lens in (24, 28, 32, 35, 40, 45, 50):
+        for dx in (-0.4, -0.2, 0, 0.2, 0.4):
+            for dz in (-0.15, 0, 0.15):
+                cam.location = cam_from + fwd0 * d; cam.data.lens = lens
+                tgt = look + side * dx + Vector((0, 0, dz))
+                if (tgt - cam.location).length < 2.0: continue
+                cam.rotation_euler = (tgt - cam.location).to_track_quat('-Z', 'Y').to_euler(); bpy.context.view_layer.update()
+                vs = [w2c(sc, cam, p) for p in pts]
+                if all(0.08 < v.x < 0.92 and 0.10 < v.y < 0.90 and v.z > 0.5 for v in vs):
+                    fill = (max(v.x for v in vs) - min(v.x for v in vs)) * (max(v.y for v in vs) - min(v.y for v in vs))
+                    if best is None or fill > best[0]: best = (fill, d, lens, dx, dz)
+_, d, lens, dx, dz = best
+cam.location = cam_from + fwd0 * d; cam.data.lens = lens
+cam.rotation_euler = ((look + side * dx + Vector((0, 0, dz))) - cam.location).to_track_quat('-Z', 'Y').to_euler()
 cam.data.clip_end = 8000
-print('page', page, 'lens', lens, 'pan', dx, 'tilt', dz)
+print('page', page, 'in', d, 'lens', lens, 'pan', dx, 'tilt', dz)
 # background players and the ball: put where the picture needs them (screen position, distance from the camera)
 bpy.context.view_layer.update()
 def ground_at(sx, sy, dist):
