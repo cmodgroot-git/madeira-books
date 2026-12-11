@@ -72,11 +72,15 @@ for s in 'LR':
     MAP += [(f'upperarm.{s}', f'upperarm.{s}'), (f'forearm.{s}', f'forearm.{s}'), (f'hand.{s}', f'hand.{s}'),
             (f'thigh.{s}', f'thigh.{s}'), (f'shin.{s}', f'shin.{s}'), (f'foot.{s}', f'foot.{s}')]
 
+def _swap(n): return n[:-2] + ('.R' if n.endswith('.L') else '.L') if n[-2:] in ('.L', '.R') else n
+
 def snapshot(src):
-    """world-space direction of each mapped stand-in bone, its root placement and hips"""
+    """world-space direction of each mapped stand-in bone (keyed by the bone it drives), its hips. A mirrored stand-in
+    (negative scale) has its left and right swapped in the world, so its .L bones drive the new rig's .R bones."""
     bpy.context.view_layer.update(); W = src.matrix_world; d = {}
-    for _, sb in MAP:
-        pb = src.pose.bones[sb]; h = W @ pb.head; t = W @ pb.tail; d[sb] = (h, (t - h).normalized())
+    mirrored = W.to_3x3().determinant() < 0
+    for nb, sb in MAP:
+        pb = src.pose.bones[_swap(sb) if mirrored else sb]; h = W @ pb.head; t = W @ pb.tail; d[nb] = (h, (t - h).normalized())
     hip_rest = (W.to_3x3() @ src.data.bones['hips'].head_local).z
     return dict(dirs=d, hips=W @ src.pose.bones['hips'].head, hips_rest_z=src.matrix_world.translation.z * 0 + abs(hip_rest))
 
@@ -96,7 +100,7 @@ def retarget(dst, snap, keep_height=True):
         pb = dst.pose.bones[nb]; bpy.context.view_layer.update()
         cur = W @ pb.matrix
         y = (cur.to_3x3() @ Vector((0, 1, 0))).normalized()
-        q = y.rotation_difference(snap['dirs'][sb][1])
+        q = y.rotation_difference(snap['dirs'][nb][1])
         R = q.to_matrix().to_4x4() @ Matrix.Translation(-cur.translation)
         new = Matrix.Translation(cur.translation) @ R @ cur
         pb.matrix = W.inverted() @ new
