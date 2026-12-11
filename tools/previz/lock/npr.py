@@ -8,7 +8,8 @@ idr = np.asarray(Image.open(D + 'id.png').convert('L')).astype(np.float32)
 keys = json.load(open(D + 'id_keys.json'))
 def srgb(x):
     return np.where(x <= 0.0031308, 12.92 * x, 1.055 * x ** (1 / 2.4) - 0.055) * 255
-exp = np.array([srgb(i * 17 / 255) for i in range(len(keys))] + [255.0])
+STEP = min(17, 254 // len(keys))                 # same rule as passes.py (keys here include 'stand')
+exp = np.array([srgb(i * STEP / 255) for i in range(len(keys))] + [255.0])
 ids = np.abs(idr[..., None] - exp[None, None]).argmin(-1)          # len(keys) == sky
 np.save(D + 'ids.npy', ids.astype(np.uint8))
 H, W = ids.shape

@@ -9,8 +9,13 @@ sys.path.insert(0, '/home/claude/madeira-books/tools/hl')
 import sam_backend
 import os as _os; D = _os.environ.get('DRIFT_DIR', '/home/claude/work/p7test/').rstrip('/') + '/'
 ids = np.load(D + 'ids.npy'); keys = json.load(open(D + 'id_keys.json')); H, W = ids.shape
-OBJ = {'João': ['tiago', 'tiago_face'], 'goalkeeper': ['keeper', 'keeper_face'], 'ball': ['bola'],
-       'Rita': ['rita', 'rita_face'], 'Ana': ['ana', 'ana_face'], 'Graça': ['graca', 'graca_face']}
+NAME = {'joao': 'João', 'keeper': 'goalkeeper', 'graca': 'Graça', 'ines': 'Inês', 'mae': 'Mãe', 'bola': 'ball'}
+if 'joao' not in keys and 'cabeca' not in keys and 'tiago' in keys and 'p7test' in D: NAME['tiago'] = 'João'   # old stand-in test
+OBJ = {}
+for k in keys:
+    if k in ('set', 'golo', 'stand') or k.endswith('_face') or k.startswith('extra'): continue
+    OBJ[NAME.get(k, k.capitalize())] = [k] + ([k + '_face'] if k + '_face' in keys else [])
+OBJ = {o: v for o, v in OBJ.items() if np.isin(ids, [keys.index(k) for k in v]).sum() > 400}   # skip off-screen
 MIN_IOU, MAX_SHIFT = 0.60, 0.015          # shift as a fraction of picture width
 def lay(o): return np.isin(ids, [keys.index(k) for k in OBJ[o]])
 rows = []

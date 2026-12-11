@@ -10,9 +10,17 @@ def key(o):
     g=o.get('group')
     if g is None and o.users_collection[0].name.startswith('rita'): g='rita'
     if g=='cabeca': g='tiago'
-    if g in ('tiago','ana','graca','keeper','rita') and any(f in o.name.lower() for f in FACE): return g+'_face'
+    if g and g not in ('set','golo','bola') and not g.startswith('extra') and any(f in o.name.lower() for f in FACE): return g+'_face'
     return g or 'set'
-KEYS=['set','golo','bola','tiago','tiago_face','keeper','keeper_face','rita','rita_face','ana','ana_face','graca','graca_face']
+# keys come from the groups in this scene, so any page and cast works (page 4's order is kept when it fits)
+_g=[]
+for o in sc.objects:
+    if o.type=='MESH' and not o.hide_render:
+        k=key(o); k=k[:-5] if k.endswith('_face') else k
+        if k not in _g and k not in ('set','golo','bola'): _g.append(k)
+KEYS=['set','golo','bola']
+for g in _g: KEYS+= [g] if g.startswith('extra') else [g,g+'_face']
+STEP=min(17,254//(len(KEYS)+1))
 if mode=='id':
     sh.light='FLAT'; sh.color_type='OBJECT'; sh.show_shadows=False; sh.show_cavity=False; sh.show_object_outline=False
     sc.display.render_aa='OFF'
@@ -21,7 +29,7 @@ if mode=='id':
             k=key(o); i=KEYS.index(k) if k in KEYS else 0
             if o.name in ('pitch','lines','terrain','sea','rail'): i=0
             if o.name.startswith('side_stand'): i=len(KEYS)
-            o.color=((i*17)/255,(i*17)/255,(i*17)/255,1)
+            o.color=((i*STEP)/255,(i*STEP)/255,(i*STEP)/255,1)
     sc.world.color=(1,1,1)
     json.dump(KEYS+['stand'],open(OUT+'/id_keys.json','w'))
 elif mode=='flat':
