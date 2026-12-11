@@ -1,10 +1,11 @@
 import bpy,sys,json
-mode=sys.argv[-1]
-bpy.ops.wm.open_mainfile(filepath='/home/claude/work/p4lay/p7_layout.blend')
+# usage: passes.py <layout.blend> <outdir> <id|flat|shade>
+blend, OUT, mode = sys.argv[-3], sys.argv[-2], sys.argv[-1]
+bpy.ops.wm.open_mainfile(filepath=blend)
 sc=bpy.context.scene; sh=sc.display.shading
 sc.render.resolution_x,sc.render.resolution_y=1920,1080
 sc.view_settings.view_transform='Standard'; sc.view_settings.look='None'
-FACE=('head','hair','nose','neck','eye','lid','brow','mouth','lip','iris','teeth')
+FACE=('head','hair','nose','neck','eye','lid','brow','mouth','lip','iris','teeth','beard','ear','bangs')
 def key(o):
     g=o.get('group')
     if g is None and o.users_collection[0].name.startswith('rita'): g='rita'
@@ -22,11 +23,13 @@ if mode=='id':
             if o.name.startswith('side_stand'): i=len(KEYS)
             o.color=((i*17)/255,(i*17)/255,(i*17)/255,1)
     sc.world.color=(1,1,1)
-    json.dump(KEYS+['stand'],open('/home/claude/work/p7test/id_keys.json','w'))
+    json.dump(KEYS+['stand'],open(OUT+'/id_keys.json','w'))
 elif mode=='flat':
+    sc.display.render_aa='FXAA'
     sh.light='FLAT'; sh.color_type='MATERIAL'; sh.show_shadows=False; sh.show_cavity=False
 elif mode=='shade':
+    sc.display.render_aa='FXAA'
     sh.light='STUDIO'; sh.color_type='MATERIAL'; sh.show_shadows=True; sh.shadow_intensity=0.35
     sh.show_cavity=True; sh.cavity_type='BOTH'
-sc.render.filepath=f'/home/claude/work/p7test/{mode}.png'
+sc.render.filepath=f'{OUT}/{mode}.png'
 bpy.ops.render.render(write_still=True); print('done',mode)

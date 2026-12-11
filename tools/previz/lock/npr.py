@@ -1,7 +1,7 @@
 """Route 1: turn Blender Workbench passes (flat, shade, id) into an ink-and-watercolour page. No AI."""
 import numpy as np, cv2, json, sys
 from PIL import Image
-D = '/home/claude/work/p7test/'
+D = (sys.argv[1].rstrip('/') + '/') if len(sys.argv) > 1 else '/home/claude/work/p7test/'
 flat = np.asarray(Image.open(D + 'flat.png').convert('RGB')).astype(np.float32) / 255
 shade = np.asarray(Image.open(D + 'shade.png').convert('RGB')).astype(np.float32) / 255
 idr = np.asarray(Image.open(D + 'id.png').convert('L')).astype(np.float32)
