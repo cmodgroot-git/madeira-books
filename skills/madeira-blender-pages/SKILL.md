@@ -55,8 +55,13 @@ and edits them) and keep the scripts that rebuild them in `tools/previz/b<N>/` w
 - Inputs: the page's render (`render_still.py`, 1600×900 JPG; the Workbench render reads better than the ink
   render) + **a style image from another scene** (`b1p7_style.jpg`, book 1's market). Never the page's old
   painting as the style image: Flow then copies its people and layout.
-- In Flow (Claude in Chrome, the user's project; `madeira-book-illustrations` has the upload and extraction
-  steps): clear the prompt, add the render first and the style image second, click into the prompt box and check
+- In Flow (Claude in Chrome, the user's Flow project "Madeira Football Pitch"; Nano Banana there costs no credits;
+  approve each generation one by one, never "Always approve"). Mechanics: set `document.body.style.zoom='0.6'`;
+  patch `HTMLInputElement.prototype.click` so a file input attaches to the page, then the agent panel's "+" →
+  "Upload media" → `find` the hidden file-input → `file_upload` (the file must be under /home/claude); pick the asset
+  in the list and "Add to prompt". To get a result out: in the page, `fetch` the newest large image in the agent
+  panel, draw it to a canvas, `toBlob` JPEG, POST it as FormData `file` to a Krea presigned URL
+  (`mcp__Krea__get_upload_url`, valid 3 h), then `curl` the returned app-uploads URL. Clear the prompt, add the render first and the style image second, click into the prompt box and check
   it has focus before typing (typing elsewhere fires page shortcuts), then Start. Prompt: "STYLE TRANSFER ONLY:
   trace the FIRST image exactly … take ONLY the drawing style from the SECOND image … do not copy its people,
   place or layout …" + each person's look and gesture + the background named.
