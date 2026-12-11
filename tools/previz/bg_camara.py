@@ -51,7 +51,8 @@ class Geo:
         if land < 0.5 and not cliff_land and ridge <= 0: return -3.0             # open sea
         return h
 
-def build(cam_xy, az_left, az_right, seed=22, n_houses=1800):
+def build(cam_xy, az_left, az_right, seed=22, n_houses=1800, cover=None):
+    """cover: (az_min, az_max) for the terrain grid when another page's camera must see more of the same world"""
     sc = bpy.context.scene
     for n in ('terrain', 'town', 'cliff', 'hill', 'houses'):
         o = bpy.data.objects.get(n)
@@ -61,6 +62,7 @@ def build(cam_xy, az_left, az_right, seed=22, n_houses=1800):
     rock = mat('bg_rock', (0.30, 0.25, 0.19)); rock2 = mat('bg_rock_light', (0.45, 0.38, 0.28))
     # ---- terrain on a polar grid around the camera (fine near the town, coarse far away)
     a0, a1 = az_right - 25, az_left + 25; NA = 260
+    if cover: a0, a1 = min(a0, cover[0]), max(a1, cover[1]); NA = int(260 * (a1 - a0) / (az_left - az_right + 50))
     rs = [12 * (1.028 ** i) for i in range(int(math.log(4200 / 12) / math.log(1.028)) + 1)]
     me = bpy.data.meshes.new('terrain'); bm = bmesh.new(); grid = []
     for r in rs:
