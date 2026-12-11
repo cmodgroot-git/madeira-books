@@ -5,7 +5,8 @@ Prints the request JSON (give it to Krea generate_image, model krea/krea-3, abou
           "<what happens on the page, one or two sentences>" [extra refs: landlady,mum,...]
 Uses the book's own prompts module (tools/b<N>/prompts<N>.py: S style text, faces(), the people's descriptions, mk()).
 After it comes back: run drift.py against the page's id map; at most two paid attempts, then stop and ask."""
-import sys, os, json
+import sys, os, json, unicodedata
+def _f(s): return unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()   # João -> joao
 N, url, names, action = sys.argv[1], sys.argv[2], [n.strip() for n in sys.argv[3].split(',') if n.strip()], sys.argv[4]
 extra = sys.argv[5].split(',') if len(sys.argv) > 5 and sys.argv[5] else []
 here = os.path.dirname(os.path.abspath(__file__)); tb = os.path.join(here, '..', '..', f'b{N}')
@@ -20,7 +21,7 @@ scene = (f"Repaint the {ordinal} image as the finished page. Keep its exact comp
          f"move, add, remove or re-pose anything. Only bring the faces, hair and clothes in line with the descriptions and the "
          f"character sheet, and the drawing in line with the first image's style. {action}")
 people = [g[v] for v in ('RITA22', 'ANA', 'JOAO', 'TIAGO', 'BRUNO', 'LADY') if v in g and any(
-          n.lower().startswith(v.lower()[:3]) or (v == 'LADY' and n.lower().startswith('dona')) for n in names)]
+          _f(n).startswith(_f(v)[:3]) or (v == 'LADY' and _f(n).startswith('dona')) for n in names)]
 sheet_names = [n for n in names if n in g.get('ROWS', {})]
 extra_txt = g.get('LADYX', '') if 'landlady' in extra else ''
 d = g['mk'](scene, refs, people, sheet_names, extra=extra_txt, old=True, neg=", dog, corgi" if 'dog' not in sheet_names else "")
