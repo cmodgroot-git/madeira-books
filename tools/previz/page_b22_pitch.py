@@ -53,14 +53,12 @@ if page == 3:
     for a in (GRACA, ANA, RITA): CS.face(a, smile=0.7)
     CS.rot(RITA, 'head', z=-10); CS.rot(ANA, 'head', z=-6)
     B = CS.append('bruno'); CS.place(B, (-2.75, -3.6, 0), -70)          # facing the camera, near the stand
-    CS.stand(B); CS.to_arm(B, 'hand_ik.R', (-0.20, -0.30, 1.30))
-    # holding the whistle up to show it: fingers up, palm to the camera, the back of the hand toward his body
-    to_cam = Vector((-0.6, -8.6, 1.45)) - (B.matrix_world @ B.pose.bones['hand_ik.R'].matrix.translation); to_cam.z = 0
-    orient_hand(B, 'R', Vector((0, 0, 1)) + to_cam.normalized() * 0.25, to_cam); CS.curl(B, 'R', 75, 70)
+    CS.stand(B)                     # text: "Ele tem um apito e um ar muito sério" - whistle on a cord at his chest
     CS.face(B, smile=0.0, brows=-0.5)
-    wh = CS.prop_box('whistle', (0.016, 0.045, 0.016), (0.80, 0.80, 0.84), B, 'hand.R')
-    bpy.context.view_layer.update(); hp = B.matrix_world @ B.pose.bones['hand.R'].tail
-    wh.matrix_world = Matrix.Translation(hp + to_cam.normalized() * 0.07 + Vector((0, 0, 0.05))) @ Matrix.Rotation(math.radians(90), 4, 'X') @ Matrix.Diagonal((0.022, 0.05, 0.022, 1))   # shown in front of the fist
+    bpy.context.view_layer.update()
+    lB, fB, uB = CS.body_dirs(B); nk = B.matrix_world @ B.pose.bones['neck'].head
+    wh = CS.prop_box('whistle', (0.016, 0.045, 0.016), (0.80, 0.80, 0.84), B, 'neck')
+    wh.matrix_world = Matrix.Translation(nk + fB * 0.13 - uB * 0.20) @ Matrix.Diagonal((0.022, 0.05, 0.022, 1))
     # warm-up on the pitch, near the goal
     EXTRAS = [('extra_n1', (0.78, 0.60), 14, 120, 0), ('extra_w1', (0.86, 0.58), 16, 200, 1),
               ('extra_n2', (0.93, 0.62), 13, 150, 1), ('extra_w2', (0.70, 0.57), 18, 60, 0)]
