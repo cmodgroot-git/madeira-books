@@ -60,21 +60,39 @@ def gaze(gid,key,eye,targets,day=False):
     parts.append(f'<circle class="gz-eye" cx="{ex:.1f}" cy="{ey:.1f}" r="2.2"/>')
     cls='gaze gz-day' if day else 'gaze'
     return "${o('"+key+"',`<g class=\""+cls+"\">"+"".join(parts)+"</g>`)}"
+# pages with a second picture that takes over partway through the text (tools/reader/scenes.py does the reader side)
+SCENE2={3:dict(img='b22p4b', start='Corre para as bancadas')}
+def scene_at(i):
+    P=json.load(open(f'{HERE}/pages22.json',encoding='utf8')); plain=re.sub(r'\[([^|\]]+)\|[^\]]+\]',r'\1',P[i])
+    return plain.index(SCENE2[i]['start'])
+def regions(p,suffix,ph,masks,i,defs,groups):
+    sx,sy=465.8/1600,260/898
+    for j,(keys,m) in enumerate(masks):
+        if i in BEAMS and keys==BEAMS[i][0] and not suffix: continue   # looking word: beam instead of region
+        b64,(x0,y0,x1,y1),(bx0,by0,bx1,by1)=__import__('hlmask').mask_png(m)
+        X,Y,Wd,Ht=x0*sx,y0*sy,(x1-x0)*sx,(y1-y0)*sy; mid=f'{p}m{suffix}{j}'
+        defs.append(f'<mask id="{mid}" maskUnits="userSpaceOnUse" x="{X:.1f}" y="{Y:.1f}" width="{Wd:.1f}" height="{Ht:.1f}"><image href="data:image/png;base64,{b64}" x="{X:.1f}" y="{Y:.1f}" width="{Wd:.1f}" height="{Ht:.1f}" preserveAspectRatio="none"/></mask>')
+        k=ECOKEYS[i] if keys=='eco' else keys
+        groups.append("${o('"+k+"',`<use href=\"#"+ph+"\" mask=\"url(#"+mid+f")\"/><rect class=\"bb\" x=\"{bx0*sx:.1f}\" y=\"{by0*sy:.1f}\" width=\"{(bx1-bx0)*sx:.1f}\" height=\"{(by1-by0)*sy:.1f}\" fill=\"none\"/>`)}}")
 def photos_js():
     sys.path.insert(0,HERE); import hlmask
     ents=[]
     for i in range(8):
         p=f'{SID}{i}'; defs=[]; groups=[]
-        for j,(keys,m) in enumerate(hlmask.load(i)):
-            if i in BEAMS and keys==BEAMS[i][0]: continue   # looking word: beam instead of region
-            b64,(x0,y0,x1,y1),(bx0,by0,bx1,by1)=hlmask.mask_png(m)
-            sx,sy=465.8/1600,260/898; X,Y,Wd,Ht=x0*sx,y0*sy,(x1-x0)*sx,(y1-y0)*sy
-            defs.append(f'<mask id="{p}m{j}" maskUnits="userSpaceOnUse" x="{X:.1f}" y="{Y:.1f}" width="{Wd:.1f}" height="{Ht:.1f}"><image href="data:image/png;base64,{b64}" x="{X:.1f}" y="{Y:.1f}" width="{Wd:.1f}" height="{Ht:.1f}" preserveAspectRatio="none"/></mask>')
-            k=ECOKEYS[i] if keys=='eco' else keys
-            groups.append("${o('"+k+"',`<use href=\"#"+p+"ph\" mask=\"url(#"+p+f"m{j})\"/><rect class=\"bb\" x=\"{bx0*sx:.1f}\" y=\"{by0*sy:.1f}\" width=\"{(bx1-bx0)*sx:.1f}\" height=\"{(by1-by0)*sy:.1f}\" fill=\"none\"/>`)}}")
+        regions(p,'',f'{p}ph',hlmask.load(i),i,defs,groups)
         if i in BEAMS: groups.append(gaze(f'{p}gz',*BEAMS[i]))
         life=LIFE.get(i,'')
-        svg=f'<defs>{"".join(defs)}</defs><image id="{p}ph" href="img/b22p{i+1}.jpg" x="0" y="0" width="465.8" height="260" preserveAspectRatio="none"/>{life}<rect class="dimmer" x="0" y="0" width="465.8" height="260" fill="#1B1512"/>'+''.join(groups)
+        if i in SCENE2:
+            g2=[]; f2=f'{WORK}/hlcache/jogo_{i}b.pkl'
+            if os.path.exists(f2): regions(p,'b',f'{p}ph2',__import__('pickle').load(open(f2,'rb')),i,defs,g2)
+            at=scene_at(i); im2=SCENE2[i]['img']
+            svg=(f'<defs>{"".join(defs)}</defs><image id="{p}ph" href="img/b22p{i+1}.jpg" x="0" y="0" width="465.8" height="260" preserveAspectRatio="none"/>'
+                 f'<image class="ph2" id="{p}ph2" href="img/{im2}.jpg" x="0" y="0" width="465.8" height="260" preserveAspectRatio="none"/>'
+                 f'<g class="sc1">{life}</g><rect class="dimmer" x="0" y="0" width="465.8" height="260" fill="#1B1512"/>'
+                 '<g class="sc1">'+''.join(groups)+'</g><g class="sc2">'+''.join(g2)+'</g>'
+                 f'<g class="scn" data-at="{at}"><circle class="d1" cx="227.4" cy="252.5" r="3.2"/><circle class="d2" cx="238.4" cy="252.5" r="3.2"/></g>')
+        else:
+            svg=f'<defs>{"".join(defs)}</defs><image id="{p}ph" href="img/b22p{i+1}.jpg" x="0" y="0" width="465.8" height="260" preserveAspectRatio="none"/>{life}<rect class="dimmer" x="0" y="0" width="465.8" height="260" fill="#1B1512"/>'+''.join(groups)
         ents.append(f"'{SID}:{i}':{{w:465.8,svg:()=>`{svg}`}}")
     js='__PHB(function(){return {'+',\n'.join(ents)+'}});\n'
     tmp=f'{WORK}/photos_{SID}.js'; open(tmp,'w',encoding='utf8').write(js); return hashed(tmp,'photos','js')
@@ -84,6 +102,8 @@ def media(s):
     for n in range(1,9):
         im=Image.open(f'{M}/b22p{n}.jpg').convert('RGB'); pub=im.resize((1200,674),Image.LANCZOS); pub.save(f'{DOC}/img/b22p{n}.jpg',quality=86,optimize=True)
         thumbs.append(pub.resize((192,108),Image.LANCZOS))
+    for i,sc in SCENE2.items():                       # second pictures
+        if os.path.exists(f'{M}/{sc["img"]}.jpg'): Image.open(f'{M}/{sc["img"]}.jpg').convert('RGB').resize((1200,674),Image.LANCZOS).save(f'{DOC}/img/{sc["img"]}.jpg',quality=86,optimize=True)
     strip=Image.new('RGB',(192*8,108)); [strip.paste(t,(192*k,0)) for k,t in enumerate(thumbs)]; strip.save(f'{T}/strip.webp',quality=72,method=6)
     Image.open(f'{DOC}/img/b22p{COVER+1}.jpg').resize((720,404),Image.LANCZOS).save(f'{T}/cover.webp',quality=80,method=6)
     A=f'{WORK}/audio'; sil=f'{A}/clips/_sil3.mp3'
