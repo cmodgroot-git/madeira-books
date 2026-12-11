@@ -110,3 +110,50 @@ def hide_group(names):
     for o in bpy.context.scene.objects:
         if o.get('group') in names or o.name in [f'{n}_rig' for n in names] or (o.parent and o.parent.name in [f'{n}_rig' for n in names]):
             o.hide_render = True; o.hide_viewport = True
+
+# ---------------------------------------------------------------- common poses (armature space, base metres)
+def W2A(arm, p):
+    return arm.matrix_world.inverted() @ Vector(p)
+
+def stand(arm, arms='down'):
+    """relaxed standing: arms down by the sides"""
+    if arms == 'down':
+        to_arm(arm, 'hand_ik.L', (0.21, 0.02, 0.86), (0, -10, 92)); to_arm(arm, 'hand_ik.R', (-0.21, 0.02, 0.86), (0, 10, -92))
+        curl(arm, 'L', 20, 10); curl(arm, 'R', 20, 10)
+
+def sit(arm, seat_world_xy, face_deg, seat_h=0.45, hands='knees'):
+    """seated on a seat whose front edge centre is at seat_world_xy, facing face_deg"""
+    k = arm.get('scale_k', 1.0); place(arm, (seat_world_xy[0], seat_world_xy[1], 0), face_deg)
+    hz = (seat_h + 0.09) / k
+    to_arm(arm, 'hips', (0, 0.06, hz)); rot(arm, 'spine', x=6)
+    for s, sx in (('L', 1), ('R', -1)):
+        to_arm(arm, f'foot_ik.{s}', (sx * 0.12, -0.42, 0.085)); to_arm(arm, f'knee_pole.{s}', (sx * 0.14, -1.0, 0.6))
+        if hands == 'knees':
+            to_arm(arm, f'hand_ik.{s}', (sx * 0.12, -0.33, hz + 0.05), (90, 0, 0)); curl(arm, s, 25, 10)
+    if hands == 'lap':
+        to_arm(arm, 'hand_ik.L', (0.04, -0.26, hz + 0.10), (80, 0, 60)); to_arm(arm, 'hand_ik.R', (-0.04, -0.27, hz + 0.11), (80, 0, -60))
+        curl(arm, 'L', 40, 20); curl(arm, 'R', 40, 20)
+    return hz
+
+def jog(arm, phase=0):
+    """a warm-up jog (rita_shots 'run', lighter); phase 0/1 swaps the legs"""
+    s1, s2 = ('L', 'R') if phase == 0 else ('R', 'L'); x1 = 0.10 if s1 == 'L' else -0.10
+    to_arm(arm, 'hips', (0, -0.02, 0.90)); rot(arm, 'spine', x=8)
+    to_arm(arm, f'foot_ik.{s1}', (x1, -0.30, 0.12), (-20, 0, 0)); to_arm(arm, f'foot_ik.{s2}', (-x1, 0.28, 0.24), (55, 0, 0))
+    to_arm(arm, f'hand_ik.{s2}', (-x1 * 2, -0.25, 1.05), (70, 0, 0)); to_arm(arm, f'hand_ik.{s1}', (x1 * 2, 0.18, 0.98))
+    curl(arm, 'L', 50, 20); curl(arm, 'R', 50, 20)
+
+def hide_collection(name_prefix):
+    for c in bpy.data.collections:
+        if c.name.startswith(name_prefix):
+            for o in c.all_objects: o.hide_render = True; o.hide_viewport = True
+
+def prop_box(name, size, rgb, parent_arm, bone, offset=(0, 0, 0), rot=(0, 0, 0)):
+    """a small prop (card, whistle) held by a bone"""
+    me = bpy.data.meshes.new(name); import bmesh
+    bm = bmesh.new(); bmesh.ops.create_cube(bm, size=1.0); bm.to_mesh(me); bm.free()
+    o = bpy.data.objects.new(name, me); bpy.context.scene.collection.objects.link(o)
+    o.scale = size; m = bpy.data.materials.new(name); m.diffuse_color = (*rgb, 1); me.materials.append(m); o['group'] = 'set'
+    o.parent = parent_arm; o.parent_type = 'BONE'; o.parent_bone = bone
+    o.location = offset; o.rotation_euler = [math.radians(a) for a in rot]
+    return o

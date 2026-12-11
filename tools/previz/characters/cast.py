@@ -107,3 +107,17 @@ CAST = {
     outfit=dict(label='b22: yellow goalkeeper jersey, black shorts, black gloves', top=dict(col=(0.80, 0.58, 0.02), sleeve=1.0, neck='crew'),
                 bottom=dict(kind='shorts', col=BLACK, hem=0.63), socks=dict(col=BLACK, top=0.40), shoes=BOOT, gloves=(0.02, 0.02, 0.02))),
 }
+
+# ---- book 22 extras: teammates in the two kits (background players)
+def _extra(name, kit, hair, skin, face, height):
+    col = NAVY if kit == 'navy' else WHITE
+    return dict(display=name, height=height, body=dict(MALE),
+        face=dict(dict(jaw=0.14, jawx=0.05, lowface=-0.02, narrow=0.96, chin=1.2, nose=1.15, brow=1.4, cheek=0.8, smile=0.6,
+                       skin=skin, blush=0.2, brow_w=1.5, browcol=(0.04, 0.03, 0.02)), **face),
+        hair=hair,
+        outfit=dict(label=f'b22: {kit} football kit', top=dict(col=col, sleeve=0.2, neck='crew'),
+                    bottom=dict(kind='shorts', col=col, hem=0.63), socks=dict(col=col, top=0.40), shoes=BOOT))
+CAST['extra_n1'] = _extra('teammate (navy, short brown hair)', 'navy', dict(col=(0.09, 0.05, 0.025), e_front=36, e_side=8, e_back=-30, t0=0.006, t_top=0.014, ridges=(0.003, 12), temple=50), (0.56, 0.35, 0.24), dict(stubble=((0.12, 0.08, 0.06), 0.4)), 1.78)
+CAST['extra_n2'] = _extra('teammate (navy, shaved sides, dark)', 'navy', dict(col=(0.025, 0.02, 0.015), e_front=40, e_side=14, e_back=-10, t0=0.004, t_top=0.016, quiff=0.008, temple=52), (0.42, 0.26, 0.17), dict(jaw=0.12), 1.83)
+CAST['extra_w1'] = _extra('teammate (white, fair, wavy)', 'white', dict(col=(0.30, 0.20, 0.10), e_front=34, e_side=4, e_back=-30, t0=0.008, t_top=0.016, curl=0.004, curl_f=10, part=20, temple=48), (0.64, 0.43, 0.32), dict(), 1.75)
+CAST['extra_w2'] = _extra('teammate (white, black curly, beard)', 'white', dict(col=(0.03, 0.02, 0.015), e_front=38, e_side=6, e_back=-30, t0=0.008, t_top=0.012, curl=0.010, curl_f=24, temple=50), (0.48, 0.29, 0.19), dict(stubble=((0.05, 0.035, 0.025), 0.7), beard=dict(thick=0.002, noise=0.001), beardcol=(0.04, 0.03, 0.02)), 1.80)
