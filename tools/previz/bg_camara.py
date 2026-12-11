@@ -35,7 +35,7 @@ class Geo:
         # the town's hill: climbs from behind the pitch; its shoreline curves away to the right
         shore = 0.24 + 0.34 * sstep(250, 1600, r)                    # the bay: sea right of this
         land = sstep(shore - 0.02, shore + 0.02, u)
-        town = 2 + max(0, r - 70) * 0.24 + 5 * n1 + 1.5 * n2
+        town = -0.3 + max(0, r - 70) * 0.24 + (5 * n1 + 1.5 * n2 + 2.3) * sstep(70, 160, r)
         town = min(town, 120 + 30 * n3)
         # Cabo Girão: a sheer dark cliff standing out of the sea at the right-middle, ~2.4 km away, ~480 m high,
         # its top sloping down to a headland on the right
