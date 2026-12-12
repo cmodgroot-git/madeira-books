@@ -110,6 +110,15 @@ details ul{padding-left:1.2em;margin:.5em 0 0}
 .fonts p{margin:0;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);display:grid;gap:2px}
 .fonts small{font-size:.75rem;color:var(--muted)}
 .pic svg .gaze{pointer-events:none}
+/* calmer cut-out motion */
+html .pic svg .o.hl.act-move{animation:actmove2 2.4s ease-in-out forwards}
+@keyframes actmove2{0%,100%{transform:translate(0,0)}40%,70%{transform:translate(calc(var(--dx) * .6),calc(var(--dy) * .6))}}
+html .pic svg .o.hl.act-hold{animation:acthold2 1.4s ease-in-out 1}
+@keyframes acthold2{0%,100%{transform:scale(1)}40%{transform:scale(1.018)}75%{transform:scale(.992)}}
+html .pic svg .actplate{animation:actplate .6s ease-out both}
+html .pic svg.actq .o.hl.act-move{animation-duration:1.6s}html .pic svg.actq .o.hl.act-hold{animation-duration:.9s}
+@media (prefers-reduced-motion:reduce){.pic svg .o.hl.act-move,.pic svg .o.hl.act-hold{animation:none}}
+
 /* title stays on top */
 #title{font-size:clamp(1.2rem,2.4vw,1.5rem)}#title .ttw{transition:background-color .15s, box-shadow .15s;border-radius:4px}#title .ttw.say-on{background:var(--hl);box-shadow:0 0 0 2px var(--hl)}
 
@@ -1796,7 +1805,7 @@ function actFx(svg,els,a){
     els.forEach(e=>{e.style.setProperty('--dx',a.dx+'px');e.style.setProperty('--dy',a.dy+'px');e.classList.add('act-move')});if(a.plate){const im=document.createElementNS(NS_SVG,'image');im.setAttribute('href',a.plate);im.setAttribute('x',a.pbox[0]);im.setAttribute('y',a.pbox[1]);im.setAttribute('width',a.pbox[2]);im.setAttribute('height',a.pbox[3]);im.setAttribute('preserveAspectRatio','none');im.setAttribute('class','actplate');const dm=svg.querySelector('rect.dimmer');(dm||els[0]).parentNode.insertBefore(im,dm||els[0])}
     const L=Math.hypot(a.dx,a.dy)||1,ux=a.dx/L,uy=a.dy/L,px=-uy,py=ux;
     const cx=(x0+x1)/2+(a.ox||0),cy=(y0+y1)/2+(a.oy||0),hw=(x1-x0)/2*Math.abs(ux)+(y1-y0)/2*Math.abs(uy);
-    const len=a.len||22,sx=cx+ux*(hw+4)+a.dx,sy=cy+uy*(hw+4)+a.dy,ex=sx+ux*len,ey=sy+uy*len;
+    const len=a.len||22,sx=cx+ux*(hw+4)+a.dx*.6,sy=cy+uy*(hw+4)+a.dy*.6,ex=sx+ux*len,ey=sy+uy*len;
     ds.push(`M${f(sx)},${f(sy)} L${f(ex)},${f(ey)} M${f(ex-ux*5+px*3.5)},${f(ey-uy*5+py*3.5)} L${f(ex)},${f(ey)} L${f(ex-ux*5-px*3.5)},${f(ey-uy*5-py*3.5)}`);
     if(a.trail!==false)for(const o of [-1,0,1]){const bx=cx-ux*(hw+3)+px*o*(a.spread||6),by=cy-uy*(hw+3)+py*o*(a.spread||6),l=o?8:12;ds.push(`M${f(bx)},${f(by)} L${f(bx-ux*l)},${f(by-uy*l)}`)}
   }else if(a.t==='spin'){
