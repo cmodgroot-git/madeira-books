@@ -17,5 +17,13 @@ P['b7p6a'] = mk("Exactly the same beach, sea, green cliffs and black sand as in 
     "both hands up in encouragement. The foam, the wave and Ana falling large and clear.",
     ['b1p7', 'sheet', 'b7p6'], [WET_ANA, WET_JOAO], ['Ana', 'João'], neg=", dog, corgi, standing on the board")
 P['b7p6a']['thinking_mode'] = 'fast'
+
+J = _ns
+P['b22p7b'] = mk("Exactly the same pitch as in the fourth image, just after the final whistle, beside the low stand with blue seats. Bruno, the referee in black, stands in the middle holding a thick fan of euro banknotes and counts them with his thumb, concentrating; "
+    "a small open cash box sits on the low concrete wall beside him. Around him, smiling, João (" + J['WHITE'] + ") and Tiago (" + J['NAVY'] + ") stand shoulder to shoulder as friends again; Rita and Ana lean in to watch; "
+    "small Dona Graça, with her striped scarf, raises both hands happily. A few teammates in navy and white behind. The banknotes large and clear, with no readable writing.",
+    ['b1p7', 'sheet', 'landlady', 'p3'], [J['BRUNO'], J['JOAO'] + "; " + J['WHITE'] + ".", J['TIAGO'] + "; " + J['NAVY'] + ", no cap.", J['RITA22'], J['ANA'], J['LADY']],
+    ['Bruno', 'João', 'Tiago', 'Rita', 'Ana'], extra=J['LADYX'], old=True, neg=", dog, corgi, cap, readable numbers on banknotes")
+P['b22p7b']['thinking_mode'] = 'fast'
 if __name__ == '__main__':
     print(json.dumps(P[sys.argv[1]], ensure_ascii=False))

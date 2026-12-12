@@ -18,3 +18,4 @@ p7 5598621d-07a4-4494-a624-2a5590f62257
 p3 85ee0cae-844a-4234-ae19-cb5effa212f9 (ideogram-4.6-precise masked edit of 7f02d365: corgi removed)
 p4 7a9c7cd7-5737-4905-90cf-fd9f928ad8c9 (ideogram-4.6-precise masked edit of b487cec3: Ana and Dona Graça added on the far seats)
 p4b 64d25f24-9762-4224-b10a-2c09c9468ece (krea-3 from prompt, old p4 as place/style reference: Tiago blows Rita a kiss)
+p7b ef3763b2-ff2f-4fb6-91a6-49a66999d620 (krea-3 from prompt, Dec 11: Bruno counts the money; takes over at «O Bruno conta»)

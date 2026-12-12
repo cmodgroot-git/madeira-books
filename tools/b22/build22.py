@@ -61,7 +61,7 @@ def gaze(gid,key,eye,targets,day=False):
     cls='gaze gz-day' if day else 'gaze'
     return "${o('"+key+"',`<g class=\""+cls+"\">"+"".join(parts)+"</g>`)}"
 # pages with a second picture that takes over partway through the text (tools/reader/scenes.py does the reader side)
-SCENE2={3:dict(img='b22p4b', start='Corre para as bancadas')}
+SCENE2={3:dict(img='b22p4b', start='Corre para as bancadas'), 6:dict(img='b22p7b', start='O Bruno conta')}
 def scene_at(i):
     P=json.load(open(f'{HERE}/pages22.json',encoding='utf8')); plain=re.sub(r'\[([^|\]]+)\|[^\]]+\]',r'\1',P[i])
     return plain.index(SCENE2[i]['start'])
