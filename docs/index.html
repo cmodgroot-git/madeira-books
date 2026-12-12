@@ -2271,7 +2271,7 @@ function fitReader(scroll){
   book.classList.toggle('short',!spread&&vh<820);
   if(spread)pic.style.removeProperty('--picw');else book.style.removeProperty('--picw');
   let top=0,w;
-  const picTop=pic.getBoundingClientRect().top+scrollY;
+  let picTop=pic.getBoundingClientRect().top+scrollY;/*fit as if titled*/{const t=$('title'),hd=t&&t.closest('header');if(t&&t.hidden&&hd){const h0=hd.offsetHeight;t.hidden=false;const h1=hd.offsetHeight;t.hidden=true;picTop+=Math.max(0,h1-h0)}}
   if(spread){
     const maxW=book.clientWidth-358;
     let h=vh-picTop-14;
