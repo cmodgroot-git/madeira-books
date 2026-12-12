@@ -1972,5 +1972,107 @@
 "1:cachecol"
 ]
 ]
+],
+"vida": [
+[
+0,
+"O que custa 0,80 €?",
+[
+"0:bica",
+"0:galao",
+"0:pastel",
+"0:sumo"
+]
+],
+[
+0,
+"Em que dia está o café fechado?",
+[
+"0:domingo",
+"0:segunda",
+"0:sabado",
+"3:quinta"
+]
+],
+[
+1,
+"Quando há autocarros de meia em meia hora?",
+[
+"1:diasuteis",
+"1:domingo",
+"1:feriado",
+"0:fechado"
+]
+],
+[
+2,
+"Quem vai mostrar o apartamento?",
+[
+"2:senhorio",
+"2:marta",
+"3:moradores",
+"5:turistas"
+]
+],
+[
+2,
+"O que tem a Rita de levar?",
+[
+"2:cartaocidadao",
+"1:bilhete",
+"4:talao",
+"0:multibanco"
+]
+],
+[
+3,
+"Porque vai a água estar cortada?",
+[
+"3:obras",
+"5:vento",
+"0:fechado",
+"3:desculpa"
+]
+],
+[
+3,
+"Em que dia não há água de manhã?",
+[
+"3:quinta",
+"0:segunda",
+"0:sabado",
+"0:domingo"
+]
+],
+[
+4,
+"Quanto custou tudo, no supermercado?",
+[
+"4:total",
+"4:iva",
+"4:gelo",
+"4:coral"
+]
+],
+[
+5,
+"Porque esteve o teleférico fechado?",
+[
+"5:vento",
+"3:obras",
+"1:feriado",
+"0:domingo"
+]
+],
+[
+5,
+"Quem foi de autocarro ou de táxi?",
+[
+"5:turistas",
+"3:moradores",
+"2:senhorio",
+"2:marta"
+]
+]
 ]
 }

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-PT"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#222}
+.s{width:1600px;height:898px;position:relative;overflow:hidden;font-family:"DejaVu Sans","Liberation Sans",sans-serif;color:#1B1512}
+[data-k]{border-radius:6px}
+/* 1 · café menu board on a tiled wall */
+.s1{background:repeating-linear-gradient(0deg,#e9e1d2 0 98px,#d8cfbf 98px 100px),repeating-linear-gradient(90deg,transparent 0 98px,#d8cfbf 98px 100px);background-blend-mode:multiply}
+.s1 .tiles{position:absolute;inset:0;background:
+  radial-gradient(circle at 50px 50px,#2d5f8f 0 9px,transparent 10px),radial-gradient(circle at 50px 50px,transparent 0 22px,#2d5f8f 23px 26px,transparent 27px);background-size:100px 100px;opacity:.55}
+.board{position:absolute;left:330px;top:46px;width:940px;height:806px;background:#25302a;border:22px solid #8a5a33;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.35);color:#f3efe4;font-family:"DejaVu Serif","Liberation Serif",serif;padding:34px 56px}
+.board h1{font-size:62px;text-align:center;letter-spacing:2px;font-weight:700}
+.board .sub{text-align:center;font-size:30px;opacity:.85;margin:4px 0 22px;font-style:italic}
+.board .it{display:flex;justify-content:space-between;font-size:38px;line-height:1.55;border-bottom:2px dotted rgba(243,239,228,.35)}
+.board .ft{margin-top:22px;font-size:30px;line-height:1.45;text-align:center;font-style:italic}
+.cup{position:absolute;left:1330px;top:640px;width:150px;height:120px;background:#f6f1e8;border-radius:0 0 60px 60px;box-shadow:0 10px 20px rgba(0,0,0,.25)}
+/* 2 · bus stop timetable */
+.s2{background:linear-gradient(#bfd8e8,#e8f1f4 55%,#9aa39a 55%,#8b938a)}
+.pole{position:absolute;left:1380px;top:0;width:34px;height:898px;background:#6b7178}
+.sign{position:absolute;left:1270px;top:40px;width:260px;height:130px;background:#f2c200;border-radius:12px;display:flex;align-items:center;justify-content:center;font:700 44px "DejaVu Sans";color:#1B1512}
+.tt{position:absolute;left:150px;top:60px;width:1060px;height:790px;background:#fff;border:14px solid #173F5F;border-radius:14px;padding:30px 44px;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.tt .hd{display:flex;align-items:center;gap:24px;border-bottom:4px solid #173F5F;padding-bottom:14px}
+.tt .no{background:#c8102e;color:#fff;font:700 56px "DejaVu Sans";padding:4px 22px;border-radius:10px}
+.tt .rt{font:700 44px "DejaVu Sans"}
+.tt h2{font-size:40px;margin:26px 0 8px;color:#173F5F}
+.tt .tm{font:36px "DejaVu Sans Mono","Liberation Mono",monospace;line-height:1.5}
+.tt .ft{margin-top:34px;font-size:32px;background:#f3efe4;padding:12px 18px;border-radius:10px}
+/* 3 · phone chat */
+.s3{background:radial-gradient(ellipse at 30% 40%,#e7dcc8,#b9a88a)}
+.hand{position:absolute;left:760px;top:600px;width:420px;height:420px;background:#d9a77f;border-radius:50% 50% 40% 40%;transform:rotate(-8deg)}
+.phone{position:absolute;left:520px;top:20px;width:560px;height:860px;background:#111;border-radius:60px;padding:22px;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.scr{width:100%;height:100%;background:#ece5dd;border-radius:42px;overflow:hidden;position:relative}
+.top{background:#075e54;color:#fff;padding:52px 26px 18px;display:flex;align-items:center;gap:16px;font:600 32px "DejaVu Sans"}
+.av{width:56px;height:56px;border-radius:50%;background:#c9a27e;display:flex;align-items:center;justify-content:center;font:700 28px "DejaVu Sans"}
+.b{max-width:86%;margin:22px 18px 0;padding:16px 20px;border-radius:16px;font-size:32px;line-height:1.35;box-shadow:0 1px 1px rgba(0,0,0,.15)}
+.in{background:#fff;border-top-left-radius:4px}
+.out{background:#dcf8c6;margin-left:auto;border-top-right-radius:4px}
+.b small{display:block;text-align:right;font-size:18px;opacity:.55;margin-top:4px}
+/* 4 · notice on a door */
+.s4{background:repeating-linear-gradient(90deg,#7b4f2c 0 120px,#6f4626 120px 124px)}
+.glass{position:absolute;left:250px;top:40px;width:1100px;height:820px;background:linear-gradient(135deg,#a9c4cf,#d7e6ea);border:24px solid #5a3a20}
+.paper{position:absolute;left:420px;top:120px;width:760px;height:620px;background:#fffdf6;box-shadow:0 10px 24px rgba(0,0,0,.25);padding:46px 54px;transform:rotate(-1.2deg)}
+.paper h1{font:700 52px "DejaVu Sans";text-align:center;letter-spacing:3px;margin-bottom:26px}
+.paper p{font-size:37px;line-height:1.5;margin-bottom:18px}
+.paper .sig{text-align:right;font-style:italic}
+.tape{position:absolute;width:150px;height:46px;background:rgba(240,230,190,.85)}
+/* 5 · receipt on a table */
+.s5{background:repeating-linear-gradient(8deg,#a8794f 0 46px,#9c6f47 46px 92px)}
+.rc{position:absolute;left:520px;top:-10px;width:560px;height:920px;background:#fbfaf6;box-shadow:0 10px 30px rgba(0,0,0,.3);padding:50px 44px;font:28px "DejaVu Sans Mono","Liberation Mono",monospace;transform:rotate(2deg)}
+.rc .c{text-align:center}
+.rc .r{display:flex;justify-content:space-between;line-height:1.55}
+.rc hr{border:0;border-top:3px dashed #999;margin:16px 0}
+.rc .big{font-size:36px;font-weight:700}
+/* 6 · news on a phone, on the sofa */
+.s6{background:linear-gradient(160deg,#5b7f95,#30495a)}
+.tab{position:absolute;left:300px;top:40px;width:1000px;height:820px;background:#111;border-radius:40px;padding:24px}
+.ns{width:100%;height:100%;background:#fff;border-radius:22px;overflow:hidden}
+.nb{background:#c8102e;color:#fff;font:700 34px "DejaVu Sans";padding:18px 30px;letter-spacing:1px}
+.ph{height:250px;background:linear-gradient(#9fc3dc,#dfeaf0 70%,#7c9a6d 70%);position:relative}
+.ph .cab{position:absolute;left:420px;top:60px;width:110px;height:80px;background:#c8102e;border-radius:12px}
+.ph .wire{position:absolute;left:0;top:50px;width:100%;height:4px;background:#333;transform:rotate(-6deg)}
+.nt{padding:22px 34px}
+.nt h1{font:700 48px "DejaVu Serif","Liberation Serif",serif;line-height:1.2;margin-bottom:14px}
+.nt p{font-size:33px;line-height:1.5}
+</style></head><body>
+
+<div class="s s1" id="p1"><div class="tiles"></div>
+ <div class="board">
+  <h1><span data-k="cafelocal">CAFÉ</span> DO MERCADO</h1>
+  <div class="sub"><span data-k="ementa">Ementa</span></div>
+  <div class="it"><span data-k="galao">Galão</span><span>1,20 €</span></div>
+  <div class="it"><span data-k="bica">Bica</span><span>0,80 €</span></div>
+  <div class="it"><span data-k="pastel">Pastel de nata</span><span>1,30 €</span></div>
+  <div class="it"><span><span data-k="bolodocaco">Bolo do caco</span> c/ <span data-k="alho">manteiga de alho</span></span><span>2,50 €</span></div>
+  <div class="it"><span><span data-k="sandes">Sandes</span> mista</span><span>3,00 €</span></div>
+  <div class="it"><span><span data-k="sumo">Sumo</span> de <span data-k="maracuja">maracujá</span></span><span>2,20 €</span></div>
+  <div class="ft"><span data-k="segunda">Segunda</span> a <span data-k="sabado">sábado</span> · 8h–19h<br><span data-k="domingo">Domingo</span>: <span data-k="fechado">fechado</span><br><span data-k="multibanco">Multibanco</span> a partir de 5 €</div>
+ </div>
+</div>
+
+<div class="s s2" id="p2"><div class="pole"></div><div class="sign"><span data-k="paragem">PARAGEM</span></div>
+ <div class="tt">
+  <div class="hd"><span class="no"><span data-k="autocarro">21</span></span><span class="rt">Funchal → Monte</span></div>
+  <div style="font-size:28px;margin-top:8px;opacity:.7"><span data-k="horario">Horário</span> · válido desde 1 de outubro</div>
+  <h2><span data-k="diasuteis">Dias úteis</span></h2>
+  <div class="tm">07:30 · 08:15 · 09:00 · 09:30 · 10:00 · 10:30 · 11:00 …<br><span data-k="meiahora">de 30 em 30 min</span> até às 19:00</div>
+  <h2><span data-k="domingo">Domingos</span> e <span data-k="feriado">feriados</span></h2>
+  <div class="tm">09:00 · 11:00 · 14:00 · 17:00</div>
+  <div class="ft"><span data-k="bilhete">Bilhete</span> a bordo: 2,00 € · Cartão Giro: 1,35 €<br>Aos feriados, ver o horário de domingo.</div>
+ </div>
+</div>
+
+<div class="s s3" id="p3"><div class="hand"></div>
+ <div class="phone" data-k="telemovel"><div class="scr">
+  <div class="top"><span class="av">M</span><span data-k="marta">Marta</span> </div>
+  <div class="b in"><span data-k="mensagem">Olá, Rita! O <span data-k="senhorio">senhorio</span> pode mostrar o apartamento amanhã às 18h. <span data-k="dajeito">Dá jeito?</span></span><small>17:42</small></div>
+  <div class="b out">Dá! Levo a Ana 😊<small>17:44 ✓✓</small></div>
+  <div class="b in">Perfeito. Traz o <span data-k="cartaocidadao">cartão de cidadão</span>, por favor. Se te <span data-k="atrasar">atrasares</span>, manda mensagem!<small>17:45</small></div>
+ </div></div>
+</div>
+
+<div class="s s4" id="p4"><div class="glass"></div>
+ <div class="paper"><div class="tape" style="left:-40px;top:-14px;transform:rotate(-30deg)"></div><div class="tape" style="right:-40px;top:-14px;transform:rotate(28deg)"></div>
+  <h1><span data-k="aviso">AVISO</span></h1>
+  <p>Aos <span data-k="moradores">moradores</span>:</p>
+  <p>Na <span data-k="quinta">quinta-feira</span>, a <span data-k="agua">água</span> vai estar <span data-k="cortada">cortada</span> das 9h às 13h por causa de <span data-k="obras">obras</span>.</p>
+  <p>Pedimos <span data-k="desculpa">desculpa</span> pelo incómodo.</p>
+  <p class="sig">A Administração</p>
+ </div>
+</div>
+
+<div class="s s5" id="p5">
+ <div class="rc">
+  <div class="c big">SUPERMERCADO</div><div class="c">Funchal · Zona Velha</div><div class="c"><span data-k="talao">TALÃO</span> Nº 0412</div><hr>
+  <div class="r"><span><span data-k="coral">CORAL</span> 6x33cl</span><span>5,94</span></div>
+  <div class="r"><span><span data-k="brisa">BRISA</span> MARACUJÁ 2x</span><span>1,98</span></div>
+  <div class="r"><span><span data-k="queijo">QUEIJO</span> FLAMENGO</span><span>3,49</span></div>
+  <div class="r"><span><span data-k="tremocos">TREMOÇOS</span></span><span>1,29</span></div>
+  <div class="r"><span><span data-k="gelo">GELO</span> 2KG</span><span>1,50</span></div><hr>
+  <div class="r big"><span data-k="total">TOTAL</span><span>14,20 €</span></div>
+  <div class="r"><span><span data-k="iva">IVA</span> incluído</span><span></span></div><hr>
+  <div class="c">Pago com telemóvel</div><div class="c" style="margin-top:14px"><span data-k="preferencia">Obrigado pela preferência!</span></div>
+ </div>
+</div>
+
+<div class="s s6" id="p6">
+ <div class="tab"><div class="ns">
+  <div class="nb">NOTÍCIAS DA MADEIRA</div>
+  <div class="ph"><div class="wire"></div><div class="cab"></div></div>
+  <div class="nt">
+   <h1><span data-k="teleferico">Teleférico</span> do Monte <span data-k="fechado">fechado</span> por causa do <span data-k="vento">vento</span></h1>
+   <p>O teleférico esteve fechado esta manhã por causa do vento forte. <span data-k="segundo">Segundo</span> a <span data-k="empresa">empresa</span>, volta a <span data-k="funcionar">funcionar</span> amanhã às 9h. Muitos <span data-k="turistas">turistas</span> foram de autocarro ou de <span data-k="taxis">táxi</span>.</p>
+   <p style="font-size:22px;opacity:.6;margin-top:10px"><span data-k="noticia">Notícia</span> · há 2 horas</p>
+  </div>
+ </div></div>
+</div>
+</body></html>

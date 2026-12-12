@@ -144,3 +144,6 @@ Follow `madeira-book-illustrations` (and `madeira-vehicle-interior` for any page
 
 ## Step 6 — hand over (checkpoint 3)
 Run `split.py` and publish `dist/index.html` to the same artifact (Project facts, "Publishing": the plan's new per-book files, the new page JPEGs, plates, animation sheets, and the rebuilt `audio/words.mp3` and `audio/titles.mp3` in `files`, retired hashes as `null`). Then tell the user in a few lines: the book's story, what's new in the language (the rung), how many new words, any flagged actions, which words have action cues, and what moves on which pages. They flag anything that feels off; fix only that, then re-run `split.py` and publish only what changed.
+
+## «Na Vida Real» shelf (Dec 2026)
+Real-life documents (menu, timetable, chat, notice, receipt, news) as a separate shelf, books numbered V1, V2… (`real:N` in STORIES). Pictures are drawn in HTML (`tools/vida/docs.html`, each tagged word a `<span data-k>`), rendered by `tools/vida/render.py` (masters + word boxes), and built into docs by `tools/vida/build.py` (images, rectangle regions, photos js, cover, thumbnail strip, pages, glosses in `gloss.json`, shelf section). No Krea cost; narration and word sounds fall back to the device voice until recorded. Add story questions for each page in `tools/storyq/questions.json`.
