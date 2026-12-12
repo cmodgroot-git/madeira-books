@@ -30,7 +30,9 @@ if MARK not in html:
     o1 = '.crop svg.cropsvg.scB image.ph2{opacity:1}'; assert html.count(o1) == 1
     html = html.replace(o1, o1 + '\n.crop svg.cropsvg.scB image.ph1{opacity:0}')
     o2 = "  if(!lit)return'';\n  const f=document.getElementById('hlLine')"; assert html.count(o2) == 1
-    html = html.replace(o2, "  if(!lit)return'';if(/class=\"ph1\"/.test(svg))inB=true;\n  const f=document.getElementById('hlLine')")
+    html = html.replace(o2, "  if(!lit)return'';if(/class=\"ph1\"/.test(svg)&&!inA1)inB=true;\n  const f=document.getElementById('hlLine')")
+    o3 = "let lit=0,inB=false;"; assert html.count(o3) == 1; html = html.replace(o3, "let lit=0,inB=false,inA1=false;")
+    o4 = "if(/ph2$/.test(h))inB=true;"; assert html.count(o4) == 1; html = html.replace(o4, o4 + "if(/ph1$/.test(h))inA1=true;")
 
 # character index of <start text> in the page's plain text (tags [word|key] -> word)
 STORY = re.search(r"\{id:'%s',[^\n]*?pages:(pages\w+)" % re.escape(sid), html).group(1)
@@ -48,13 +50,26 @@ dots = (f'<g class="scn" data-at="{at}"><circle class="d1" cx="227.4" cy="252.5"
         f'<circle class="d2" cx="238.4" cy="252.5" r="3.2"/></g>')
 end = P.rindex('`}')
 di = P.index('<rect class="dimmer"'); dj = P.index('/>', di) + 2
+def cut_regions(ph, tag):
+    import hlmask
+    sx, sy = 465.8 / 1600, 260 / 898; defs, g = [], []
+    for j, (keys, mk) in enumerate(pickle.load(open(pkl, 'rb'))):
+        b64, (x0, y0, x1, y1), (bx0, by0, bx1, by1) = hlmask.mask_png(mk)
+        X, Y, Wd, Ht = x0 * sx, y0 * sy, (x1 - x0) * sx, (y1 - y0) * sy; mid = f'{p}m{tag}{j}'
+        defs.append(f'<mask id="{mid}" maskUnits="userSpaceOnUse" x="{X:.1f}" y="{Y:.1f}" width="{Wd:.1f}" height="{Ht:.1f}"><image href="data:image/png;base64,{b64}" x="{X:.1f}" y="{Y:.1f}" width="{Wd:.1f}" height="{Ht:.1f}" preserveAspectRatio="none"/></mask>')
+        g.append("${o('" + keys + "',`<use href=\"#" + ph + "\" mask=\"url(#" + mid + f")\"/><rect class=\"bb\" x=\"{bx0*sx:.1f}\" y=\"{by0*sy:.1f}\" width=\"{(bx1-bx0)*sx:.1f}\" height=\"{(by1-by0)*sy:.1f}\" fill=\"none\"/>`)}}")
+    return defs, g
 if mode == 'before':
+    g1 = []
+    if pkl:
+        defs, g1 = cut_regions(f'{p}ph1', 'a'); P = P.replace('</defs>', ''.join(defs) + '</defs>', 1)
+        di = P.index('<rect class="dimmer"'); dj = P.index('/>', di) + 2; end = P.rindex('`}')
     # overlay after the base picture (nested <svg id=ph> or <image id=ph>)
     m = re.search(r'<svg id="%sph"[^>]*>.*?</svg>|<image id="%sph"[^>]*/>' % (p, p), P, re.S)
-    ov = f'<image class="ph1" href="img/{name}.jpg" x="0" y="0" width="465.8" height="260" preserveAspectRatio="none"/>'
+    ov = f'<image class="ph1" id="{p}ph1" href="img/{name}.jpg" x="0" y="0" width="465.8" height="260" preserveAspectRatio="none"/>'
     life_a, life_b = m.end(), di
     P = (P[:m.end()] + ov + '<g class="sc2">' + P[life_a:life_b] + '</g>' + P[di:dj]
-         + '<g class="sc1"></g><g class="sc2">' + P[dj:end] + '</g>' + dots + P[end:])
+         + '<g class="sc1">' + ''.join(g1) + '</g><g class="sc2">' + P[dj:end] + '</g>' + dots + P[end:])
 else:
     g2 = []
     if pkl:
