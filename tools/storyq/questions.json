@@ -1,0 +1,1976 @@
+{
+"manha": [
+[
+0,
+"Onde está a Rita de manhã?",
+[
+"0:cama",
+"4:rua",
+"5:mercado",
+"7:autocarro"
+]
+],
+[
+1,
+"O que vê a Rita no mar, da janela?",
+[
+"1:navio",
+"0:cama",
+"3:pao",
+"4:gato"
+]
+],
+[
+2,
+"O que bebe a Rita na cozinha?",
+[
+"2:cafe",
+"3:manteiga",
+"5:laranja",
+"4:muro"
+]
+],
+[
+3,
+"O que põe a Rita no pão?",
+[
+"3:manteiga",
+"5:maracuja",
+"2:cafe",
+"6:euros"
+]
+],
+[
+4,
+"Quem dorme ao sol, em cima do muro?",
+[
+"4:gato",
+"6:senhor",
+"7:autocarro",
+"1:navio"
+]
+],
+[
+5,
+"Onde há fruta de todas as cores?",
+[
+"5:mercado",
+"2:cozinha",
+"4:rua",
+"7:autocarro"
+]
+],
+[
+6,
+"Quem vende as bananas à Rita?",
+[
+"6:senhor",
+"4:gato",
+"1:navio",
+"2:cozinha"
+]
+],
+[
+7,
+"Em que sobe a Rita a rua, devagar?",
+[
+"7:autocarro",
+"1:navio",
+"5:mercado",
+"0:cama"
+]
+],
+[
+8,
+"Para onde olha a Rita à noite?",
+[
+"8:lua",
+"0:sol",
+"4:muro",
+"2:cafe"
+]
+]
+],
+"sabado": [
+[
+0,
+"O que vê a Rita da janela?",
+[
+"0:praia",
+"2:porta",
+"7:casa",
+"1:mochila"
+]
+],
+[
+1,
+"O que põe a Rita na mochila?",
+[
+"1:toalha",
+"0:janela",
+"5:gelado",
+"2:cao"
+]
+],
+[
+2,
+"Quem é a vizinha da Rita?",
+[
+"2:ana",
+"4:gato",
+"2:cao",
+"0:janela"
+]
+],
+[
+2,
+"Que animal tem a Ana?",
+[
+"2:cao",
+"4:gato",
+"5:gelado",
+"1:chapeu"
+]
+],
+[
+3,
+"O que há na praia, além da areia?",
+[
+"3:escada",
+"2:porta",
+"0:janela",
+"7:casa"
+]
+],
+[
+4,
+"Quem passa pela areia, sem pressa?",
+[
+"4:gato",
+"2:cao",
+"2:ana",
+"1:mochila"
+]
+],
+[
+5,
+"O que compra a Ana no quiosque?",
+[
+"5:gelado",
+"1:livro",
+"1:agua",
+"1:oculos"
+]
+],
+[
+6,
+"Onde dorme o cão à tarde?",
+[
+"6:sombra",
+"6:sol",
+"3:mar",
+"7:casa"
+]
+]
+],
+"domingo": [
+[
+0,
+"O que calça a Rita?",
+[
+"0:botas",
+"0:casaco",
+"0:mochila",
+"4:lanterna"
+]
+],
+[
+1,
+"Onde esperam a Ana e o cão?",
+[
+"1:carro",
+"4:tunel",
+"7:miradouro",
+"6:pedra"
+]
+],
+[
+2,
+"Ao lado de que caminham, com água fria e limpa?",
+[
+"2:levada",
+"1:estrada",
+"4:tunel",
+"7:vale"
+]
+],
+[
+3,
+"O que há entre as árvores?",
+[
+"3:nevoeiro",
+"5:cascata",
+"4:lanterna",
+"6:sandes"
+]
+],
+[
+4,
+"O que acende a Ana no túnel escuro?",
+[
+"4:lanterna",
+"0:casaco",
+"6:sandes",
+"1:carro"
+]
+],
+[
+4,
+"Quem entra primeiro no túnel?",
+[
+"4:cao",
+"4:ana",
+"0:rita",
+"1:carro"
+]
+],
+[
+5,
+"De onde cai a água?",
+[
+"5:rochas",
+"5:lago",
+"3:arvores",
+"4:tunel"
+]
+],
+[
+6,
+"O que dá a Ana ao cão?",
+[
+"6:pao",
+"4:lanterna",
+"0:botas",
+"0:casaco"
+]
+],
+[
+7,
+"O que veem lá em baixo, do miradouro?",
+[
+"7:vale",
+"4:tunel",
+"1:carro",
+"6:pedra"
+]
+]
+],
+"jantar": [
+[
+0,
+"Como vão a Rita e a Ana para o norte da ilha?",
+[
+"0:carro",
+"1:piscinas",
+"2:restaurante",
+"7:vela"
+]
+],
+[
+1,
+"O que há nas rochas pretas de Porto Moniz?",
+[
+"1:piscinas",
+"4:vinho",
+"3:ementa",
+"7:vela"
+]
+],
+[
+2,
+"Onde se sentam a Rita e a Ana?",
+[
+"2:mesa",
+"1:rochas",
+"0:carro",
+"1:ondas"
+]
+],
+[
+3,
+"Quem traz a ementa?",
+[
+"3:empregado",
+"0:ana",
+"0:rita",
+"7:vela"
+]
+],
+[
+3,
+"O que há no cesto?",
+[
+"3:bolodocaco",
+"4:peixe",
+"6:pudim",
+"4:vinho"
+]
+],
+[
+4,
+"O que pede a Ana para jantar?",
+[
+"4:espetada",
+"4:peixe",
+"6:pudim",
+"3:bolodocaco"
+]
+],
+[
+5,
+"O que desce no mar, enquanto comem?",
+[
+"5:sol",
+"7:estrelas",
+"7:vela",
+"3:cesto"
+]
+],
+[
+6,
+"O que dividem para a sobremesa?",
+[
+"6:pudim",
+"3:bolodocaco",
+"4:espetada",
+"4:peixe"
+]
+],
+[
+7,
+"O que há na mesa, à noite?",
+[
+"7:vela",
+"7:estrelas",
+"1:ondas",
+"0:carro"
+]
+],
+[
+7,
+"O que pede a Rita no fim do jantar?",
+[
+"7:conta",
+"6:cafe",
+"6:pudim",
+"4:peixe"
+]
+]
+],
+"passeio": [
+[
+0,
+"Como está o céu quando a Rita abre a janela?",
+[
+"0:nuvens",
+"5:arcoiris",
+"5:sol",
+"6:telhados"
+]
+],
+[
+1,
+"O que pega a Rita porque começa a chover?",
+[
+"1:guardachuva",
+"4:galao",
+"7:chapeu",
+"3:aviso"
+]
+],
+[
+2,
+"Onde se encontram a Rita e a Ana?",
+[
+"2:paragem",
+"4:cafelocal",
+"3:estacao",
+"6:porto"
+]
+],
+[
+2,
+"O que há na rua, com a chuva?",
+[
+"2:pocas",
+"5:arcoiris",
+"6:jardins",
+"4:pastel"
+]
+],
+[
+3,
+"O que há na porta da estação?",
+[
+"3:aviso",
+"1:guardachuva",
+"4:montra",
+"7:carrodecesto"
+]
+],
+[
+4,
+"O que comem no café, enquanto bebem?",
+[
+"4:pastel",
+"4:cha",
+"1:telemovel",
+"2:cao"
+]
+],
+[
+5,
+"O que aparece sobre o mar, depois da chuva?",
+[
+"5:arcoiris",
+"0:nuvens",
+"2:pocas",
+"3:aviso"
+]
+],
+[
+5,
+"Quem tira o aviso?",
+[
+"5:funcionario",
+"7:homens",
+"3:ana",
+"2:cao"
+]
+],
+[
+6,
+"Com que tira a Ana uma fotografia?",
+[
+"6:telemovel",
+"1:guardachuva",
+"4:galao",
+"7:chapeu"
+]
+],
+[
+7,
+"Em que descem a rua, no Monte?",
+[
+"7:carrodecesto",
+"6:teleferico",
+"2:paragem",
+"4:cafelocal"
+]
+]
+],
+"pico": [
+[
+0,
+"O que toca às quatro da manhã?",
+[
+"0:despertador",
+"1:volante",
+"4:radar",
+"6:binoculos"
+]
+],
+[
+0,
+"O que põe a Rita na mochila, além do gorro?",
+[
+"0:luvas",
+"7:gelado",
+"6:termo",
+"3:carro"
+]
+],
+[
+1,
+"Quem conduz o carro?",
+[
+"1:ana",
+"2:rita",
+"1:cao",
+"5:pessoas"
+]
+],
+[
+1,
+"Onde dorme o cão?",
+[
+"1:banco",
+"6:trilho",
+"4:radar",
+"7:esplanada"
+]
+],
+[
+2,
+"Que tempo faz do outro lado do túnel?",
+[
+"2:nevoeiro",
+"5:sol",
+"7:guardasol",
+"0:estrelas"
+]
+],
+[
+3,
+"O que parece um mar branco, lá em baixo?",
+[
+"3:nuvens",
+"7:praia",
+"2:viaduto",
+"1:luzes"
+]
+],
+[
+4,
+"O que mostra que está muito frio no Pico do Arieiro?",
+[
+"4:termometro",
+"4:radar",
+"6:corrimao",
+"1:tunel"
+]
+],
+[
+5,
+"Onde nasce o sol?",
+[
+"5:horizonte",
+"1:tunel",
+"6:miradouro",
+"2:viaduto"
+]
+],
+[
+6,
+"O que beberam no miradouro?",
+[
+"6:cha",
+"7:gelado",
+"2:chuva",
+"4:cachecol"
+]
+],
+[
+6,
+"O que trouxe a Ana?",
+[
+"6:binoculos",
+"6:termo",
+"0:despertador",
+"4:gorro"
+]
+],
+[
+7,
+"O que comeu a Rita à tarde, em Funchal?",
+[
+"7:gelado",
+"6:cha",
+"0:luvas",
+"4:cachecol"
+]
+]
+],
+"seixal": [
+[
+0,
+"Onde está a Ana no sábado de manhã?",
+[
+"0:sofa",
+"2:praia",
+"6:bar",
+"7:carro"
+]
+],
+[
+0,
+"O que envia a Ana à Rita?",
+[
+"0:fotografia",
+"0:chavena",
+"6:poncha",
+"3:fatosurf"
+]
+],
+[
+1,
+"Quem diz que o João está de folga?",
+[
+"1:senhor",
+"2:joao",
+"0:rita",
+"4:cao"
+]
+],
+[
+2,
+"O que há na praia do Seixal, além das montanhas?",
+[
+"2:cascata",
+"1:restaurante",
+"0:sofa",
+"6:balcao"
+]
+],
+[
+2,
+"Quem acena do mar?",
+[
+"2:joao",
+"1:senhor",
+"4:cao",
+"0:ana"
+]
+],
+[
+3,
+"O que veste o João?",
+[
+"3:fatosurf",
+"0:chavena",
+"6:limao",
+"4:gaivotas"
+]
+],
+[
+4,
+"Para quem ladra o cão?",
+[
+"4:gaivotas",
+"2:surfistas",
+"1:senhor",
+"5:espuma"
+]
+],
+[
+5,
+"Onde cai a Ana, na primeira onda?",
+[
+"5:espuma",
+"4:areia",
+"0:sofa",
+"6:balcao"
+]
+],
+[
+6,
+"O que beberam no bar?",
+[
+"6:poncha",
+"0:chavena",
+"3:agua",
+"5:mar"
+]
+],
+[
+7,
+"De que cor está o céu ao pôr do sol?",
+[
+"7:roxo",
+"2:verdes",
+"5:espuma",
+"3:fatosurf"
+]
+]
+],
+"casa": [
+[
+0,
+"O que chegou hoje à Rita?",
+[
+"0:carta",
+"1:chaves",
+"7:portatil",
+"4:salada"
+]
+],
+[
+1,
+"O que tem a Marta na mão?",
+[
+"1:chaves",
+"0:carta",
+"4:telemovel",
+"5:vasos"
+]
+],
+[
+2,
+"O que vê a Rita da janela do primeiro apartamento?",
+[
+"2:parede",
+"6:mar",
+"5:flores",
+"4:barcos"
+]
+],
+[
+3,
+"Porque tapa a Rita os ouvidos?",
+[
+"3:transito",
+"3:cozinha",
+"3:elevador",
+"5:azulejos"
+]
+],
+[
+4,
+"O que come a Rita ao almoço?",
+[
+"4:salada",
+"1:chaves",
+"0:carta",
+"7:caixas"
+]
+],
+[
+5,
+"O que há à entrada da terceira casa?",
+[
+"5:azulejos",
+"3:elevador",
+"2:parede",
+"4:marina"
+]
+],
+[
+6,
+"O que sobe para o Monte?",
+[
+"6:teleferico",
+"4:barcos",
+"3:taxis",
+"7:portatil"
+]
+],
+[
+7,
+"Onde está o cão, à noite?",
+[
+"7:sofa",
+"7:caixas",
+"3:varanda",
+"4:esplanada"
+]
+]
+],
+"garajau": [
+[
+0,
+"Quem abre os braços sobre o mar?",
+[
+"0:estatua",
+"0:marta",
+"1:joao",
+"3:mero"
+]
+],
+[
+0,
+"Em que descem as três até à praia?",
+[
+"0:cabine",
+"6:termo",
+"1:garrafas",
+"3:bolhas"
+]
+],
+[
+1,
+"O que há na praia, em vez de areia?",
+[
+"1:seixos",
+"6:toalha",
+"3:bolhas",
+"4:rochas"
+]
+],
+[
+2,
+"Que sinal quer dizer «subir»?",
+[
+"2:polegar",
+"2:dedos",
+"1:mascaras",
+"5:fenda"
+]
+],
+[
+3,
+"Quem olha para a Rita, nada impressionado?",
+[
+"3:mero",
+"4:tartaruga",
+"5:polvo",
+"1:joao"
+]
+],
+[
+4,
+"Para que aponta o João?",
+[
+"4:tartaruga",
+"3:mero",
+"5:polvo",
+"1:barbatanas"
+]
+],
+[
+5,
+"O que descobre a Rita numa fenda da rocha?",
+[
+"5:polvo",
+"4:tartaruga",
+"3:peixe",
+"1:seixos"
+]
+],
+[
+6,
+"O que secam ao sol?",
+[
+"6:chinelos",
+"1:mascaras",
+"6:termo",
+"0:cabine"
+]
+],
+[
+7,
+"O que vibra na estação?",
+[
+"7:telemovel",
+"6:termo",
+"1:garrafas",
+"2:fatomergulho"
+]
+]
+],
+"novacasa": [
+[
+0,
+"O que para à porta do prédio velho?",
+[
+"0:carrinha",
+"1:colchao",
+"3:estante",
+"6:pizza"
+]
+],
+[
+1,
+"O que carregam o João e o Tiago pela escada?",
+[
+"1:colchao",
+"1:espelho",
+"1:planta",
+"5:sofa"
+]
+],
+[
+1,
+"O que se parte?",
+[
+"1:espelho",
+"4:quadro",
+"7:copo",
+"3:estante"
+]
+],
+[
+2,
+"Quem oferece água fresca?",
+[
+"2:vizinha",
+"0:tiago",
+"3:chao",
+"6:fatia"
+]
+],
+[
+3,
+"Com que monta o Tiago a estante?",
+[
+"3:chavefendas",
+"1:planta",
+"6:pizza",
+"7:poncha"
+]
+],
+[
+4,
+"O que pendura a Rita na parede?",
+[
+"4:quadro",
+"1:espelho",
+"5:cortinas",
+"3:estante"
+]
+],
+[
+5,
+"O que dança ao vento?",
+[
+"5:cortinas",
+"5:tapete",
+"5:sofa",
+"5:livros"
+]
+],
+[
+6,
+"O que comem ao jantar?",
+[
+"6:pizza",
+"7:poncha",
+"2:agua",
+"3:parafusos"
+]
+],
+[
+7,
+"Com que brindam à casa nova?",
+[
+"7:poncha",
+"2:agua",
+"6:pizza",
+"7:luzes"
+]
+]
+],
+"corridas": [
+[
+0,
+"O que se ergue por cima da pista?",
+[
+"0:penhadaguia",
+"3:bancada",
+"2:kart",
+"6:podio"
+]
+],
+[
+1,
+"Que cor de capacete escolhe a Rita?",
+[
+"1:capacete",
+"1:luvas",
+"1:fatocorrida",
+"2:bandeira"
+]
+],
+[
+2,
+"O que quer dizer «fim» da corrida?",
+[
+"2:xadrez",
+"2:pneus",
+"2:pedal",
+"6:taca"
+]
+],
+[
+3,
+"O que deixam os karts no ar?",
+[
+"3:fumo",
+"4:gotas",
+"3:publico",
+"1:balcao"
+]
+],
+[
+4,
+"O que enche a viseira da Rita?",
+[
+"4:gotas",
+"3:fumo",
+"6:medalha",
+"1:luvas"
+]
+],
+[
+5,
+"O que cruza a Rita em primeiro lugar?",
+[
+"5:meta",
+"3:curva",
+"6:podio",
+"1:balcao"
+]
+],
+[
+6,
+"O que dá o funcionário à Rita, além da taça?",
+[
+"6:medalha",
+"1:capacete",
+"6:telemovel",
+"2:bandeira"
+]
+],
+[
+7,
+"Onde adormece a Ana?",
+[
+"7:ombro",
+"1:balcao",
+"3:bancada",
+"6:podio"
+]
+]
+],
+"carro": [
+[
+0,
+"Onde vê a Rita anúncios de carros?",
+[
+"0:portatil",
+"4:telemovel",
+"1:motor",
+"2:painel"
+]
+],
+[
+1,
+"O que usa o vendedor?",
+[
+"1:gravata",
+"3:cinto",
+"6:caneta",
+"7:chaves"
+]
+],
+[
+1,
+"O que abre o Tiago para ver o motor?",
+[
+"1:capo",
+"3:travaomao",
+"7:oficina",
+"5:garagem"
+]
+],
+[
+2,
+"O que mostra duzentos mil quilómetros?",
+[
+"2:painel",
+"4:semaforo",
+"1:motor",
+"0:preco"
+]
+],
+[
+3,
+"Quem buzina atrás da Rita?",
+[
+"3:autocarro",
+"1:vendedor",
+"5:senhora",
+"7:oficina"
+]
+],
+[
+4,
+"Onde para a Rita quando o telemóvel vibra?",
+[
+"4:semaforo",
+"5:garagem",
+"7:oficina",
+"1:stand"
+]
+],
+[
+5,
+"Onde está o carro da senhora idosa?",
+[
+"5:garagem",
+"1:stand",
+"7:oficina",
+"0:esplanada"
+]
+],
+[
+6,
+"O que dá a senhora à Rita, em vez de um desconto?",
+[
+"6:bolodemel",
+"6:caneta",
+"7:chaves",
+"0:cafe"
+]
+],
+[
+7,
+"Onde estaciona a Rita ao fim do dia?",
+[
+"7:oficina",
+"5:garagem",
+"1:stand",
+"4:semaforo"
+]
+]
+],
+"veleiro": [
+[
+0,
+"Onde leva a Rita a Ana?",
+[
+"0:marina",
+"1:veleiro",
+"5:desertas",
+"2:farol"
+]
+],
+[
+1,
+"Quem é a amiga médica do João?",
+[
+"1:sofia",
+"0:ana",
+"1:joao",
+"4:golfinhos"
+]
+],
+[
+1,
+"O que vestem primeiro?",
+[
+"1:colete",
+"2:corda",
+"3:bolachas",
+"6:no"
+]
+],
+[
+2,
+"Por onde passam ao sair do porto?",
+[
+"2:farol",
+"5:desertas",
+"1:cais",
+"7:parapente"
+]
+],
+[
+3,
+"O que come a Rita, enjoada?",
+[
+"3:bolachas",
+"5:sandes",
+"2:corda",
+"1:colete"
+]
+],
+[
+4,
+"O que salta por cima das ondas?",
+[
+"4:golfinhos",
+"5:desertas",
+"2:velabarco",
+"7:parapente"
+]
+],
+[
+5,
+"Onde comem as sandes?",
+[
+"5:conves",
+"1:cais",
+"0:marina",
+"2:farol"
+]
+],
+[
+6,
+"O que ensina o João à Ana?",
+[
+"6:no",
+"2:leme",
+"3:bolachas",
+"4:fotografia"
+]
+],
+[
+7,
+"O que voa no céu ao pôr do sol?",
+[
+"7:parapente",
+"4:golfinhos",
+"2:velabarco",
+"2:farol"
+]
+]
+],
+"voo": [
+[
+0,
+"O que se vê lá em baixo, além dos telhados e do mar?",
+[
+"0:bananeiras",
+"1:mangavento",
+"6:cartaz",
+"7:lapas"
+]
+],
+[
+1,
+"O que é laranja, na rampa?",
+[
+"1:mangavento",
+"1:asas",
+"2:arnes",
+"6:cartaz"
+]
+],
+[
+1,
+"O que para no ar, quase sem mexer as asas?",
+[
+"1:francelho",
+"5:manta",
+"7:cagarras",
+"1:pilotos"
+]
+],
+[
+2,
+"Quem ajuda a Rita a vestir o arnês?",
+[
+"2:instrutor",
+"6:tiago",
+"1:pilotos",
+"3:palmas"
+]
+],
+[
+4,
+"O que já não toca no chão?",
+[
+"4:pes",
+"4:olhos",
+"2:fivelas",
+"6:muro"
+]
+],
+[
+5,
+"Que ave sobe em círculos ao lado deles?",
+[
+"5:manta",
+"1:francelho",
+"7:cagarras",
+"1:asas"
+]
+],
+[
+6,
+"O que tem o Tiago nas mãos, na praia?",
+[
+"6:cartaz",
+"1:mochila",
+"7:lapas",
+"2:arnes"
+]
+],
+[
+7,
+"O que jantam na esplanada, com o bolo do caco?",
+[
+"7:lapas",
+"6:areia",
+"1:asas",
+"0:bananeiras"
+]
+]
+],
+"festa": [
+[
+1,
+"Onde vão a Rita e a Ana no sábado de manhã?",
+[
+"1:supermercado",
+"6:varanda",
+"7:cozinha",
+"5:campainha"
+]
+],
+[
+1,
+"O que empurra a Ana?",
+[
+"1:carrinho",
+"4:sacos",
+"2:grade",
+"5:planta"
+]
+],
+[
+2,
+"Que cerveja escolhem?",
+[
+"2:coral",
+"2:brisa",
+"5:vinho",
+"2:gelo"
+]
+],
+[
+3,
+"O que quer a Ana, mas a Rita diz que não?",
+[
+"3:chourico",
+"3:queijo",
+"3:azeitonas",
+"3:batatasfritas"
+]
+],
+[
+4,
+"Onde paga a Rita?",
+[
+"4:caixa",
+"1:prateleiras",
+"6:varanda",
+"5:campainha"
+]
+],
+[
+5,
+"O que traz a Marta para a festa?",
+[
+"5:planta",
+"5:bolo",
+"5:vinho",
+"5:bolodocaco"
+]
+],
+[
+5,
+"Quem traz bolo do caco ainda quente?",
+[
+"5:vizinha",
+"5:tiago",
+"1:carrinho",
+"6:musica"
+]
+],
+[
+7,
+"O que fica o Tiago a fazer, à meia-noite?",
+[
+"7:lavaloica",
+"6:brindam",
+"1:empurra",
+"3:abanacabeca"
+]
+]
+],
+"golfe": [
+[
+1,
+"Onde está deitada a Ana?",
+[
+"1:cama",
+"2:clube",
+"4:lago",
+"5:hortensias"
+]
+],
+[
+1,
+"O que põe a Rita na cabeça?",
+[
+"1:bone",
+"1:polo",
+"3:luva",
+"2:sacogolfe"
+]
+],
+[
+2,
+"O que cobre o campo de golfe no sábado?",
+[
+"2:nevoeiro",
+"5:hortensias",
+"4:lago",
+"3:relva"
+]
+],
+[
+2,
+"O que tem a Inês ao ombro?",
+[
+"2:sacogolfe",
+"3:taco",
+"1:espelho",
+"7:portabagagens"
+]
+],
+[
+3,
+"O que voa pelo ar quando a Rita bate?",
+[
+"3:relva",
+"3:bola",
+"3:luva",
+"4:patos"
+]
+],
+[
+4,
+"Para onde voa a bola do Tiago?",
+[
+"4:lago",
+"6:buraco",
+"5:baia",
+"2:clube"
+]
+],
+[
+4,
+"Quem foge a grasnar?",
+[
+"4:patos",
+"5:tentilhao",
+"1:cao",
+"2:ines"
+]
+],
+[
+5,
+"Que pássaro salta na relva?",
+[
+"5:tentilhao",
+"4:patos",
+"1:cao",
+"3:bola"
+]
+],
+[
+6,
+"Onde entra a bola da Rita?",
+[
+"6:buraco",
+"4:lago",
+"5:baia",
+"3:relva"
+]
+],
+[
+7,
+"Onde arruma o Tiago os sacos?",
+[
+"7:portabagagens",
+"2:clube",
+"1:cama",
+"4:lago"
+]
+]
+],
+"presente": [
+[
+0,
+"Onde estaciona a Rita o carro azul?",
+[
+"0:loja",
+"4:esquadra",
+"5:deposito",
+"7:oficina"
+]
+],
+[
+1,
+"Que moldura escolhe o vendedor para a fotografia?",
+[
+"1:moldura",
+"1:medalha",
+"4:cartao",
+"6:papel"
+]
+],
+[
+2,
+"O que está desenhado no sinal?",
+[
+"2:camiao",
+"5:carrinha",
+"0:carro",
+"3:reboque"
+]
+],
+[
+3,
+"Quem levou o carro azul?",
+[
+"3:reboque",
+"5:carrinha",
+"4:agente",
+"1:vendedor"
+]
+],
+[
+4,
+"Onde procura o agente a matrícula?",
+[
+"4:computador",
+"4:recibo",
+"2:embrulho",
+"1:fotografia"
+]
+],
+[
+5,
+"Quem está no depósito com a carrinha?",
+[
+"5:carrinha",
+"3:senhora",
+"4:agente",
+"1:vendedor"
+]
+],
+[
+6,
+"O que há no para-brisas do carro azul?",
+[
+"6:papel",
+"4:recibo",
+"1:fotografia",
+"2:embrulho"
+]
+],
+[
+7,
+"O que sopra o Tiago no sábado?",
+[
+"7:vela",
+"1:moldura",
+"2:embrulho",
+"4:cartao"
+]
+]
+],
+"ribeira": [
+[
+0,
+"Que animais há no Paul da Serra?",
+[
+"0:ovelhas",
+"4:trocaz",
+"3:poco",
+"1:lagoa"
+]
+],
+[
+0,
+"Quem distribui fatos e capacetes?",
+[
+"0:bruno",
+"2:tiago",
+"3:joao",
+"5:beira"
+]
+],
+[
+1,
+"O que dá o Bruno a cada um, para pedir ajuda?",
+[
+"1:apito",
+"1:mosquetao",
+"7:toalha",
+"4:sandes"
+]
+],
+[
+2,
+"Quem espera dentro de água, de braços abertos?",
+[
+"2:tiago",
+"0:bruno",
+"3:joao",
+"0:homem"
+]
+],
+[
+3,
+"Como desce o João para o poço?",
+[
+"3:cabeca",
+"2:costas",
+"5:salta",
+"6:maosdadas"
+]
+],
+[
+4,
+"Que pássaro bate as asas entre os fetos?",
+[
+"4:trocaz",
+"0:ovelhas",
+"1:lagoa",
+"3:musgo"
+]
+],
+[
+5,
+"De onde espreita a Rita?",
+[
+"5:beira",
+"1:lagoa",
+"4:sombra",
+"3:pedra"
+]
+],
+[
+6,
+"Como caem a Rita e o Tiago na água?",
+[
+"6:maosdadas",
+"3:cabeca",
+"2:costas",
+"3:escorrega"
+]
+],
+[
+7,
+"O que arrumam junto aos carros?",
+[
+"7:corda",
+"7:toalha",
+"4:sandes",
+"1:apito"
+]
+]
+],
+"jantar3": [
+[
+0,
+"O que comprou a mãe da Rita?",
+[
+"0:bilhete",
+"2:mala",
+"3:formulario",
+"4:vestido"
+]
+],
+[
+1,
+"Que resposta manda o Tiago?",
+[
+"1:polegar",
+"6:mao",
+"3:caneta",
+"0:telemovel"
+]
+],
+[
+2,
+"O que não aparece no tapete rolante?",
+[
+"2:mala",
+"2:aviao",
+"2:passageiros",
+"4:livro"
+]
+],
+[
+3,
+"O que preenche a mãe no balcão?",
+[
+"3:formulario",
+"3:computador",
+"0:bilhete",
+"5:prato"
+]
+],
+[
+4,
+"Que roupa escolhe a mãe no armário?",
+[
+"4:vestido",
+"4:livro",
+"4:espelho",
+"2:mala"
+]
+],
+[
+4,
+"O que lê o Tiago na sala?",
+[
+"4:livro",
+"3:formulario",
+"0:telemovel",
+"5:prato"
+]
+],
+[
+5,
+"Em que quase não toca a Rita?",
+[
+"5:prato",
+"6:sobremesa",
+"4:livro",
+"3:caneta"
+]
+],
+[
+6,
+"O que fica vazio quando a mãe sai?",
+[
+"6:cadeira",
+"5:prato",
+"2:mala",
+"4:armario"
+]
+]
+],
+"nevoeiro": [
+[
+0,
+"O que tira o Rui da carrinha?",
+[
+"0:bicicletas",
+"1:capacete",
+"6:bomba",
+"7:mangueira"
+]
+],
+[
+1,
+"O que mostra o Rui no guiador?",
+[
+"1:travoes",
+"6:pneu",
+"2:pedras",
+"3:roda"
+]
+],
+[
+2,
+"O que há no caminho, além das pedras?",
+[
+"2:raizes",
+"3:vaca",
+"5:mar",
+"7:mangueira"
+]
+],
+[
+3,
+"Que animal aparece no meio do caminho?",
+[
+"3:vaca",
+"0:homem",
+"2:raizes",
+"5:costa"
+]
+],
+[
+3,
+"Onde cai a Rita?",
+[
+"3:fetos",
+"2:pedras",
+"5:mar",
+"0:carrinha"
+]
+],
+[
+4,
+"Com que tapa o Tiago a boca?",
+[
+"4:mao",
+"1:capacete",
+"4:pernas",
+"6:pneu"
+]
+],
+[
+5,
+"O que aparece quando o nevoeiro se abre?",
+[
+"5:mar",
+"0:arvores",
+"3:lama",
+"2:caminho"
+]
+],
+[
+6,
+"Com que enche o Tiago o pneu?",
+[
+"6:bomba",
+"7:mangueira",
+"1:travoes",
+"1:guiador"
+]
+],
+[
+7,
+"Com que lavam as bicicletas?",
+[
+"7:mangueira",
+"6:bomba",
+"1:capacete",
+"3:fetos"
+]
+]
+],
+"casa3": [
+[
+0,
+"Quem vem viver com a Ana e o João?",
+[
+"0:cao",
+"5:senhoria",
+"1:elevador",
+"7:planta"
+]
+],
+[
+1,
+"O que tem o apartamento moderno, além do elevador?",
+[
+"1:varanda",
+"2:fogao",
+"6:chaves",
+"3:lua"
+]
+],
+[
+2,
+"O que se vê da janela da segunda casa?",
+[
+"2:barcos",
+"1:elevador",
+"4:escritorio",
+"7:pizza"
+]
+],
+[
+3,
+"O que brilha sobre o mar?",
+[
+"3:lua",
+"2:fogao",
+"6:caneta",
+"0:porto"
+]
+],
+[
+4,
+"Onde lê a Inês o contrato?",
+[
+"4:escritorio",
+"2:cozinha",
+"0:porto",
+"1:varanda"
+]
+],
+[
+6,
+"Com que risca a senhora a linha?",
+[
+"6:caneta",
+"6:chaves",
+"4:contrato",
+"7:planta"
+]
+],
+[
+6,
+"O que dá a senhora à Ana e ao João?",
+[
+"6:chaves",
+"6:caneta",
+"7:pizza",
+"2:fogao"
+]
+],
+[
+7,
+"O que trazem a Rita e o Tiago?",
+[
+"7:pizza",
+"2:barcos",
+"1:renda",
+"4:linha"
+]
+]
+],
+"jogo": [
+[
+1,
+"O que tem a Dona Graça ao pescoço?",
+[
+"1:cachecol",
+"4:cartao",
+"2:apito",
+"3:bola"
+]
+],
+[
+2,
+"Quem é o árbitro?",
+[
+"2:arbitro",
+"1:cachecol",
+"3:golo",
+"4:baliza"
+]
+],
+[
+2,
+"O que tem o árbitro?",
+[
+"2:apito",
+"4:cartao",
+"3:bola",
+"1:cachecol"
+]
+],
+[
+3,
+"Como marca o Tiago o golo?",
+[
+"3:cabeca",
+"4:relva",
+"2:bancada",
+"1:cachecol"
+]
+],
+[
+4,
+"Para onde corre o João com a bola?",
+[
+"4:baliza",
+"2:bancada",
+"2:campo",
+"3:cabeca"
+]
+],
+[
+4,
+"O que mostra o Bruno ao Tiago?",
+[
+"4:cartao",
+"2:apito",
+"3:bola",
+"1:cachecol"
+]
+]
+]
+}
