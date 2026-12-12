@@ -110,6 +110,14 @@ details ul{padding-left:1.2em;margin:.5em 0 0}
 .fonts p{margin:0;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);display:grid;gap:2px}
 .fonts small{font-size:.75rem;color:var(--muted)}
 .pic svg .gaze{pointer-events:none}
+/* crop highlight */
+html .crop svg.cropsvg .dimmer{opacity:.55}
+html .crop svg.cropsvg:has(.gaze) .dimmer{opacity:.15}
+.crop svg.cropsvg .o.hl{transform-box:fill-box;transform-origin:center}
+.wcard.playing svg.cropsvg .o.hl{animation:cropswell 1.1s ease-in-out 1}
+@keyframes cropswell{0%,100%{transform:scale(1)}40%{transform:scale(1.035)}75%{transform:scale(.995)}}
+@media (prefers-reduced-motion:reduce){.wcard.playing svg.cropsvg .o.hl{animation:none}}
+
 /* quiz meaning */
 .qopts .btn:has(.qtr){flex-direction:column;gap:1px}.qopts .btn .qtr{display:block;font-size:.8em;font-weight:400;font-style:italic;opacity:.85;margin-top:3px;line-height:1.25}
 .sqopts .qtr{display:block;padding:5px 8px 6px;font-family:var(--f-ui);font-size:.92rem;line-height:1.3;color:var(--fg);text-align:center}
@@ -2069,11 +2077,11 @@ function cropSvg(s,p,k){try{
     return `<g class="o ${c} hl" style="filter:url(#${n}F)"><use href="#${h}"`});
   svg=svg.replace(/<g class="o ([^"]*)"><g class="gaze/g,(m,c)=>c.split(' ').includes('k-'+k)?(lit++,`<g class="o ${c} hl" style="filter:none"><g class="gaze`):m);
   if(!lit)return'';if(/class="ph1"/.test(svg)&&!inA1)inB=true;
-  const f=document.getElementById('hlLine'),flt=f?f.outerHTML.replace('id="hlLine"',`id="${n}F"`).replace('id="hlLineR"',`id="${n}R"`):'';
-  return `<svg class="photo cropsvg${inB?' scB':''}" viewBox="${b.map(v=>v.toFixed(2)).join(' ')}" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-r="${n}R"><defs>${flt}</defs>${svg}</svg>`
+  const f=document.getElementById('hlLine'),flt=f?f.outerHTML.replace('id="hlLine"',`id="${n}F"`).replace('id="hlSoftA"',`id="${n}A"`).replace('id="hlGlowB"',`id="${n}G"`):'';
+  return `<svg class="photo cropsvg${inB?' scB':''}" viewBox="${b.map(v=>v.toFixed(2)).join(' ')}" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-r="${n}"><defs>${flt}</defs>${svg}</svg>`
 }catch(e){return''}}
-function fitCrops(){document.querySelectorAll('svg.cropsvg').forEach(v=>{try{const r=document.getElementById(v.dataset.r),w=v.getBoundingClientRect().width;
-  if(r&&w)r.setAttribute('radius',(1.5*v.viewBox.baseVal.width/w).toFixed(3))}catch(e){}})}
+function fitCrops(){document.querySelectorAll('svg.cropsvg').forEach(v=>{try{const n=v.dataset.r,a=document.getElementById(n+'A'),g=document.getElementById(n+'G'),w=v.getBoundingClientRect().width;
+  if(w){const u=v.viewBox.baseVal.width/w;if(a)a.setAttribute('stdDeviation',(1.1*u).toFixed(3));if(g)g.setAttribute('stdDeviation',(3.5*u).toFixed(3))}}catch(e){}})}
 addEventListener('resize',()=>fitCrops());
 let stab='w',quiz=null;
 // words met in earlier books: the book's other words, framed on the first page of THIS book that shows them
