@@ -3,6 +3,13 @@ name: "madeira-blender-pages"
 description: "Build Histórias da Madeira page pictures from Blender: the cast at Rita's standard, one set and background per book, a scene per page framed on the story, a free Flow paint pass for approval, then one Krea final pass."
 ---
 
+> **Read first (Dec 11, 2026):** on book 22 this pipeline produced worse pictures than the plain prompt method —
+> tracing the Blender frame copied stiff mannequin poses, small figures and the blocky set, and the double repaint
+> lost the watercolour life. The user withdrew those pages. Default to the prompt method plus **masked single edits**
+> (ideogram/ideogram-4.6-precise with a mask) to fix one thing at a time. Use Blender only as a loose composition sketch
+> that the painter is told it may redraw, never as something to trace.
+
+
 # Histórias da Madeira — pages from Blender (set, cast, Flow approval, Krea final)
 
 The user's process since book 22 (Dec 2026), after painting straight from prompts kept drifting and burning Krea

@@ -20,3 +20,9 @@ ball low in the right corner, keeper diving left. ~1,850 units for the set.
 - Scene life `life22.py`: sea beyond the pitch (p3), street lamp (p8).
 - Narration: Marta (narration, Rita, Graça), Pedro (Tiago ×3, João ×1). `takes22.py`, `audio22.py pages clips`, `build22.py text media`.
 - Meanings `gloss22.json`; plain forms `tools/fgloss/fg7.tsv`.
+
+## Dec 11, 2026: back to the original paintings (version 1797041820-09b9)
+The Blender → Flow → Krea repaint of pages 3–7 was withdrawn: tracing the Blender frame locked in mannequin poses,
+small figures and the boxy set, and lost the painting's life. The original paintings are back; page 3 had the corgi
+removed and page 4 had Ana and Dona Graça added, each by one masked edit (ideogram-4.6-precise), and page 4b was
+painted from a prompt with the old page 4 as the place/style reference. Tap regions use the original SPEC again.

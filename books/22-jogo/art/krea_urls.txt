@@ -14,3 +14,7 @@ p4b dc536be7-f780-4ce3-8202-009c4c86108d
 p5 1df1c127-1cd1-4eab-aca3-d490dd5cbedb
 p6 ced00acb-09cf-4e14-bae8-47b39d5c3000
 p7 5598621d-07a4-4494-a624-2a5590f62257
+# Dec 11 2026: Blender-framed repaint withdrawn (stiff poses, set showed through); original paintings restored
+p3 85ee0cae-844a-4234-ae19-cb5effa212f9 (ideogram-4.6-precise masked edit of 7f02d365: corgi removed)
+p4 7a9c7cd7-5737-4905-90cf-fd9f928ad8c9 (ideogram-4.6-precise masked edit of b487cec3: Ana and Dona Graça added on the far seats)
+p4b 64d25f24-9762-4224-b10a-2c09c9468ece (krea-3 from prompt, old p4 as place/style reference: Tiago blows Rita a kiss)
