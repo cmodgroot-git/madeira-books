@@ -110,6 +110,14 @@ details ul{padding-left:1.2em;margin:.5em 0 0}
 .fonts p{margin:0;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);display:grid;gap:2px}
 .fonts small{font-size:.75rem;color:var(--muted)}
 .pic svg .gaze{pointer-events:none}
+/* scene switch */
+html .pic svg image.ph1,html .pic svg image.ph2{transition:opacity 0s linear .3s}
+html .pic svg .scdip{fill:var(--bg);opacity:0;pointer-events:none}
+html .pic svg .scdip.go{animation:scdip .7s ease-in-out}
+@keyframes scdip{0%{opacity:0}40%,55%{opacity:1}100%{opacity:0}}
+html .pic svg.phwait>svg,html .pic svg.phwait>image,html .pic svg.phwait .life{visibility:hidden}
+@media (prefers-reduced-motion:reduce){html .pic svg image.ph1,html .pic svg image.ph2{transition:none}html .pic svg .scdip.go{animation:none}}
+
 /* sound pulse */
 html .pic svg .o.hl.act-sound{animation:actsound 1.5s ease-in-out 1}
 @keyframes actsound{0%,100%{transform:scale(1)}20%{transform:scale(1.03)}40%{transform:scale(1)}60%{transform:scale(1.02)}80%{transform:scale(1)}}
@@ -1851,7 +1859,18 @@ function readClear(){readTimers.forEach(clearTimeout);readTimers=[];document.que
 
 // two-picture pages: the second picture takes over at a set point in the text
 function picSvg(){return $('pic').querySelector('svg:last-of-type')}
-function sceneSet(b,svg){svg=svg||picSvg();if(!svg||!svg.querySelector('.scn'))return;svg.classList.toggle('scB',!!b)}
+const SCENEIMG={"15":["img/b15p5b.jpg"],"16":["img/b16p7a.jpg"],"18":["img/b18p7b.jpg"],"20":["img/b20p6a.jpg"],"22":["img/b22p4b.jpg","img/b22p7b.jpg"],"7":["img/b7p6a.jpg"]};
+const SCLOADED={};function scenePre(src){if(!SCLOADED[src]){const im=new Image();im.src=src;SCLOADED[src]=(im.decode?im.decode():Promise.resolve()).catch(()=>{})}return SCLOADED[src]}
+function scenePreBook(s){(SCENEIMG[String(s+1)]||[]).forEach(scenePre)}
+function sceneWait(svg){const im=svg&&svg.querySelector(':scope>image.ph1');if(!im||svg.classList.contains('scB'))return;const src=im.getAttribute('href');
+  if(!src||/^data:/.test(src))return;let done=false;const p=scenePre(src);const t=setTimeout(()=>{if(!done)svg.classList.add('phwait')},30);
+  p.then(()=>{done=true;clearTimeout(t);svg.classList.remove('phwait')})}
+function sceneSet(b,svg){svg=svg||picSvg();if(!svg||!svg.querySelector('.scn'))return;if(svg.classList.contains('scB')===!!b)return;
+  let d=svg.querySelector(':scope>rect.scdip');if(!d){d=document.createElementNS('http://www.w3.org/2000/svg','rect');d.setAttribute('class','scdip');
+    const vb=svg.viewBox.baseVal;d.setAttribute('x',vb.x);d.setAttribute('y',vb.y);d.setAttribute('width',vb.width);d.setAttribute('height',vb.height);svg.appendChild(d)}
+  else svg.appendChild(d);d.classList.remove('go');void d.getBBox();d.classList.add('go');svg.classList.toggle('scB',!!b)}
+(function(){const pic=document.getElementById('pic');if(!pic||!window.MutationObserver)return;
+  new MutationObserver(()=>{const svg=picSvg();if(svg&&!svg.dataset.scw){svg.dataset.scw=1;sceneWait(svg);if(typeof si==='number')scenePreBook(si)}}).observe(pic,{childList:true})})();
 function sceneAt(i){const svg=picSvg();const m=svg&&svg.querySelector('.scn');if(!m)return;sceneSet(i>=+m.dataset.at,svg)}
 document.addEventListener('click',e=>{
   const d=e.target.closest&&e.target.closest('.scn circle');if(d){sceneSet(d.classList.contains('d2'));return}
