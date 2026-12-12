@@ -25,5 +25,15 @@ P['b22p7b'] = mk("Exactly the same pitch as in the fourth image, just after the 
     ['b1p7', 'sheet', 'landlady', 'p3'], [J['BRUNO'], J['JOAO'] + "; " + J['WHITE'] + ".", J['TIAGO'] + "; " + J['NAVY'] + ", no cap.", J['RITA22'], J['ANA'], J['LADY']],
     ['Bruno', 'João', 'Tiago', 'Rita', 'Ana'], extra=J['LADYX'], old=True, neg=", dog, corgi, cap, readable numbers on banknotes")
 P['b22p7b']['thinking_mode'] = 'fast'
+
+R['b10p3'] = 'https://app-uploads.krea.ai/c0d188ce-8c97-43b3-aef4-d59c0893f90f/1797045925290-2b82101c-e9fc-4612-a554-17a32678bce4-b10p3.jpeg'
+P['b15p5b'] = mk("The same narrow old street of the Zona Velha in Funchal as in the third image: white houses with red tile roofs, green shutters, flower pots on balconies, the sea at the end. "
+    "Here the street climbs as a long flight of worn stone steps. Halfway up the steps, Rita and Ana each carry heavy shopping bags: Rita has two full canvas tote bags, one in each hand, a baguette and bottles sticking out; "
+    "Ana carries one huge, overfull bag hugged in both arms, stops on a step, out of breath, and laughs, looking up at the many steps still to go. The steps and the heavy bags large and clear.",
+    ['b1p7', 'sheet', 'b10p3'],
+    [_ns['RITA'] + "a blue long-sleeved blouse with rolled sleeves, white jeans, a straw shoulder bag.",
+     "Ana: Portuguese woman, 30s, heart-shaped face, warm brown eyes, voluminous chin-length wavy chestnut-brown bob with a side part (not red, no bangs); a terracotta t-shirt and a denim skirt."],
+    ['Rita', 'Ana'], neg=", dog, corgi, elevator, car")
+P['b15p5b']['thinking_mode'] = 'fast'
 if __name__ == '__main__':
     print(json.dumps(P[sys.argv[1]], ensure_ascii=False))
