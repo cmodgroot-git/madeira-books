@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+"""Reader layout: Previous/Next sit right under the control buttons; the word key (legend) and the page's word list
+follow below them. Idempotent."""
+import sys, os, re
+HTML = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), '..', '..', 'docs', 'index.html')
+s = open(HTML, encoding='utf8').read(); MARK = '/* nav under controls */'
+if MARK in s: print('already applied'); sys.exit(0)
+leg = re.search(r'\n\s*<div class="legend">.*?</div>\n', s, re.S).group(0)
+s = s.replace(leg, '\n', 1)
+nav = re.search(r'\n\s*<div class="nav">\s*<button class="btn" id="prev".*?</div>\n', s, re.S).group(0)
+s = s.replace(nav, '\n', 1)
+anchor = '\n          <div class="bank">'
+assert s.count(anchor) == 1
+s = s.replace(anchor, nav.rstrip('\n') + '\n          <div class="legendrow">' + leg.strip() + '</div>' + anchor, 1)
+css = MARK + """
+@media (min-width:880px){.page>.nav{grid-column:1;grid-row:4}.page>.legendrow{grid-column:1;grid-row:5}}
+.page>.nav{justify-content:flex-start}
+"""
+s = s.replace('.pic svg .gaze{pointer-events:none}', '.pic svg .gaze{pointer-events:none}\n' + css, 1)
+open(HTML, 'w', encoding='utf8').write(s); print('applied')
