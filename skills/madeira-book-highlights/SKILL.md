@@ -168,6 +168,10 @@ When a page's text tells two moments one after the other, the page can carry a s
 - Prompts for the new pictures: `tools/twopic/prompts.py` (book-22 prompt kit; the third reference is the page's current picture so place and camera match). A free alternative for reveals is to paint the "before" from the original picture itself (`tools/b20/p6a_fog.py`).
 - Words, Quiz and Review crops follow the picture the region is on (`inA1`/`inB` in `cropSvg`).
 
+## Practice features (Dec 2026, `tools/reader/practice.py`, idempotent)
+- «Listen first» button (`#blind`, `state.blind`): page words blurred, the picture and read-along stay; a tap reveals that sentence.
+- Personal review: a meaning lookup (long-press / Ctrl-click, outside Review) or a quiz miss calls `markHard(k)`: the word's Review card is due today from step 0, and hard words (`state.look`) sort first among due and new words; «I knew it» clears the mark. Progress (incl. `blind`, `look`) is already synced through the artifact `db` + `user` capabilities, with localStorage as fallback.
+
 ## Reader features already built (keep them working when editing the page)
 - **Review (daily spaced repetition, Oct 2026, the user's choice: built into the reader rather than Anki):** a Review button in the library header shows how many words are due. A word joins once its first page has been seen; the card shows the word and plays its clip, Show reveals its close-up (`cropOf`) and page sentence, then Again / I knew it (intervals 1, 3, 7, 14, 30, 60, 120, 240 days; 15 new words a day). Progress is `state.rev` `{key:[dueDay, step, lastMs, introDay]}`, merged by newest change (`revMerge`); words with no picture region are set aside (`step -1`). Added by `tools/reader_review.py`; a new book's words join automatically.
 - **Read-along:**
