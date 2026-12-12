@@ -14,7 +14,7 @@ assert s.count(anchor) == 1
 s = s.replace(anchor, nav.rstrip('\n') + '\n          <div class="legendrow">' + leg.strip() + '</div>' + anchor, 1)
 css = MARK + """
 @media (min-width:880px){.page>.nav{grid-column:1;grid-row:4}.page>.legendrow{grid-column:1;grid-row:5}}
-.page>.nav{justify-content:flex-start}
+.page>.nav{justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px;margin-top:2px}.page>.nav .btn{border-radius:999px;font-weight:600;min-height:40px;padding:8px 18px;box-shadow:none}.page>.nav #prev{background:transparent;border-color:transparent;color:var(--muted);padding-left:6px}.page>.nav #prev:hover{color:var(--accent)}.page>.nav #next{background:var(--accent-soft);border-color:var(--accent-soft);color:var(--accent)}.page>.nav #next:hover{border-color:var(--accent)}.page>.nav .btn:disabled{opacity:.35}
 """
 s = s.replace('.pic svg .gaze{pointer-events:none}', '.pic svg .gaze{pointer-events:none}\n' + css, 1)
 open(HTML, 'w', encoding='utf8').write(s); print('applied')
