@@ -1,0 +1,196 @@
+{
+ "n01": {
+  "voice": "bBNhdwrIjl4fcVYiRbT2",
+  "items": [
+   [
+    "seg",
+    "v.1.0",
+    "No café do mercado, a Rita lê a ementa. Galão: um euro e vinte. Bica: oitenta cêntimos. Pastel de nata: um euro e trinta. Bolo do caco com manteiga de alho: dois euros e cinquenta. Sandes mista: três euros. Sumo de maracujá: dois euros e vinte. De segunda a sábado, das oito às dezanove. Domingo: fechado. Multibanco a partir de cinco euros."
+   ],
+   [
+    "seg",
+    "v.2.0",
+    "Na paragem, a Rita lê o horário: linha vinte e um, do Funchal ao Monte. Nos dias úteis, o primeiro autocarro sai às sete e meia, depois às oito e um quarto e às nove, e a seguir de meia em meia hora até às dezanove. Aos domingos e feriados, só há quatro: às nove, às onze, às catorze e às dezassete. Bilhete a bordo: dois euros."
+   ],
+   [
+    "seg",
+    "v.3.0",
+    "No telemóvel da Rita há uma mensagem da Marta: Olá, Rita! O senhorio pode mostrar o apartamento amanhã às dezoito. Dá jeito? A Rita responde: Dá! Levo a Ana. E a Marta: Perfeito. Traz o cartão de cidadão, por favor. Se te atrasares, manda mensagem!"
+   ],
+   [
+    "seg",
+    "v.4.0",
+    "Na porta do prédio há um aviso: Aviso aos moradores. Na quinta-feira, a água vai estar cortada das nove às treze por causa de obras. Pedimos desculpa pelo incómodo. A Administração."
+   ],
+   [
+    "seg",
+    "v.5.0",
+    "No talão do supermercado: Coral, seis garrafas, cinco euros e noventa e quatro. Brisa de maracujá, um euro e noventa e oito. Queijo, três euros e quarenta e nove. Tremoços, um euro e vinte e nove. Gelo, um euro e cinquenta. Total: catorze euros e vinte, IVA incluído. Obrigado pela preferência!"
+   ],
+   [
+    "seg",
+    "v.6.0",
+    "No telemóvel, a Rita lê uma notícia: Teleférico do Monte fechado por causa do vento. O teleférico esteve fechado esta manhã por causa do vento forte. Segundo a empresa, volta a funcionar amanhã às nove. Muitos turistas foram de autocarro ou de táxi."
+   ]
+  ],
+  "prompt": "No café do mercado, a Rita lê a ementa. Galão: um euro e vinte. Bica: oitenta cêntimos. Pastel de nata: um euro e trinta. Bolo do caco com manteiga de alho: dois euros e cinquenta. Sandes mista: três euros. Sumo de maracujá: dois euros e vinte. De segunda a sábado, das oito às dezanove. Domingo: fechado. Multibanco a partir de cinco euros.\n\nNa paragem, a Rita lê o horário: linha vinte e um, do Funchal ao Monte. Nos dias úteis, o primeiro autocarro sai às sete e meia, depois às oito e um quarto e às nove, e a seguir de meia em meia hora até às dezanove. Aos domingos e feriados, só há quatro: às nove, às onze, às catorze e às dezassete. Bilhete a bordo: dois euros.\n\nNo telemóvel da Rita há uma mensagem da Marta: Olá, Rita! O senhorio pode mostrar o apartamento amanhã às dezoito. Dá jeito? A Rita responde: Dá! Levo a Ana. E a Marta: Perfeito. Traz o cartão de cidadão, por favor. Se te atrasares, manda mensagem!\n\nNa porta do prédio há um aviso: Aviso aos moradores. Na quinta-feira, a água vai estar cortada das nove às treze por causa de obras. Pedimos desculpa pelo incómodo. A Administração.\n\nNo talão do supermercado: Coral, seis garrafas, cinco euros e noventa e quatro. Brisa de maracujá, um euro e noventa e oito. Queijo, três euros e quarenta e nove. Tremoços, um euro e vinte e nove. Gelo, um euro e cinquenta. Total: catorze euros e vinte, IVA incluído. Obrigado pela preferência!\n\nNo telemóvel, a Rita lê uma notícia: Teleférico do Monte fechado por causa do vento. O teleférico esteve fechado esta manhã por causa do vento forte. Segundo a empresa, volta a funcionar amanhã às nove. Muitos turistas foram de autocarro ou de táxi."
+ },
+ "w01": {
+  "voice": "bBNhdwrIjl4fcVYiRbT2",
+  "items": [
+   [
+    "word",
+    "bica",
+    "Bica"
+   ],
+   [
+    "word",
+    "sumo",
+    "Sumo"
+   ],
+   [
+    "word",
+    "segunda",
+    "Segunda"
+   ],
+   [
+    "word",
+    "fechado",
+    "Fechado"
+   ],
+   [
+    "word",
+    "multibanco",
+    "Multibanco"
+   ],
+   [
+    "word",
+    "horário",
+    "Horário"
+   ],
+   [
+    "word",
+    "dias úteis",
+    "Dias úteis"
+   ],
+   [
+    "word",
+    "meia em meia hora",
+    "Meia em meia hora"
+   ],
+   [
+    "word",
+    "feriados",
+    "Feriados"
+   ],
+   [
+    "word",
+    "senhorio",
+    "Senhorio"
+   ],
+   [
+    "word",
+    "dá jeito",
+    "Dá jeito"
+   ],
+   [
+    "word",
+    "cartão de cidadão",
+    "Cartão de cidadão"
+   ],
+   [
+    "word",
+    "atrasares",
+    "Atrasares"
+   ],
+   [
+    "word",
+    "moradores",
+    "Moradores"
+   ]
+  ],
+  "prompt": "Bica.\n\nSumo.\n\nSegunda.\n\nFechado.\n\nMultibanco.\n\nHorário.\n\nDias úteis.\n\nMeia em meia hora.\n\nFeriados.\n\nSenhorio.\n\nDá jeito.\n\nCartão de cidadão.\n\nAtrasares.\n\nMoradores."
+ },
+ "w02": {
+  "voice": "bBNhdwrIjl4fcVYiRbT2",
+  "items": [
+   [
+    "word",
+    "quinta-feira",
+    "Quinta-feira"
+   ],
+   [
+    "word",
+    "cortada",
+    "Cortada"
+   ],
+   [
+    "word",
+    "obras",
+    "Obras"
+   ],
+   [
+    "word",
+    "desculpa",
+    "Desculpa"
+   ],
+   [
+    "word",
+    "talão",
+    "Talão"
+   ],
+   [
+    "word",
+    "total",
+    "Total"
+   ],
+   [
+    "word",
+    "iva",
+    "Iva"
+   ],
+   [
+    "word",
+    "obrigado pela preferência",
+    "Obrigado pela preferência"
+   ],
+   [
+    "word",
+    "notícia",
+    "Notícia"
+   ],
+   [
+    "word",
+    "segundo",
+    "Segundo"
+   ],
+   [
+    "word",
+    "empresa",
+    "Empresa"
+   ],
+   [
+    "word",
+    "funcionar",
+    "Funcionar"
+   ],
+   [
+    "word",
+    "turistas",
+    "Turistas"
+   ]
+  ],
+  "prompt": "Quinta-feira.\n\nCortada.\n\nObras.\n\nDesculpa.\n\nTalão.\n\nTotal.\n\nIva.\n\nObrigado pela preferência.\n\nNotícia.\n\nSegundo.\n\nEmpresa.\n\nFuncionar.\n\nTuristas."
+ },
+ "t01": {
+  "voice": "bBNhdwrIjl4fcVYiRbT2",
+  "items": [
+   [
+    "title",
+    "vida",
+    "Na Vida Real"
+   ]
+  ],
+  "prompt": "Na Vida Real."
+ }
+}
