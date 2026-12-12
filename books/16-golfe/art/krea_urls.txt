@@ -26,3 +26,4 @@ n4 https://gen.krea.ai/images/63818ec4-acc7-4b0f-9c9a-e7d07e4863fd.png
 n7 https://gen.krea.ai/images/80b2e7ff-05ac-43da-b7bf-f98552c68995.png
 n4b https://gen.krea.ai/images/9b9b92ed-cf5b-43e6-9ca4-4ad9bc4fe966.png
 n4c https://gen.krea.ai/images/2175c0fd-ac35-42b6-86dc-2291b74828df.png
+p7a 8efcfa18-1ab5-4650-8ce0-f1a7a67cbbfa (krea-3 2K fast, Dec 11 2026: the slow putt rolling to the hole; shown before p7 until «A Rita salta»)

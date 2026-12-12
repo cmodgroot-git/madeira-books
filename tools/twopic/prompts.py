@@ -47,5 +47,18 @@ P['b18p7b'] = _b18['mk']("Exactly the same gorge, mossy rock ledge and deep dark
     ['b1p7', 'sheet', 'b18p7'], [_b18['RITA18'], _b18['ANA18'], _b18['JOAO18'], _b18['TIAGO18'], _b18['BRUNO18']], ["Rita", "Ana", "João"],
     "Tiago and Bruno are on the character sheet too: row 5 is Tiago (curly black hair, short black beard); the last two tiles of row 7 are Bruno (shaved head, dark stubble).",
     ", people in mid-air, jumping")
+
+R['b16p7'] = 'https://gen.krea.ai/images/1a0b9a5e-cf98-47f9-8f53-30bf2ef42aea.png'
+P['b16p7a'] = mk("Exactly the same putting green, red flag, hole, golf course, hills and sea as in the third image, seen from exactly the same camera position, a few seconds earlier. "
+    "Rita stands on the green to the right of the flag, bent over her putter with both hands on the grip, eyes fixed on the ball, having just tapped it very gently; "
+    "the small white golf ball rolls slowly across the green towards the hole beside the red flag, a thin faint line in the grass showing its path, about one metre from the hole. "
+    "Tiago stands a few steps behind her, hands pressed together in front of his mouth, holding his breath; Inês, further back on the left, watches with her hands on her hips. "
+    "The ball, the hole and the red flag large and clear.",
+    ['b1p7', 'sheet', 'b16p7'],
+    [_ns['RITA'] + "a white polo shirt, beige golf trousers, white golf shoes and a navy-blue cap worn forwards over her bangs.",
+     _ns['TIAGO'] + "; a light grey polo shirt, navy trousers, white trainers and a red cap worn forwards.",
+     "Inês: Portuguese woman, early 30s, sleek dark hair in a short bob; a navy-blue polo shirt, white trousers, a white visor and one white golf glove."],
+    ['Rita', 'Tiago'], extra="The first two tiles of row 7 are Inês.", neg=", dog, corgi, hugging, jumping, ball in the hole")
+P['b16p7a']['thinking_mode'] = 'fast'
 if __name__ == '__main__':
     print(json.dumps(P[sys.argv[1]], ensure_ascii=False))

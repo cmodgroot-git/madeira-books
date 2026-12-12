@@ -160,6 +160,14 @@ An action word that **is** visibly happening gets a cue on top of its normal hig
    Also check the book's cover: `COVER_IMG` must point at a picture that still exists after any rename.
 3. Run `split.py` and republish `dist/index.html` to the same artifact URL (Project facts, "Publishing"; the changed per-book `photos/` file, and `img/act/` plates in `files` only if changed). Tell the user which words were flagged as not shown and which have action cues.
 
+## Two-picture pages on published books (Dec 2026)
+When a page's text tells two moments one after the other, the page can carry a second picture that takes over at a sentence (dots under the picture; read-along and taps switch it; a word only in the other picture switches to it). Book 22 does this in its build (`SCENE2` in `build22.py`). For any other published book use `tools/reader/add_scene.py`, which edits the published photos file directly (no rebuild, so later library recuts are kept):
+- `add_scene.py before <sid> <page> <master.jpg> "<start text>" [regions.pkl]`: the new picture is shown first, laid over the old one as `image.ph1` and fading out at the start text (fog lifting, b20p6; a fall before the success, b7p6; the putt before the hug, b16p7). Optional regions are drawn on the new picture (`#…ph1`) in `sc1`; the old regions, life layer and action cues move to `sc2`.
+- `add_scene.py after <sid> <page> <master.jpg> "<start text>" [regions.pkl]`: the new picture comes second (`image.ph2`), as in book 22 (b15p5 steps, b18p7 surfacing).
+- Regions for the new picture: `tools/twopic/cut.py <spec.py> <image> <out.pkl>` (MobileSAM + the hlmask shape language, plus `('white', poly, v_min, s_max)` for foam); specs in `tools/twopic/specs/`. It writes a review sheet next to the pkl.
+- Prompts for the new pictures: `tools/twopic/prompts.py` (book-22 prompt kit; the third reference is the page's current picture so place and camera match). A free alternative for reveals is to paint the "before" from the original picture itself (`tools/b20/p6a_fog.py`).
+- Words, Quiz and Review crops follow the picture the region is on (`inA1`/`inB` in `cropSvg`).
+
 ## Reader features already built (keep them working when editing the page)
 - **Review (daily spaced repetition, Oct 2026, the user's choice: built into the reader rather than Anki):** a Review button in the library header shows how many words are due. A word joins once its first page has been seen; the card shows the word and plays its clip, Show reveals its close-up (`cropOf`) and page sentence, then Again / I knew it (intervals 1, 3, 7, 14, 30, 60, 120, 240 days; 15 new words a day). Progress is `state.rev` `{key:[dueDay, step, lastMs, introDay]}`, merged by newest change (`revMerge`); words with no picture region are set aside (`step -1`). Added by `tools/reader_review.py`; a new book's words join automatically.
 - **Read-along:**
