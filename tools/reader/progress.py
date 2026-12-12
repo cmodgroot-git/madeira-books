@@ -13,9 +13,9 @@ def once(old, new):
     assert s.count(old) == 1, (old[:80], s.count(old)); s = s.replace(old, new)
 once('.pic svg .gaze{pointer-events:none}', '.pic svg .gaze{pointer-events:none}\n' + MARK + """
 .dash{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
-.dash div{background:#FFFDF8;border:1px solid rgba(27,21,18,.10);border-radius:12px;padding:10px 12px;display:grid;gap:2px}
+.dash div{background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;gap:2px}
 .dash b{font:600 1.5rem var(--f-read,Georgia,serif);line-height:1.1}
-.dash small{font-size:.74rem;opacity:.72;line-height:1.25}
+.dash small{font-size:.74rem;color:var(--muted);line-height:1.25}
 @media (max-width:720px){.dash{grid-template-columns:repeat(3,minmax(0,1fr))}.dash div:nth-child(n+4){grid-column:span 1}}
 """)
 once('<div class="shelf" id="shelf"></div>', '<div class="dash" id="dash"></div><div class="shelf" id="shelf"></div>')

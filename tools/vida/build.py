@@ -76,7 +76,7 @@ once('const GLOSS={', 'const GLOSS={' + gl + ',')
 # ---- reader patches (once)
 MARK = '/* real-life shelf */'
 if MARK not in s:
-    once('.pic svg .gaze{pointer-events:none}', '.pic svg .gaze{pointer-events:none}\n' + MARK + '\n.shelfh.real h2{color:#173F5F}\n')
+    once('.pic svg .gaze{pointer-events:none}', '.pic svg .gaze{pointer-events:none}\n' + MARK + '\n.shelfh.real h2{color:var(--accent)}\n')
     once("const NUM=i=>STORIES[i].again?STORIES[i].again+'b':STORIES.slice(0,i+1).filter(s=>!s.again).length;",
          "const NUM=i=>STORIES[i].real?'V'+STORIES[i].real:STORIES[i].again?STORIES[i].again+'b':STORIES.slice(0,i+1).filter(s=>!s.again&&!s.real).length;")
     REAL = {'en': 'Real Portuguese from daily life in Funchal: a menu, a timetable, messages, a notice, a receipt, the news.',
