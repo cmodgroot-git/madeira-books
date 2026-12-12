@@ -38,6 +38,20 @@ def shape(P,s):
         n,lb,st,_=cv2.connectedComponentsWithStats(m); m=np.isin(lb,[k for k in range(1,n) if st[k,4]>3000]).astype(np.uint8)
         c,_=cv2.findContours(m,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE); m=np.zeros_like(m); cv2.drawContours(m,c,-1,1,-1)   # fill holes
     elif t=='line': cv2.polylines(m,[np.array(s[1],np.int32)],False,1,s[2])
+    elif t=='hsvraw':   # ('hsvraw', poly, hue_lo, hue_hi, sat_min, close_px): colour test inside the polygon, holes kept (people stay out)
+        cv2.fillPoly(m,[np.array(s[1],np.int32)],1); hsv=cv2.cvtColor(_IMG,cv2.COLOR_RGB2HSV)
+        m=(m&(hsv[...,0]>=s[2])&(hsv[...,0]<=s[3])&(hsv[...,1]>s[4])).astype(np.uint8)
+        m=cv2.morphologyEx(m,cv2.MORPH_CLOSE,np.ones((s[5],s[5]),np.uint8)); m=cv2.morphologyEx(m,cv2.MORPH_OPEN,np.ones((5,5),np.uint8))
+    elif t=='dark':     # ('dark', poly, gray_max): thin dark things (a whistle cord) inside a tight polygon
+        cv2.fillPoly(m,[np.array(s[1],np.int32)],1); g=cv2.cvtColor(_IMG,cv2.COLOR_RGB2GRAY)
+        m=(m&(g<s[2])).astype(np.uint8)
+    elif t=='goal':     # ('goal', poly, [(pts, width), ...], k, thr): the real posts and crossbar + the net strings (top-hat) inside the goal
+        cv2.fillPoly(m,[np.array(s[1],np.int32)],1); g=cv2.cvtColor(_IMG,cv2.COLOR_RGB2GRAY)
+        th=cv2.morphologyEx(g,cv2.MORPH_TOPHAT,np.ones((s[3],s[3]),np.uint8))
+        net=(m&(th>s[4])).astype(np.uint8); n,lb,st,_=cv2.connectedComponentsWithStats(net)
+        net=np.isin(lb,[k for k in range(1,n) if st[k,4]>=25]).astype(np.uint8)
+        m=net
+        for pts,w in s[2]: cv2.polylines(m,[np.array(pts,np.int32)],False,1,w)
     return m
 def region(P,shapes):
     plus=np.zeros((H,W),np.uint8); minus=plus.copy(); post=plus.copy()
@@ -46,7 +60,8 @@ def region(P,shapes):
         elif s[0]=='post': post|=shape(P,s[1])
         else: plus|=shape(P,s)
     m=(plus&(1-minus))|post
-    m=cv2.morphologyEx(m,cv2.MORPH_CLOSE,np.ones((5,5),np.uint8)); m=cv2.morphologyEx(m,cv2.MORPH_OPEN,np.ones((3,3),np.uint8))
+    if not any(s[0]=='goal' for s in shapes):
+        m=cv2.morphologyEx(m,cv2.MORPH_CLOSE,np.ones((5,5),np.uint8)); m=cv2.morphologyEx(m,cv2.MORPH_OPEN,np.ones((3,3),np.uint8))
     return m
 def cut(i):
     global _IMG
