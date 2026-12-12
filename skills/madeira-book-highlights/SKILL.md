@@ -178,6 +178,9 @@ Third Study tab «História»: questions in Portuguese (read aloud by speech syn
 ## Word families (Dec 2026, `tools/wfam/build.py` + `tools/reader/wfam.py`)
 Every tagged verb form maps to its infinitive and tense (pres, past, imp, inf, cont, imper, subj, part) in `tools/wfam/build.py` (table `L`: lemma -> forms; multiword forms separated by `|`). The meaning popup shows `infinitive · tense · other forms`; Words cards show the infinitive under a verb. When a new book adds verb forms, add them to `L`, run `build.py`, then `tools/reader/wfam.py` (refreshes the data).
 
+## Progress dashboard (Dec 2026, `tools/reader/progress.py`, idempotent)
+Five tiles above the shelf: words met (first page seen), in memory (ticked known or Review step ≥ 3), % of the next unfinished book's words already met, hours listened (`state.lt`, counted while the recorded narration plays), days in a row with a Review (`state.rd`). Both new fields are merged with the account copy.
+
 ## Reader features already built (keep them working when editing the page)
 - **Review (daily spaced repetition, Oct 2026, the user's choice: built into the reader rather than Anki):** a Review button in the library header shows how many words are due. A word joins once its first page has been seen; the card shows the word and plays its clip, Show reveals its close-up (`cropOf`) and page sentence, then Again / I knew it (intervals 1, 3, 7, 14, 30, 60, 120, 240 days; 15 new words a day). Progress is `state.rev` `{key:[dueDay, step, lastMs, introDay]}`, merged by newest change (`revMerge`); words with no picture region are set aside (`step -1`). Added by `tools/reader_review.py`; a new book's words join automatically.
 - **Read-along:**
