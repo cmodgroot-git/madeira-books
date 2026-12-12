@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Quiz: after a wrong answer, the right answer is marked and also shows its meaning in the reader's language
+"""Quiz: after any answer, the right answer is marked and shows its meaning in the reader's language
 (word quiz: the word's gloss; reported-speech quiz: a translation of the right sentence; Story questions: the word and its
 gloss under the right picture). Idempotent."""
 import sys, os, json
@@ -25,9 +25,9 @@ once('.pic svg .gaze{pointer-events:none}', '.pic svg .gaze{pointer-events:none}
 once('function drawQuiz_0(){', 'const ECHOT=' + json.dumps(ECHOT, ensure_ascii=False) + ';\n'
      "const qtr=x=>x?`<span class=\"qtr\" lang=\"${pickLang()}\">${x}</span>`:'';\nfunction drawQuiz_0(){")
 once("data-qa=\"${id}\" lang=\"pt-PT\"${q.ans?' disabled':''}>${echoOf(id).ph}</button>",
-     "data-qa=\"${id}\" lang=\"pt-PT\"${q.ans?' disabled':''}>${echoOf(id).ph}${q.ans&&q.ans!==w.echo&&id===w.echo?qtr((ECHOT[id]||[])[GI[pickLang()]]):''}</button>")
+     "data-qa=\"${id}\" lang=\"pt-PT\"${q.ans?' disabled':''}>${echoOf(id).ph}${q.ans&&id===w.echo?qtr((ECHOT[id]||[])[GI[pickLang()]]):''}</button>")
 once("data-qa=\"${k}\" lang=\"pt-PT\"${q.ans?' disabled':''}>${label[k]}</button>",
-     "data-qa=\"${k}\" lang=\"pt-PT\"${q.ans?' disabled':''}>${label[k]}${q.ans&&q.ans!==w.k&&k===w.k?qtr(gloss(k)):''}</button>")
+     "data-qa=\"${k}\" lang=\"pt-PT\"${q.ans?' disabled':''}>${label[k]}${q.ans&&k===w.k?qtr(gloss(k)):''}</button>")
 once("<span class=\"crop\" style=\"${cropOf(si,+pp,k)}\">${cropSvg(si,+pp,k)}</span></button>",
-     "<span class=\"crop\" style=\"${cropOf(si,+pp,k)}\">${cropSvg(si,+pp,k)}</span>${q.ans&&q.ans!==w.a&&x===w.a?`<span class=\"qtr\"><b lang=\"pt-PT\">${label[k]}</b>${gloss(k)?' · '+gloss(k):''}</span>`:''}</button>")
+     "<span class=\"crop\" style=\"${cropOf(si,+pp,k)}\">${cropSvg(si,+pp,k)}</span>${q.ans&&x===w.a?`<span class=\"qtr\"><b lang=\"pt-PT\">${label[k]}</b>${gloss(k)?' · '+gloss(k):''}</span>`:''}</button>")
 open(HTML, 'w', encoding='utf8').write(s); print('applied')
