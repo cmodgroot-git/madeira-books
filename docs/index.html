@@ -110,6 +110,9 @@ details ul{padding-left:1.2em;margin:.5em 0 0}
 .fonts p{margin:0;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);display:grid;gap:2px}
 .fonts small{font-size:.75rem;color:var(--muted)}
 .pic svg .gaze{pointer-events:none}
+/* title stays on top */
+#title .ttw{transition:background-color .15s, box-shadow .15s;border-radius:4px}#title .ttw.say-on{background:var(--hl);box-shadow:0 0 0 2px var(--hl)}
+
 /* nav under controls */
 @media (min-width:880px){.page>.nav{grid-column:1;grid-row:4}.page>.legendrow{grid-column:1;grid-row:5}}
 .page>.nav{justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:12px;margin-top:2px}.page>.nav .btn{border-radius:999px;font-weight:600;min-height:40px;padding:8px 18px;box-shadow:none}.page>.nav .btn{border-width:1px}.page>.nav #prev{background:var(--surface);border-color:var(--line);color:var(--fg)}.page>.nav #prev:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}.page>.nav #prev:disabled{background:transparent;border-color:transparent;color:var(--muted);opacity:.5}.page>.nav #next{background:var(--accent-soft);border-color:var(--accent-soft);color:var(--accent)}.page>.nav #next:hover{border-color:var(--accent)}.page>.nav .btn:focus-visible{outline:1px solid var(--accent);outline-offset:1px}
@@ -1907,9 +1910,9 @@ function titleRead(tok,done){const id=STORIES[si].id,c=TCLIP[id],W=TWORDS[id]||[
   $('say').classList.add('reading');
   titleLoad().then(()=>{const start=()=>{if(tok!==readTok)return;tA.preservesPitch=true;tA.playbackRate=state.slow?.75:1;tA.currentTime=c[0];
     const p=tA.play();if(p&&p.catch)p.catch(()=>{if(tok===readTok)done()});
-    const els=[...$('text').querySelectorAll('.ttw')],chk=()=>{if(tok!==readTok)return;const t=(tA.currentTime+.35*tA.playbackRate)*1000;
+    const els=[...$('title').querySelectorAll('.ttw')],chk=()=>{if(tok!==readTok)return;const t=(tA.currentTime+.35*tA.playbackRate)*1000;
       let k=-1;W.forEach((w,i)=>{if(w[0]<=t)k=i});document.querySelectorAll('.say-on').forEach(e=>{if(e!==els[k])e.classList.remove('say-on')});if(els[k])els[k].classList.add('say-on');
-      if(tA.currentTime>=c[1]||tA.ended){tA.pause();els.forEach(e=>e.classList.remove('say-on'));setTimeout(()=>{if(tok===readTok)done()},350);return}
+      if(tA.currentTime>=c[1]||tA.ended){tA.pause();els.forEach(e=>e.classList.remove('say-on'));setTimeout(()=>{if(tok===readTok)done()},1200);return}
       narrRAF=requestAnimationFrame(chk)};narrRAF=requestAnimationFrame(chk)};
     if(tA.readyState>=1)start();else tA.addEventListener('loadedmetadata',start,{once:true})})}
 // opening a book: read the title (and, with Whole book on, carry on through the book)
@@ -2235,7 +2238,7 @@ function renderPage_0(){echoHide();
   view='read';$('lib').hidden=true;$('reader').hidden=false;$('study').hidden=true;
   (state.seen[st.id]=state.seen[st.id]||[]).includes(cur)||state.seen[st.id].push(cur);
   state.last={s:st.id,p:cur};save();
-  $('bookno').textContent=T().book(NUM(si));$('title').textContent=st.title;
+  $('bookno').textContent=T().book(NUM(si));$('title').innerHTML=st.title.split(' ').map((w,i)=>`<span class="ttw" data-ti="${i}">${w}</span>`).join(' ');
   const ph=PHOTOS[st.id+':'+cur];
   if(ph){swapPic(`<svg class="photo" viewBox="0 0 ${ph.w} 260" role="img" aria-label="${T().ill(cur+1)}">${ph.svg()}</svg>`,st.id+':'+cur);}
   else{$('pic').innerHTML=`<svg viewBox="0 0 400 260" role="img" aria-label="${T().ill(cur+1)}">${st.scenes[cur]()}</svg>`;
@@ -2243,8 +2246,8 @@ function renderPage_0(){echoHide();
   $('pic').style.background='#FFFDF8';
   {const pk=st.id+':'+cur;const bk=document.querySelector('.book');if(pk!==lastShown){state.visits=state.visits||{};state.visits[pk]=(state.visits[pk]||0)+1;save()}if(bk&&pk!==lastShown){bk.classList.remove('enter');void bk.offsetWidth;bk.classList.add('enter');lastShown=pk}}
   const p=st.pages[cur];
-  $('text').innerHTML=(cur===0?`<span class="ptitle">${st.title.split(' ').map((w,i)=>`<span class="ttw" data-ti="${i}">${w}</span>`).join(' ')}</span>`:'')+textHTML(p,k=>{const cls=['w'];if(known.has(k))cls.push('known');else if(isFirst(k))cls.push('new');if(actOf(k))cls.push('act');return cls.join(' ')});
-  echoWrap();$('title').hidden=cur===0;
+  $('text').innerHTML=textHTML(p,k=>{const cls=['w'];if(known.has(k))cls.push('known');else if(isFirst(k))cls.push('new');if(actOf(k))cls.push('act');return cls.join(' ')});
+  echoWrap();$('title').hidden=false;
   const keys=[...new Set([...p.matchAll(RX)].map(m=>m[2]))].sort((a,b)=>isFirst(b)-isFirst(a));
   $('chips').innerHTML=keys.map(k=>{const nw=isFirst(k),kn=known.has(k),f=first[k];
     const tag=f.s===si?`p.${f.p+1}`:`L${NUM(f.s)}·p${f.p+1}`;
