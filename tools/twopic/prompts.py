@@ -35,5 +35,17 @@ P['b15p5b'] = mk("The same narrow old street of the Zona Velha in Funchal as in 
      "Ana: Portuguese woman, 30s, heart-shaped face, warm brown eyes, voluminous chin-length wavy chestnut-brown bob with a side part (not red, no bangs); a terracotta t-shirt and a denim skirt."],
     ['Rita', 'Ana'], neg=", dog, corgi, elevator, car")
 P['b15p5b']['thinking_mode'] = 'fast'
+
+_b18 = {'__file__': os.path.join(HERE, '../b18/prompts18.py')}
+os.chdir(os.path.join(HERE, '../b18')); exec(open('prompts18.py').read().split("P = {}")[0], _b18); os.chdir(HERE)
+_b18['R']['sheet'] = R['sheet4']
+_b18['R']['b18p7'] = 'https://app-uploads.krea.ai/c0d188ce-8c97-43b3-aef4-d59c0893f90f/1797046105735-40c76edb-4c4d-46f8-8ea2-f85cc5ea0b7b-b18p7.jpeg'
+P['b18p7b'] = _b18['mk']("Exactly the same gorge, mossy rock ledge and deep dark green pool as in the third image, seen from the same camera position, a moment later. "
+    "Rita and Tiago have just come back up to the surface in the middle of the pool after their jump: only their heads, shoulders and their joined hands above the water, "
+    "rings of ripples and a few drops of spray around them. Rita laughs out loud, head tipped back, water running off her helmet; Tiago, still holding her hand, grins at her. "
+    "At the side of the pool, Bruno, Ana and João swim and cheer, arms up. The ledge above is empty. Rita laughing and the water large and clear.",
+    ['b1p7', 'sheet', 'b18p7'], [_b18['RITA18'], _b18['ANA18'], _b18['JOAO18'], _b18['TIAGO18'], _b18['BRUNO18']], ["Rita", "Ana", "João"],
+    "Tiago and Bruno are on the character sheet too: row 5 is Tiago (curly black hair, short black beard); the last two tiles of row 7 are Bruno (shaved head, dark stubble).",
+    ", people in mid-air, jumping")
 if __name__ == '__main__':
     print(json.dumps(P[sys.argv[1]], ensure_ascii=False))

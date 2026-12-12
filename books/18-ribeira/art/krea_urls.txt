@@ -8,3 +8,4 @@ p7 https://gen.krea.ai/images/e6da8421-5989-4de9-8357-ea0633b2ba72.png  # Nov 15
 p8 https://gen.krea.ai/images/ee373847-3714-4c7e-85ad-4323d9aaed2a.png  # Nov 15 repainted with page 1 (c6b84724) as third ref so the car and van stand where they did on page 1; thinking high (fast try 48bc158d and first try 983c9a0a: scarves, wrong towels, line-up). Older p8 chain bd7fe77c -> d7028601 -> b4724d91 retired.
 # p5 = regional edit of e041515e (Tiago's cap and Bruno's helmet removed); p6 = regional edit of e7806d2a (Rita re-dressed in canyoning gear)
 # rejected first tries: p1 f0bc9237 (car and van merged), p3 a0a4a4c6 (abseil pose wrong)
+p7b b9f8d60a-09cd-4bd1-9328-476bcfbe96a5 (krea-3 2K fast, Dec 11 2026: back at the surface, Rita laughing; from «Quando voltam»)
