@@ -2170,7 +2170,7 @@ function dashHTML(){const t=T(),D=t.dash||STR_DASH_EN,d=rvDay();
   const h=(state.lt||0)/3600,hs=h<10?h.toFixed(1):String(Math.round(h));
   return [[met.length,D[0]],[mem,D[1]],...(nx>=0?[[pct,D[2].replace('{t}',`<i lang="pt-PT">${nt}</i>`)]]:[]),[hs,D[3]],[st,D[4]]].map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join('')}
 const STR_DASH_EN=["words met", "in memory", "of the words in {t} already met", "hours listened", "days in a row"];
-function renderLib(){document.body.classList.remove('blindmode');echoHide();document.body.classList.remove('spreadmode');
+function renderLib(){document.body.classList.remove('blindmode');/*controls off in library*/state.slow=false;state.auto=false;state.blind=false;try{setSlowBtn();setAutoBtn();setBlindBtn()}catch(e){}echoHide();document.body.classList.remove('spreadmode');
   {const sh=$('shelf');if(view!=='lib'||!sh.dataset.shown){sh.classList.remove('enter');void sh.offsetWidth;sh.classList.add('enter');sh.dataset.shown=1}}
   view='lib';$('lib').hidden=false;$('reader').hidden=true;$('study').hidden=true;
   const card=(st,i)=>{
