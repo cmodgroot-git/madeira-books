@@ -12,11 +12,10 @@ def once(old, new):
     global s
     assert s.count(old) == 1, (old[:80], s.count(old)); s = s.replace(old, new)
 once('.pic svg .gaze{pointer-events:none}', '.pic svg .gaze{pointer-events:none}\n' + MARK + """
-.dash{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
-.dash div{background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;gap:2px}
-.dash b{font:600 1.5rem var(--f-read,Georgia,serif);line-height:1.1}
-.dash small{font-size:.74rem;color:var(--muted);line-height:1.25}
-@media (max-width:720px){.dash{grid-template-columns:repeat(3,minmax(0,1fr))}.dash div:nth-child(n+4){grid-column:span 1}}
+.dash{display:flex;flex-wrap:wrap;gap:6px 8px}
+.dash div{background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:4px 12px;display:flex;align-items:baseline;gap:6px;max-width:100%}
+.dash b{font:600 1rem var(--f-read,Georgia,serif);line-height:1.2}
+.dash small{font-size:.74rem;color:var(--muted);line-height:1.2}
 """)
 once('<div class="shelf" id="shelf"></div>', '<div class="dash" id="dash"></div><div class="shelf" id="shelf"></div>')
 STR = {'en': ("words met", "in memory", "of the words in {t} already met", "hours listened", "days in a row"),
